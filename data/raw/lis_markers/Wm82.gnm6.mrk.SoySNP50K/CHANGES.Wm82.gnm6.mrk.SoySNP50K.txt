@@ -1,0 +1,12 @@
+---
+
+file_transformation: 
+  - Prefixed SeqIDs and marker IDs in the GFF3
+
+changes: 
+  - 2024-10-16 Renamed collection and files: s/glyma.Wm82_ISU01.gnm2/glyma.Wm82.gnm6/
+  - 2024-12-09 Renamed README file: mv README.Wm82_ISU01.gnm2.mrk.SoySNP50K.yml README.Wm82.gnm6.mrk.SoySNP50K.yml 
+  - 2025-02-05 Re-projected markers from Wm82.gnm1 to Wm82.gnm4 using homology to correct an off-by-one error previously.
+    The marker coordinates were one greater than they should have been.
+    The new projection was done with the workflow in https://github.com/soybase/map-markers-to-assembly.
+
