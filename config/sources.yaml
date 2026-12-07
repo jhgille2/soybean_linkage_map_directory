@@ -1,0 +1,106 @@
+# Raw sources fetched by scripts/fetch_sources.py into data/raw/<id>/.
+# Every source carries its citation and licence; scripts/build_maps.py copies
+# these onto data/maps/maps.tsv. kinds:
+#   lis_collection   crawl a LegumeInfo/SoyBase Data Store collection directory, download all files
+#   url              download listed URLs (first that works for each `files` entry)
+#   figshare         download every file of a figshare article (also Ag Data Commons)
+#   europepmc_supp   download the supplementary-file zip for a PMC article from Europe PMC
+#   genome_profile   stream a soft-masked genome FASTA and write chromosome lengths and
+#                    100-kb window composition (N, soft-masked repeat, GC); FASTA is not kept
+
+lis_base: https://data.legumeinfo.org/Glycine/max
+
+sources:
+
+  # ---------------------------------------------------------------- historical maps (SoyBase CMap)
+  - id: lis_maps
+    kind: lis_collection
+    collections:
+      - maps/mixed.map.GmComposite1999
+      - maps/mixed.map.GmComposite2003
+      - maps/mixed.map.GmFeChlorosis
+      - maps/mixed.map.GmFeChlorosis2
+      - maps/mixed.map.GmRAPD-SIU
+      - maps/mixed.map.GmRAPD-Sclero
+      - maps/mixed.map.GmRFLP-CEW
+      - maps/mixed.map.GmRFLP-CEW2
+      - maps/mixed.map.GmRFLP-CEW3
+      - maps/mixed.map.GmRFLP-Chiba
+      - maps/mixed.map.GmRFLP-Chiba2
+      - maps/mixed.map.GmRFLP-GA1996a
+      - maps/mixed.map.GmRFLP-GA1996b
+      - maps/mixed.map.GmRFLP-GA1998
+      - maps/mixed.map.GmRFLP-JPT
+      - maps/mixed.map.GmRFLP-KGL
+      - maps/mixed.map.GmRFLP-USDAARS-RCS
+      - maps/mixed.map.GmSCN
+      - maps/mixed.map.GmSSR-MO
+      - maps/mixed.map.GmSSR-SIU
+      - maps/mixed.map.GmSSR-Sclero
+      - maps/mixed.map.GmSSR-Utah
+      - maps/mixed.map.GmSSR-Utah2
+      - maps/mixed.map.GmSSR-Utah3
+      - maps/mixed.map.GmUSDA1997
+      - maps/mixed.map.GmUtah1996
+
+  # ---------------------------------------------------------------- marker physical positions
+  - id: lis_markers
+    kind: lis_collection
+    collections:
+      - markers/Wm82.gnm1.mrk.consensus40
+      - markers/Wm82.gnm2.mrk.consensus40
+      - markers/Wm82.gnm4.mrk.consensus40
+      - markers/Wm82.gnm5.mrk.consensus40
+      - markers/Wm82.gnm6.mrk.consensus40
+      - markers/Wm82.gnm2.mrk.1536_USLP1
+      - markers/Wm82.gnm1.mrk.SoySSR
+      - markers/Wm82.gnm2.mrk.SoySSR
+      - markers/Wm82.gnm4.mrk.SoySSR
+      - markers/Wm82.gnm5.mrk.SoySSR
+      - markers/Wm82.gnm6.mrk.SoySSR
+      - markers/Wm82.gnm1.mrk.BARCSOYSSR
+      - markers/Wm82.gnm2.mrk.BARCSOYSSR
+      - markers/Wm82.gnm1.mrk.SoySNP50K
+      - markers/Wm82.gnm2.mrk.SoySNP50K
+      - markers/Wm82.gnm4.mrk.SoySNP50K
+      - markers/Wm82.gnm5.mrk.SoySNP50K
+      - markers/Wm82.gnm6.mrk.SoySNP50K
+      - markers/Wm82.gnm1.mrk.SoySNP6K
+      - markers/Wm82.gnm2.mrk.SoySNP6K
+      - markers/Wm82.gnm4.mrk.SoySNP6K
+      - markers/Wm82.gnm5.mrk.SoySNP6K
+      - markers/Wm82.gnm6.mrk.SoySNP6K
+
+  # ---------------------------------------------------------------- SoySNP50K RIL maps (Song et al. 2016)
+  - id: song2016
+    kind: europepmc_supp
+    pmcid: PMC4704267
+
+  # ---------------------------------------------------------------- recombination hotspots, WE and WP RILs (G3 2023)
+  - id: hotspots_g3_2023
+    kind: europepmc_supp
+    pmcid: PMC10234384
+  - id: hotspots_g3_2023_figshare
+    kind: figshare
+    article: 22179970
+
+  # ---------------------------------------------------------------- 600K array, 8 RIL populations (Ma et al. 2023 PBJ)
+  - id: ma2023_600k
+    kind: europepmc_supp
+    pmcid: PMC9946146
+
+  # ---------------------------------------------------------------- USDA Ag Data Commons "Glycine max Map"
+  - id: agdatacommons_gmax_map
+    kind: figshare
+    article: 25156361
+
+  # ---------------------------------------------------------------- reference genome profiles
+  - id: genome_profiles
+    kind: genome_profile
+    window_bp: 100000
+    genomes:
+      Wm82.gnm1: genomes/Wm82.gnm1.FCtY/glyma.Wm82.gnm1.FCtY.genome_softmasked.fna.gz
+      Wm82.gnm2: genomes/Wm82.gnm2.DTC4/glyma.Wm82.gnm2.DTC4.genome_softmasked.fna.gz
+      Wm82.gnm4: genomes/Wm82.gnm4.4PTR/glyma.Wm82.gnm4.4PTR.genome_softmasked.fna.gz
+      Wm82.gnm5: genomes/Wm82.gnm5.NRKG/glyma.Wm82.gnm5.NRKG.genome_softmasked.fna.gz
+      Wm82.gnm6: genomes/Wm82.gnm6.S97D/glyma.Wm82.gnm6.S97D.genome_softmasked.fna.gz
