@@ -64,10 +64,18 @@ class Logger:
         print(f"  saved {path.relative_to(ROOT)} ({len(content):,} B)")
 
     def close(self) -> None:
-        with open(self.dir / "FETCH_LOG.tsv", "w") as fh:
+        """Write FETCH_LOG.tsv, keeping earlier rows for files not fetched this time."""
+        path = self.dir / "FETCH_LOG.tsv"
+        rows = {r[1]: r for r in self.rows}
+        if path.exists():
+            for line in path.read_text().splitlines()[1:]:
+                r = line.split("\t")
+                if len(r) == 5 and r[1] not in rows and (self.dir / r[1]).exists():
+                    rows[r[1]] = r
+        with open(path, "w") as fh:
             fh.write("url\tfile\tbytes\tsha256\tretrieved\n")
-            for r in self.rows:
-                fh.write("\t".join(r) + "\n")
+            for k in sorted(rows):
+                fh.write("\t".join(rows[k]) + "\n")
 
 
 def list_dir(url: str) -> list[str]:
@@ -108,6 +116,8 @@ def fetch_figshare(src: dict, log: Logger) -> None:
     log.save(f"https://api.figshare.com/v2/articles/{src['article']}", "figshare_article.json",
              yaml.safe_dump(meta, sort_keys=False, allow_unicode=True).encode())
     for f in meta.get("files", []):
+        if any(re.search(p, f["name"]) for p in src.get("skip", [])):
+            continue
         if f.get("size", 0) > MAX_BYTES:
             print(f"  skip large {f['name']} ({f['size']:,} B)")
             continue
@@ -177,35 +187,44 @@ def profile_genome(url: str, asm: str, w: int) -> tuple[list[str], list[str]]:
     return lens, wins
 
 
-def fetch_genome_profile(src: dict, cfg: dict, log: Logger) -> None:
-    """Chromosome lengths and window composition (N, soft-masked = repeat, GC) per assembly."""
+def fetch_genome_profile(src: dict, cfg: dict, log: Logger, force: bool = False) -> None:
+    """Chromosome lengths and window composition (N, soft-masked = repeat, GC) per assembly.
+
+    Writes <assembly>.chromosome_lengths.tsv and <assembly>.windows_<w>kb.tsv.gz; an assembly
+    whose files already exist is skipped unless --force.
+    """
     w = int(src["window_bp"])
-    chrom = re.compile(r"(Gm|Chr|chr)\d+$")
-    lens_rows = ["assembly\tseqid\tlength_bp\tn_bp\tsoftmasked_bp\tgc_bp"]
-    win_rows = ["assembly\tseqid\tstart\tend\tn_bp\tsoftmasked_bp\tgc_bp"]
+    chrom = re.compile(r"(Gm|Chr|chr)(0[1-9]|1[0-9]|20)$")
     for asm, rel in src["genomes"].items():
         url = f"{cfg['lis_base']}/{rel}"
-        for attempt in range(3):
+        lens_name, win_name = f"{asm}.chromosome_lengths.tsv", f"{asm}.windows_{w // 1000}kb.tsv.gz"
+        if not force and (log.dir / lens_name).exists() and (log.dir / win_name).exists():
+            print(f"  {asm}: already profiled")
+            continue
+        for attempt in range(4):
             print(f"  streaming {url} (attempt {attempt + 1})")
             try:
                 lens, wins = profile_genome(url, asm, w)
-                n_chr = sum(1 for x in lens if chrom.search(x.split("\t")[1]))
-                if n_chr >= 20:
-                    lens_rows += [x for x in lens if chrom.search(x.split("\t")[1])]
-                    win_rows += [x for x in wins if chrom.search(x.split("\t")[1])]
-                    print(f"  {asm}: {n_chr} chromosomes, {len(lens)} sequences")
-                    break
-                print(f"  WARN {asm}: only {n_chr} chromosomes read, retrying")
             except Exception as e:
                 print(f"  WARN {asm}: {e}")
-    log.save(f"{cfg['lis_base']}/genomes/", "chromosome_lengths.tsv", ("\n".join(lens_rows) + "\n").encode())
-    log.save(f"{cfg['lis_base']}/genomes/", f"windows_{w // 1000}kb.tsv.gz",
-             gzip.compress(("\n".join(win_rows) + "\n").encode(), mtime=0))
+                time.sleep(30)
+                continue
+            lens = [x for x in lens if chrom.search(x.split("\t")[1])]
+            wins = [x for x in wins if chrom.search(x.split("\t")[1])]
+            if len(lens) == 20:
+                log.save(url, lens_name, ("assembly\tseqid\tlength_bp\tn_bp\tsoftmasked_bp\tgc_bp\n"
+                                          + "\n".join(lens) + "\n").encode())
+                log.save(url, win_name, gzip.compress(("assembly\tseqid\tstart\tend\tn_bp\tsoftmasked_bp\tgc_bp\n"
+                                                       + "\n".join(wins) + "\n").encode(), mtime=0))
+                break
+            print(f"  WARN {asm}: read {len(lens)} chromosomes, retrying")
+            time.sleep(30)
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", default="")
+    ap.add_argument("--force", action="store_true", help="re-profile genomes already done")
     a = ap.parse_args()
     cfg = yaml.safe_load(open(ROOT / "config" / "sources.yaml"))
     only = {s for s in a.only.split(",") if s}
@@ -222,7 +241,7 @@ def main() -> int:
             elif src["kind"] == "europepmc_supp":
                 fetch_epmc(src, log)
             elif src["kind"] == "genome_profile":
-                fetch_genome_profile(src, cfg, log)
+                fetch_genome_profile(src, cfg, log, a.force)
             elif src["kind"] == "url":
                 for name, urls in src["files"].items():
                     for u in ([urls] if isinstance(urls, str) else urls):

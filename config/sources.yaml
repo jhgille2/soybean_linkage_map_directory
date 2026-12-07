@@ -83,6 +83,7 @@ sources:
   - id: hotspots_g3_2023_figshare
     kind: figshare
     article: 22179970
+    skip: ["Supplemental Figures"]
 
   # ---------------------------------------------------------------- 600K array, 8 RIL populations (Ma et al. 2023 PBJ)
   - id: ma2023_600k
