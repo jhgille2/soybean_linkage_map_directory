@@ -1,0 +1,498 @@
+files:
+- id: 44436464
+  name: PRJNA117
+  size: 0
+  is_link_only: true
+  download_url: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA117
+  supplied_md5: ''
+  computed_md5: ''
+  mimetype: undefined
+folder_structure: {}
+authors:
+- id: 17914286
+  full_name: Soybase
+  first_name: ''
+  last_name: Soybase
+  is_active: false
+  url_name: _
+  orcid_id: ''
+- id: 18795022
+  full_name: Soybean Genomics and Improvement Laboratory at USDA; Beltsville, MD
+  first_name: ''
+  last_name: Soybean Genomics and Improvement Laboratory at USDA; Beltsville, MD
+  is_active: false
+  url_name: _
+  orcid_id: ''
+custom_fields:
+- name: Data contact name
+  value: BioProject Curation Staff
+  settings:
+    validations:
+      min_length: 1
+      max_length: 250
+    placeholder: LastName, FirstName, M.I.
+  field_type: text
+  order: null
+  is_mandatory: false
+- name: Data contact email
+  value: bioprojecthelp@ncbi.nlm.nih.gov
+  settings:
+    placeholder: Data contact email
+  field_type: email
+  order: null
+  is_mandatory: false
+- name: Publisher
+  value: National Center for Biotechnology Information
+  settings:
+    validations:
+      min_length: 1
+      max_length: 250
+    default_value: Ag Data Commons
+  field_type: text
+  order: null
+  is_mandatory: false
+- name: Intended use
+  value: ''
+  settings:
+    validations:
+      min_length: 3
+      max_length: 2000
+    placeholder: Intended use
+  field_type: textarea
+  order: null
+  is_mandatory: false
+- name: Use limitations
+  value: ''
+  settings:
+    validations:
+      min_length: 3
+      max_length: 5000
+    placeholder: Use limitations
+  field_type: textarea
+  order: null
+  is_mandatory: false
+- name: Temporal Extent Start Date
+  value: '2003-02-25'
+  settings: {}
+  field_type: date
+  order: null
+  is_mandatory: false
+- name: Temporal Extent End Date
+  value: ''
+  settings: {}
+  field_type: date
+  order: null
+  is_mandatory: false
+- name: Frequency
+  value: ''
+  settings:
+    options:
+    - continual
+    - daily
+    - weekly
+    - fortnightly
+    - monthly
+    - quarterly
+    - biannually
+    - annually
+    - asNeeded
+    - irregular
+    - notPlanned
+    - unknown
+    - periodic
+    - semimonthly
+    - biennially
+    placeholder: Frequency
+    is_multiple: false
+  field_type: dropdown
+  order: null
+  is_mandatory: false
+- name: Theme
+  value:
+  - Non-geospatial
+  settings:
+    options:
+    - Geospatial
+    - Non-geospatial
+    - Not specified
+    placeholder: Not specified
+    is_multiple: false
+  field_type: dropdown
+  order: null
+  is_mandatory: false
+- name: Geographic Coverage
+  value: ''
+  settings:
+    validations:
+      min_length: 10
+      max_length: 10000
+    placeholder: Geographic coverage expressed as GeoJSON or lat/long points
+  field_type: textarea
+  order: null
+  is_mandatory: false
+- name: Geographic location - description
+  value: ''
+  settings:
+    validations:
+      min_length: 3
+      max_length: 2000
+    placeholder: Geographic location textual description
+  field_type: textarea
+  order: null
+  is_mandatory: false
+- name: ISO Topic Category
+  value:
+  - biota
+  settings:
+    options:
+    - biota
+    - boundaries
+    - climatologyMeteorologyAtmosphere
+    - disaster
+    - economy
+    - elevation
+    - environment
+    - extraTerrestrial
+    - farming
+    - geoscientificInformation
+    - health
+    - imageryBaseMapsEarthCover
+    - inlandWaters
+    - intelligenceMilitary
+    - location
+    - oceans
+    - planningCadastre
+    - society
+    - structure
+    - transportation
+    - utilitiesCommunication
+    placeholder: ISO Topic Category
+    is_multiple: true
+  field_type: dropdown
+  order: null
+  is_mandatory: false
+- name: Ag Data Commons Group
+  value: ''
+  settings:
+    options:
+    - AgBioData
+    - Archbold - University of Florida
+    - ARDN
+    - ARS Culture Collection
+    - Central Mississippi River Basin
+    - Central Plains Experimental Range
+    - Eastern Corn Belt
+    - Great Basin
+    - Gulf Atlantic Coastal Plain
+    - Insects - i5K
+    - Jornada Experimental Range
+    - Kellogg Biological Station
+    - Life Cycle Assessment
+    - Long-Term Agroecosystem Research
+    - Long-Term Livestock Production
+    - Lower Chesapeake Bay
+    - Lower Mississippi River Basin
+    - Northern Plains
+    - Platte River - High Plains Aquifer
+    - R.J. Cook Agronomy Farm
+    - Southern Plains
+    - Texas Gulf
+    - Upper Chesapeake Bay
+    - Upper Mississippi River Basin
+    - Walnut Gulch Experimental Watershed
+    - Veterinary Pest Genomics Center
+    - Farm 2 Fly
+    placeholder: Ag Data Commons Group
+    is_multiple: true
+  field_type: dropdown
+  order: null
+  is_mandatory: false
+- name: National Agricultural Library Thesaurus terms
+  value: Biological Sciences; biotechnology; genetics
+  settings:
+    validations:
+      min_length: 3
+      max_length: 2000
+    placeholder: LEAVE THIS FIELD BLANK - ADMINISTRATIVE USE ONLY
+  field_type: textarea
+  order: null
+  is_mandatory: false
+- name: OMB Bureau Code
+  value: ''
+  settings:
+    options:
+    - 005:00 - Department of Agriculture
+    - 005:03 - Office of the Secretary
+    - 005:04 - Executive Operations
+    - 005:07 - Office of Civil Rights
+    - 005:08 - Office of Inspector General
+    - 005:10 - Office of the General Counsel
+    - 005:12 - Office of Chief Information Officer
+    - 005:13 - Economic Research Service
+    - 005:14 - Office of Chief Financial Officer
+    - 005:15 - National Agricultural Statistics Service
+    - 005:16 - Hazardous Materials Management
+    - 005:18 - Agricultural Research Service
+    - 005:19 - Buildings and Facilities
+    - 005:20 - National Institute of Food and Agriculture
+    - 005:32 - Animal and Plant Health Inspection Service
+    - 005:35 - Food Safety and Inspection Service
+    - 005:37 - Grain Inspection, Packers and Stockyards Administration
+    - 005:45 - Agricultural Marketing Service
+    - 005:47 - Risk Management Agency
+    - 005:49 - Farm Service Agency
+    - 005:53 - Natural Resources Conservation Service
+    - 005:55 - Rural Development
+    - 005:60 - Rural Utilities Service
+    - 005:63 - Rural Housing Service
+    - 005:65 - Rural Business - Cooperative Service
+    - 005:68 - Foreign Agricultural Service
+    - 005:84 - Food and Nutrition Service
+    - 005:96 - Forest Service
+    placeholder: OMB Bureau Code
+    is_multiple: true
+  field_type: dropdown
+  order: null
+  is_mandatory: false
+- name: OMB Program Code
+  value: ''
+  settings:
+    options:
+    - 005:001 - Rural Business Loans
+    - 005:002 - Rural Business Grants
+    - 005:003 - Energy Assistance Loan Guarantees and Payments
+    - 005:004 - Distance Learning Telemedicine and Broadband
+    - 005:005 - Rural Electrification and Telecommunication Loans
+    - 005:006 - Rural Water and Waste Loans and Grants
+    - 005:007 - Single Family Housing
+    - 005:008 - Multi-Family Housing
+    - 005:009 - Farm labor Housing
+    - 005:010 - Rental Assistance
+    - 005:011 - Community Facilities
+    - 005:012 - Farm Loans
+    - 005:013 - Commodity Programs, Commodity Credit Corporation
+    - 005:014 - Conservation Programs, Commodity Credit Corporation
+    - 005:015 - Grassroots Source Water Protection Program
+    - 005:016 - Reforestation Pilot Program
+    - 005:017 - State Mediation Grants
+    - 005:018 - Dairy Indemnity Payment Program (DIPP)
+    - 005:019 - Emergency Conservation Program
+    - 005:020 - Emergency Forest Restoration Program
+    - 005:021 - Noninsured Crop Disaster Assistance Program (NAP)
+    - 005:022 - Federal Crop Insurance Corporation Fund
+    - 005:023 - Public Law 480 Title I Direct Credit and Food for Progress Program
+      Account
+    - 005:024 - Food for Peace Title II Grants
+    - 005:025 - McGovern-Dole International Food for Education and Child Nutrition
+      Program
+    - 005:026 - Market Development and Food Assistance
+    - 005:027 - Conservation Operations
+    - 005:028 - Conservation Easements
+    - 005:029 - Environmental Quality Incentives Program
+    - 005:030 - Capital Improvement and Maintenance
+    - 005:031 - Forest and Rangeland Research
+    - 005:032 - Forest Service Permanent Appropriations and Trust Funds
+    - 005:033 - Land Acquisition
+    - 005:034 - National Forest System
+    - 005:035 - State and Private Forestry
+    - 005:036 - Wildland Fire Management
+    - 005:037 - Research and Education
+    - 005:038 - Extension
+    - 005:039 - Integrated Activities
+    - 005:040 - National Research
+    - 005:041 - Economic Research, Market Outlook, and Policy Analysis
+    - 005:042 - Agricultural Estimates
+    - 005:043 - Census of Agriculture
+    - 005:044 - Grain Regulatory Program
+    - 005:045 - Packers and Stockyards Program
+    - 005:046 - Inspection and Grading of Farm Products
+    - 005:047 - Marketing Services
+    - 005:048 - Payments to States and Possessions
+    - 005:049 - Perishable Agricultural Commodities Act
+    - 005:050 - Commodity Purchases
+    - 005:051 - Safeguarding and Emergency Preparedness/Response
+    - 005:052 - Safe Trade and International Technical Assistance
+    - 005:053 - Animal Welfare
+    - 005:054 - Child Nutrition Programs
+    - 005:055 - Commodity Assistance Programs
+    - 005:056 - Supplemental Nutrition Assistance Program
+    - 005:057 - Center for Nutrition Policy and Promotion
+    - 005:058 - Food Safety and Inspection
+    - 005:059 - Management Activities
+    - 005:000 - (Primary Program Not Available)
+    placeholder: OMB Program Code
+    is_multiple: true
+  field_type: dropdown
+  order: null
+  is_mandatory: false
+- name: ARS National Program Number
+  value: ''
+  settings:
+    options:
+    - '101'
+    - '103'
+    - '104'
+    - '106'
+    - '107'
+    - '108'
+    - '211'
+    - '212'
+    - '215'
+    - '216'
+    - '301'
+    - '303'
+    - '304'
+    - '305'
+    - '306'
+    - Other
+    placeholder: ARS National Program Number
+    is_multiple: true
+  field_type: dropdown
+  order: null
+  is_mandatory: false
+- name: ARIS Log Number
+  value: ''
+  settings:
+    validations:
+      min_length: 1
+      max_length: 250
+    placeholder: ARIS Log Number
+  field_type: text
+  order: null
+  is_mandatory: false
+- name: Primary article PubAg Handle
+  value: ''
+  settings:
+    placeholder: LEAVE THIS FIELD BLANK - ADMINISTRATIVE USE ONLY
+    is_multiple: false
+  field_type: url
+  order: null
+  is_mandatory: false
+- name: Pending citation
+  value:
+  - 'No'
+  settings:
+    options:
+    - 'Yes'
+    - 'No'
+    default_value:
+    - 'No'
+    is_multiple: false
+  field_type: dropdown
+  order: null
+  is_mandatory: false
+- name: Related material without URL
+  value: ''
+  settings:
+    validations:
+      min_length: 10
+      max_length: 2000
+    placeholder: Related material without URL
+  field_type: textarea
+  order: null
+  is_mandatory: false
+- name: Public Access Level
+  value:
+  - Public
+  settings:
+    options:
+    - Public
+    default_value:
+    - Public
+    is_multiple: false
+  field_type: dropdown
+  order: null
+  is_mandatory: false
+- name: Preferred dataset citation
+  value: It is recommended to cite the accession numbers that are assigned to data
+    submissions, e.g. the GenBank, WGS or SRA accession numbers. If individual BioProjects
+    need to be referenced, state that "The data have been deposited with links to
+    BioProject accession number PRJNA117 in the NCBI BioProject database (https://www.ncbi.nlm.nih.gov/bioproject/)."
+  settings:
+    validations:
+      min_length: 3
+      max_length: 10000
+    placeholder: Preferred dataset citation
+  field_type: textarea
+  order: null
+  is_mandatory: false
+- name: Accession Number
+  value: PRJNA117
+  settings:
+    validations:
+      min_length: 3
+      max_length: 1000
+    placeholder: NCBI Accession Number
+  field_type: textarea
+  order: null
+  is_mandatory: false
+figshare_url: https://agdatacommons.nal.usda.gov/articles/dataset/Glycine_max_Map/25156361
+download_disabled: false
+description: 'Three maps are presented. Two are composite maps constructed by integrating
+  the mapping data from many mapping endeavors that use three mapping populations:
+  the USDA/Iowa State University population, the University of Utah RIL population
+  and the University of Nebraska NIL population. The third map is the result of a
+  concerted effort to develop SSR probes and map them in the mapping populations underlying
+  the composite maps plus two other populations.'
+funding: null
+funding_list: []
+version: 1
+status: public
+size: 0
+created_date: '2024-09-29T05:07:24Z'
+modified_date: '2025-03-11T10:58:34Z'
+is_public: true
+is_confidential: false
+is_metadata_record: false
+confidential_reason: ''
+metadata_reason: ''
+license:
+  value: 74
+  name: Copyright Undetermined
+  url: https://rightsstatements.org/vocab/UND/1.0/
+tags:
+- Biological Sciences
+- biotechnology
+- genetics
+keywords:
+- Biological Sciences
+- biotechnology
+- genetics
+categories:
+- id: 31034
+  title: Genetics
+  parent_id: 30881
+  path: /30881/31034
+  source_id: '3105'
+  taxonomy_id: 102
+references: []
+has_linked_file: true
+citation: Soybase; Soybean Genomics and Improvement Laboratory at USDA; Beltsville,
+  MD (2003). Glycine max Map. National Center for Biotechnology Information. Dataset.
+  https://hdl.handle.net/10113/AF25156361
+related_materials: []
+is_embargoed: false
+embargo_date: null
+embargo_type: null
+embargo_title: ''
+embargo_reason: ''
+embargo_options: []
+id: 25156361
+title: Glycine max Map
+doi: ''
+handle: 10113/AF25156361
+url: https://api.figshare.com/v2/articles/25156361
+published_date: '2024-09-29T05:07:24Z'
+thumb: ''
+defined_type: 3
+defined_type_name: dataset
+group_id: 51639
+url_private_api: https://api.figshare.com/v2/account/articles/25156361
+url_public_api: https://api.figshare.com/v2/articles/25156361
+url_private_html: https://figshare.com/account/articles/25156361
+url_public_html: https://agdatacommons.nal.usda.gov/articles/dataset/Glycine_max_Map/25156361
+timeline:
+  posted: '2024-09-29T05:07:24'
+  firstOnline: '2003-02-26'
+resource_title: null
+resource_doi: null

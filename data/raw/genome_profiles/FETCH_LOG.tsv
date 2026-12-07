@@ -1,0 +1,3 @@
+url	file	bytes	sha256	retrieved
+https://data.legumeinfo.org/Glycine/max/genomes/Wm82.gnm6.S97D/glyma.Wm82.gnm6.S97D.genome_softmasked.fna.gz	chromosome_lengths.tsv	84349	b4eda92690386334f65c9f74b446a1b1e4627817279f5c8baffe55a61e80a215	2026-12-07
+https://data.legumeinfo.org/Glycine/max/genomes/Wm82.gnm6.S97D/glyma.Wm82.gnm6.S97D.genome_softmasked.fna.gz	windows_100kb.tsv.gz	496026	04fc1a31c254a1a7b3153ac111be6a1bdb7380c68df79fa35252c5417d816b30	2026-12-07

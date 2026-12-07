@@ -1,0 +1,1133 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="pbi13975" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Plant Biotechnol J</journal-id><journal-id journal-id-type="iso-abbrev">Plant Biotechnol J</journal-id><journal-id journal-id-type="pmc-domain-id">4638</journal-id><journal-id journal-id-type="pmc-domain">plantbioj</journal-id><journal-id journal-id-type="nlm-id">101201889</journal-id><journal-id journal-id-type="publisher-id">PBI</journal-id><journal-title-group><journal-title>Plant Biotechnology Journal</journal-title></journal-title-group><issn pub-type="ppub">1467-7644</issn><issn pub-type="epub">1467-7652</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9946146</article-id><article-id pub-id-type="pmcid-ver">PMC9946146.2</article-id><article-id pub-id-type="pmcaid">9946146</article-id><article-id pub-id-type="pmcaiid">11376863</article-id><article-id pub-id-type="pmid">36458856</article-id><article-id pub-id-type="doi">10.1111/pbi.13975</article-id><article-id pub-id-type="publisher-id">PBI13975</article-id><article-id pub-id-type="other">PBI-01078-2022</article-id><article-version article-version-type="pmc-version">2</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Articles</subject></subj-group></article-categories><title-group><article-title>Global dissection of the recombination landscape in soybean using a high‐density <styled-content style="fixed-case" toggle="no">600K SoySNP</styled-content> array</article-title><alt-title alt-title-type="right-running-head">Recombination landscape in soybean</alt-title><alt-title alt-title-type="left-running-head">Xin Ma <italic toggle="no">et al.</italic>
+</alt-title></title-group><contrib-group><contrib id="pbi13975-cr-0001" contrib-type="author"><name name-style="western"><surname>Ma</surname><given-names initials="X">Xin</given-names></name><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pbi13975-note-0001" ref-type="author-notes">
+<sup>
+<sup>†</sup>
+</sup>
+</xref></contrib><contrib id="pbi13975-cr-0002" contrib-type="author"><name name-style="western"><surname>Fan</surname><given-names initials="L">Lei</given-names></name><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pbi13975-note-0001" ref-type="author-notes">
+<sup>
+<sup>†</sup>
+</sup>
+</xref></contrib><contrib id="pbi13975-cr-0003" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="Z">Zhifang</given-names></name><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi13975-cr-0004" contrib-type="author"><name name-style="western"><surname>Yang</surname><given-names initials="X">Xia</given-names></name><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pbi13975-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="pbi13975-cr-0005" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="Y">Yucheng</given-names></name><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi13975-cr-0006" contrib-type="author"><name name-style="western"><surname>Ma</surname><given-names initials="Y">Yanming</given-names></name><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi13975-cr-0007" contrib-type="author"><name name-style="western"><surname>Pan</surname><given-names initials="Y">Yi</given-names></name><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi13975-cr-0008" contrib-type="author"><name name-style="western"><surname>Zhou</surname><given-names initials="G">Guoan</given-names></name><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi13975-cr-0009" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="M">Min</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5767-348X</contrib-id><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi13975-cr-0010" contrib-type="author"><name name-style="western"><surname>Ning</surname><given-names initials="H">Hailong</given-names></name><xref rid="pbi13975-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="pbi13975-cr-0011" contrib-type="author"><name name-style="western"><surname>Kong</surname><given-names initials="F">Fanjiang</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7138-1478</contrib-id><xref rid="pbi13975-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="pbi13975-cr-0012" contrib-type="author"><name name-style="western"><surname>Ma</surname><given-names initials="J">Junkui</given-names></name><xref rid="pbi13975-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="pbi13975-cr-0013" contrib-type="author" corresp="yes"><name name-style="western"><surname>Liu</surname><given-names initials="S">Shulin</given-names></name><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>slliu@genetics.ac.cn</email></address></contrib><contrib id="pbi13975-cr-0014" contrib-type="author" corresp="yes"><name name-style="western"><surname>Tian</surname><given-names initials="Z">Zhixi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6051-9670</contrib-id><xref rid="pbi13975-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pbi13975-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>zxtian@genetics.ac.cn</email></address></contrib></contrib-group><aff id="pbi13975-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">State Key Laboratory of Plant Cell and Chromosome Engineering, Institute of Genetics and Developmental Biology, Innovative Academy for Seed Design</named-content>
+<institution>Chinese Academy of Sciences</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="pbi13975-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>University of Chinese Academy of Sciences</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="pbi13975-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Key Laboratory of Soybean Biology, Chinese Ministry of Education</named-content>
+<institution>Northeast Agricultural University</institution>
+<city>Harbin</city>
+<country country="CN">China</country>
+</aff><aff id="pbi13975-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Innovative Center of Molecular Genetics and Evolution, School of Life Sciences</named-content>
+<institution>Guangzhou University</institution>
+<city>Guangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="pbi13975-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">The Industrial Crop Institute</named-content>
+<institution>Shanxi Agricultural University</institution>
+<city>Taiyuan</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<italic toggle="yes">Correspondence</italic> (Tel +86 106 480 3672; fax +86 106 480 1202; email <email>zxtian@genetics.ac.cn</email> (ZT) and Tel +86 106 480 1362; fax +86 106 480 1202;<email>slliu@genetics.ac.cn</email> (SL))</corresp><fn fn-type="equal" id="pbi13975-note-0001"><label>
+<sup>†</sup>
+</label><p>These authors contributed equally.</p></fn></author-notes><pub-date pub-type="epub"><day>19</day><month>12</month><year>2022</year></pub-date><pub-date pub-type="collection"><month>3</month><year>2023</year></pub-date><volume>21</volume><issue seq="170">3</issue><issue-id pub-id-type="pmc-issue-id">470179</issue-id><issue-id pub-id-type="doi">10.1111/pbi.v21.3</issue-id><fpage>606</fpage><lpage>620</lpage><history>
+<date date-type="rev-recd"><day>09</day><month>12</month><year>2022</year></date>
+<date date-type="received"><day>09</day><month>6</month><year>2022</year></date>
+<date date-type="accepted"><day>27</day><month>11</month><year>2022</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>19</day><month>12</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>23</day><month>02</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-12-11 00:25:32.523"><day>11</day><month>12</month><year>2024</year></date></event><event event-type="pmc-version" specific-use="live"><article-id pub-id-type="pmcaiid">9946146</article-id><article-id pub-id-type="doi">10.1111/pbi.13975</article-id><article-version>1</article-version><pub-date><day>19</day><month>12</month><year>2022</year></pub-date></event><event event-type="pmc-version" specific-use="live"><article-id pub-id-type="pmcaiid">11376863</article-id><article-id pub-id-type="doi">10.1111/pbi.13975</article-id><article-version>2</article-version><pub-date><day>19</day><month>12</month><year>2022</year></pub-date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Plant Biotechnology Journal</italic> published by Society for Experimental Biology and The Association of Applied Biologists and John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PBI-21-606.pdf"><?pdf-name PBI-21-606.pdf?><?pdf-size 3710926?><?pdf-md5 8012da7ba0c58fd59dd910113ec9efc3?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:f136/11376863/8012da7ba0c5/PBI-21-606.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PBI-21-606.pdf"/><abstract><title>Summary</title><p>Recombination is crucial for crop breeding because it can break linkage drag and generate novel allele combinations. However, the high‐resolution recombination landscape and its driving forces in soybean are largely unknown. Here, we constructed eight recombinant inbred line (RIL) populations and genotyped individual lines using the high‐density 600K SoySNP array, which yielded a high‐resolution recombination map with 5636 recombination sites at a resolution of 1.37 kb. The recombination rate was negatively correlated with transposable element density and GC content but positively correlated with gene density. Interestingly, we found that meiotic recombination was enriched at the promoters of active genes. Further investigations revealed that chromatin accessibility and active epigenetic modifications promoted recombination. Our findings provide important insights into the control of homologous recombination and thus will increase our ability to accelerate soybean breeding by manipulating meiotic recombination rate.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="pbi13975-kwd-0001">soybean</kwd><kwd id="pbi13975-kwd-0002">recombination landscape</kwd><kwd id="pbi13975-kwd-0003">chromatin accessibility</kwd><kwd id="pbi13975-kwd-0004">epigenetic modification</kwd><kwd id="pbi13975-kwd-0005">high‐density 600K SoySNP array</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>National Natural Science Foundation of China
+</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap></funding-source><award-id>31788103</award-id><award-id>32201832</award-id></award-group><award-group id="funding-0002"><funding-source>Strategic Priority Research Program of the Chinese Academy of Sciences</funding-source><award-id>XDA24030501</award-id></award-group><award-group id="funding-0003"><funding-source>Support Plan for Innovation and Development of Key Industries in South Xinjiang</funding-source><award-id>2022DB015</award-id></award-group><award-group id="funding-0004"><funding-source>Xplorer Prize Award</funding-source></award-group></funding-group><counts><fig-count count="7"/><table-count count="0"/><page-count count="620"/><word-count count="12224"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>March 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.4.8 mode:remove_FC converted:03.09.2024</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="pbi13975-body-0001"><sec id="pbi13975-sec-0001"><title>Introduction</title><p>Meiotic recombination is a fundamental biological process for organisms, which is initiated by DNA double‐strand breaks (DSBs) catalysed by the topoisomerase‐like protein SPO11 (Keeney <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0018" ref-type="bibr">1997</xref>) and can result in two divergent recombination outcomes: crossovers (COs) and non‐crossovers (NCOs) (Zelkowski <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0070" ref-type="bibr">2019</xref>). COs are involved in the reciprocal exchange of genetic material between homologous chromosomes; in contrast, NCOs involve no exchange of genetic material or gene conversion. In <italic toggle="yes">Arabidopsis</italic>, most COs are generated through the class I pathway, also known as the ZMM pathway (Yelina <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0069" ref-type="bibr">2015</xref>). Some key proteins involved in the ZMM pathway have been identified and functionally characterized, such as MSH4, MSH5, MER3, HEI10, ZIP4, SHOC1, PTD and ZYP1 (Osman <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0041" ref-type="bibr">2011</xref>; Wang and Copenhaver, <xref rid="pbi13975-bib-0064" ref-type="bibr">2018</xref>; Yelina <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0069" ref-type="bibr">2015</xref>).</p><p>The occurrence of meiotic recombination could be influenced by many genomic features and epigenetic factors. For instance, several specific DNA sequence motifs, such as poly‐A, CTT‐repeat and CNN‐repeat motifs, are overrepresented at recombination sites in plants and are suspected to act as cis‐elements to confer recombination pattern (Lawrence <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0024" ref-type="bibr">2017</xref>). In many mammalian species, recombination hotspots are mainly determined by <italic toggle="yes">PRDM9</italic>, which targets specific DNA sequence motifs and deposits H3K4me3 and H3K36me3 in surrounding regions (Paigen and Petkov, <xref rid="pbi13975-bib-0042" ref-type="bibr">2018</xref>). Although <italic toggle="yes">PRDM9</italic> homologues have not been found in plants, an increasing number of studies have revealed that epigenetic marks and chromatin accessibility play a crucial role in recombination formation (Choi <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0008" ref-type="bibr">2013</xref>; Marand <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0038" ref-type="bibr">2019</xref>; Yelina <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0069" ref-type="bibr">2015</xref>).</p><p>Recombination is critical for crop breeding because it can disrupt linkage drag between advantageous and deleterious alleles and generate novel combinations of valuable and improved alleles (Lambing <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0022" ref-type="bibr">2017</xref>; Wijnker and de Jong, <xref rid="pbi13975-bib-0065" ref-type="bibr">2008</xref>). Previously, a number of studies focus on the pattern of meiotic recombination, and its regulatory factors were investigated in important crops, including rice (Ma <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0036" ref-type="bibr">2016</xref>; Wu <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0067" ref-type="bibr">2003</xref>), maize (Bauer <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0003" ref-type="bibr">2013</xref>; Pan <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0043" ref-type="bibr">2016</xref>; Rodgers‐Melnick <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0049" ref-type="bibr">2015</xref>) and wheat (Gardiner <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0013" ref-type="bibr">2019</xref>; Jordan <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0017" ref-type="bibr">2018</xref>), which helped breeders accelerate the creation of new varieties. As a major economic crop, soybean (<italic toggle="yes">Glycine max</italic> [L]. Merr.) supplies over 59% and 70% of plant oil and vegetable protein in the world respectively (Fang <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0010" ref-type="bibr">2021</xref>). However, comprehensive and systematic investigations of the pattern of recombination at a genome‐wide and high‐resolution level in soybean are lacking, and the recombination landscape and its driving forces are largely unknown.</p><p>To this end, we customized an ultra‐high‐density 600K SoySNP array for soybean, genotyped eight soybean recombinant inbred line (RIL) populations and constructed a high‐resolution recombination map. Our systematic investigations revealed that recombination events were significantly enriched in genic regions and that both genomic features and epigenetic forces play important roles in determining the recombination landscapes of soybean.</p></sec><sec sec-type="results" id="pbi13975-sec-0002"><title>Results</title><sec id="pbi13975-sec-0003"><title>Development of the high‐density <styled-content style="fixed-case" toggle="no">600K SoySNP</styled-content> array</title><p>To genotype individual lines of RIL populations for the construction of a high‐resolution recombination map in soybean, we first developed a high‐density single‐nucleotide polymorphism (SNP) array that at most covers the representative SNPs. To this end, previously obtained resequencing data of 854 representative wild soybeans, soybean landraces and cultivated soybean accessions collected from different regions and countries (Fang <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0009" ref-type="bibr">2017</xref>; Zhou <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0071" ref-type="bibr">2015</xref>) were used. Following a series of stringent selection procedures (Figure <xref rid="pbi13975-fig-0001" ref-type="fig">1a</xref>), a total of 600 009 SNPs were chosen for incorporation into the array (Figure <xref rid="pbi13975-fig-0001" ref-type="fig">1b</xref>). The interval distance between each pair of markers was ~1.6 kb, and an interval distance greater than 5 kb accounted for only 2.4% of the pairs (Figure <xref rid="pbi13975-fig-0001" ref-type="fig">1c</xref>).</p><fig position="float" fig-type="Figure" id="pbi13975-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Construction of the high‐density 600K SoySNP array and its characteristics. (a) The design process of the 600K SoySNP array in soybean. MAF, minor allele frequency. (b) The distribution of SNPs along the 20 chromosomes. The number of SNPs in the non‐overlapping window with the size of 1 Mb was counted along the chromosome. (c) The distribution of SNP intervals. (d) The proportions of SNPs in intergenic and intragenic regions. (e) The classification of SNPs in intragenic regions. According to the genome annotation, SNPs in intragenic regions were classed in exonic regions (locating in a coding exon), splicing sites (within 2 bp of a splicing junction), 5′ untranslated regions (UTRs) and 3′ UTRs, intronic regions (overlapping with an intron), upstream (within a 1 kb region upstream from the transcription start site) and downstream regions (locating in a 1 kb region downstream from the transcription termination site). (f) Impacts of high‐quality SNPs in coding regions. (g) The distribution of SNPs with different minor allele frequency (MAF) in the natural soybean populations. Red lines represent the number of SNPs in various intervals for MAF.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PBI-21-606-g001.jpg"><?image-name PBI-21-606-g001.jpg?><?image-size 172837?><?image-md5 15b99fb9b439d11a3078efb8a34ead81?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1291?><?image-original-width 1064?><?image-scaled-height 860?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/f136/11376863/15b99fb9b439/PBI-21-606-g001.jpg?><?thumb-name PBI-21-606-g001.gif?><?thumb-size 5452?><?thumb-md5 859014f2c52f798d6b3617d6e20ca34f?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 121?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/f136/11376863/859014f2c52f/PBI-21-606-g001.gif?></graphic></fig><p>Compared to intergenic SNPs, SNPs located in genic regions are more promising as functional makers. In the 600K SoySNP array, approximately 47% of SNPs were located in intragenic regions (Figure <xref rid="pbi13975-fig-0001" ref-type="fig">1d</xref>), especially the exon regions and splicing sites (Figure <xref rid="pbi13975-fig-0001" ref-type="fig">1e</xref>), resulting in most of the protein‐encoding genes in the genome being covered (50 659/55 589, 91.1%). Of the SNPs in the coding regions, 85 438 were in non‐synonymous sites, 34 695 were in synonymous sites, and the remaining 2458 SNPs had a strong predicted impact on gene function, such as a stop‐loss or stop‐gain impact (Figure <xref rid="pbi13975-fig-0001" ref-type="fig">1f</xref>). Additionally, the majority of SNPs (76.0%) had a minor allele frequency (MAF) of more than 0.05 in the natural resequencing populations (Figure <xref rid="pbi13975-fig-0001" ref-type="fig">1g</xref>), indicating that enough polymorphic markers could be detected between the two soybean accessions.</p><p>To evaluate the repeatability of the 600K SoySNP array, six soybean accessions were randomly selected and genotyped two times using this array. The total call rates of the six lines were up to 99.4%, and the error rate varied from 0.1% to 1.4% (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S1a</xref>). To examine the accuracy of this array, high‐depth resequencing with an average depth of ~20.5× was carried out for parental soybean accessions (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S1</xref>). Genotypes called from resequencing and the SNP array were compared. The pairwise concordance rates of the two methods ranged from 94.7% (PI 518664) to 97.2% (Sui Nong No.14) (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S1b</xref>). The results suggested that the 600K SoySNP array had high stability and accuracy for genotyping of soybean populations.</p></sec><sec id="pbi13975-sec-0004"><title>Constructing and genotyping soybean <styled-content style="fixed-case" toggle="no">RIL</styled-content> populations</title><p>To capture a comprehensive recombination landscape in soybean, we developed and genotyped eight RIL populations. The eight RIL populations comprised up to 1243 RILs from crosses between 13 soybean accessions, including one wild soybean accession, four soybean landrace accessions and eight soybean cultivars (Figure <xref rid="pbi13975-fig-0002" ref-type="fig">2a</xref>; Tables <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S1 and S2</xref>). To assess whether the genotyping results met the requirements for recombination event identification, we evaluated the SNPs based on their clustering performance (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S2</xref>). The investigation revealed that 61% of the total SNPs in the array were grouped into the ‘PolyHighResolution’ (PHR) cluster (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S2</xref>), which showed better performance than previous study (Wang <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0061" ref-type="bibr">2016</xref>) and the robustness of the SNP genotyping results.</p><fig position="float" fig-type="Figure" id="pbi13975-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Overview of meiotic recombination in soybean RIL populations. (a) Construction of eight soybean RIL populations. Different colours represent various parental genotypes. SSD, single‐seed descent. (b) Recombination map of Sui Nong No.14 × Enrei. The colour red represents the homozygous Sui Nong No.14 genotype, green indicates the homozygous Enrei genotype, yellow represents the heterozygous genotype, and grey indicates a missing genotype. (c) Recombination landscape in the soybean genome. Tracks from outer to inner circles represent the distribution of gene density (1), TE density (2), GC content (3) and recombination rate for eight soybean RIL populations (4‐11), including Sui Nong No.14 × Enrei (4), Hui Bu Zhi × Jin Dou No.23 (5), 1508‐101 × 1508‐102 (6), PI 518664 × PI 483463 (7), Dong Nong No.50 × Williams 82 (8), PI 548382 × Williams 82 (9), PI 437654 × Williams 82 (10) and PI 603336 × Williams 82 (11). The black blocks indicate pericentromeric regions.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PBI-21-606-g007.jpg"><?image-name PBI-21-606-g007.jpg?><?image-size 300459?><?image-md5 f6d45d9278404542277aed6f1715a8a1?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1190?><?image-original-width 1064?><?image-scaled-height 793?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/f136/11376863/f6d45d927840/PBI-21-606-g007.jpg?><?thumb-name PBI-21-606-g007.gif?><?thumb-size 8750?><?thumb-md5 098e53bf657919e1aeff729882ad041c?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 112?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/f136/11376863/098e53bf6579/PBI-21-606-g007.gif?></graphic></fig><p>Given the small proportion of missing data and genotype calling errors in the SNP array, we corrected the genotype errors or inferred missing genotypes by using relatively large flanking genotype blocks to further improve the accuracy of recombination breakpoint prediction. Based on these recombination breakpoints, we constructed a recombination map for each of the eight RIL populations (Figures <xref rid="pbi13975-fig-0002" ref-type="fig">2b</xref> and <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S3</xref>; Table <xref rid="pbi13975-supitem-0003" ref-type="supplementary-material">S3</xref>). To reduce redundant genotype information, a bin map was developed for each population, with the numbers of bins ranging from 2625 to 5700 (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S4</xref>). The majority of bins (77.1%) were shorter than 200 kb (Figure <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S4a</xref>) and 59.4% of bins contained no more than 10 genes (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S4b</xref>), suggesting a high resolution of the bin maps.</p><p>Using bins as markers, we further estimated the genetic distance of each bin map. Similar to results in previous studies (Lee <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0026" ref-type="bibr">2020</xref>; Qi <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0046" ref-type="bibr">2014</xref>), the genetic map length per RIL population varied from 2212.6 to 2840.5 cM (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S5</xref>; Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S4</xref>). The average distance between adjacent bins was 0.7 cM (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S4</xref>). The recombination rate was defined as the rate of total genetic distance estimated versus the physical length of the Williams 82 reference genome. The average recombination rate ranged from 2.3 cM/Mb in the PI 437654 × Williams 82 population to 3.0 cM/Mb in the 1508‐101 × 1508‐102 population, with an average of 2.6 cM/Mb (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S4</xref>).</p></sec><sec id="pbi13975-sec-0005"><title>Construction of the recombination landscape in soybean</title><p>Based on the inferred genotypes, a total of 64 912.5 recombination events were detected in the eight RIL populations, with an average number of 8114.1 events per population (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S4</xref>). Subsequently, we calculated the total number of recombination events (TRE) for RIL in each population. We determined that the average TRE remained relatively stable among the eight RIL populations, ranging from 48.4 in the PI 437654 × Williams 82 population to 58.6 in the 1508‐101 × 1508‐102 population (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S6</xref>; Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S4</xref>). In addition, overall, the TRE showed a normal distribution in each population (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S6</xref>).</p><p>We found that the recombination was significantly suppressed in pericentromeric regions compared with chromosome arms (Figure <xref rid="pbi13975-fig-0002" ref-type="fig">2c</xref>). Further investigation on the centromere and telomere regions demonstrated that the recombination rate showed a decline pattern from telomere to centromere across the chromosome (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S7a</xref>), which is consistent with previous studies (Rodgers‐Melnick <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0049" ref-type="bibr">2015</xref>; Zelkowski <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0070" ref-type="bibr">2019</xref>), indicating a conservation of recombination rate in different species. Additionally, the recombination rate was negatively correlated with transposable element (TE) density and GC content but positively correlated with gene density (Figures <xref rid="pbi13975-fig-0002" ref-type="fig">2c</xref> and <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S7b–d</xref>). These patterns were consistent with findings from other plants (Choi <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0008" ref-type="bibr">2013</xref>; Jordan <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0017" ref-type="bibr">2018</xref>; Lambing <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0022" ref-type="bibr">2017</xref>; Pan <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0043" ref-type="bibr">2016</xref>; Rowan <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0050" ref-type="bibr">2019</xref>), indicating that recombination was related to well‐known genomic features in plants (Lambing <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0022" ref-type="bibr">2017</xref>).</p><p>The number of recombination events has been reported to be associated with chromosome size in some plants, such as <italic toggle="yes">Arabidopsis thaliana</italic> (Rowan <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0050" ref-type="bibr">2019</xref>), rice (Ma <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0036" ref-type="bibr">2016</xref>), maize (Kianian <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0019" ref-type="bibr">2018</xref>) and potato (Marand <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0037" ref-type="bibr">2017</xref>). However, we did not observe an obvious linear relationship between the number of recombination events and chromosome size (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S7e</xref>). In soybean, approximately half the length of the chromosome is occupied by pericentromeric regions (Schmutz <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0051" ref-type="bibr">2010</xref>). To eliminate the suppressing effects of the large pericentromeric regions on recombination, we calculated the correlation between recombination events and chromosome arm length and found an increasing but not significant positive correlation (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S7f</xref>).</p><p>Non‐reciprocal recombination events, also called non‐crossovers (NCOs), also popularly occur (Gardiner <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0013" ref-type="bibr">2019</xref>; Wijnker <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0066" ref-type="bibr">2013</xref>; Yang <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0068" ref-type="bibr">2012</xref>). We tried to identify the NCOs according to previous methods (Gardiner <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0013" ref-type="bibr">2019</xref>; Li <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0030" ref-type="bibr">2019</xref>) using our SoySNP array genotyping data for each line. Overall, an average of 25 events for each RIL across the eight soybean populations was detected (Table <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S5</xref>). The event number is significantly lower than that of CO, which may be partly resulted from the limitation of our genotyping method. Consistent with that of CO events, NCOs were unevenly distributed along the genome but more prevalent in pericentromere regions (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S8a</xref>), indicating NCO played an important role in generation of genetic diversity and breaking linkages in these regions. Nevertheless, consistent to that of CO events, NCOs also showed negative correlation to GC content and TE density, but positive correlation to gene density (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S8b–d</xref>).</p><p>In most species, recombination is concentrated in specific genomic regions, also known as recombination hotspots (Baudat <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0002" ref-type="bibr">2013</xref>; Choi and Henderson, <xref rid="pbi13975-bib-0007" ref-type="bibr">2015</xref>). In this study, we detected a total of 132 hotspots distributed along 20 chromosomes via 1000 permutation tests (Figure <xref rid="pbi13975-fig-0003" ref-type="fig">3a</xref>; Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S6</xref>). Among these 132 hotspots, only two were shared among all populations, and furthermore, 46.2% of the hotspots belonged to only one population, demonstrating that these hotspots were population‐ or genotype‐specific (Figure <xref rid="pbi13975-fig-0003" ref-type="fig">3b</xref>). We further detected QTLs for recombination hotspot usage (the proportions of recombination events occurring in hotspots relative to the whole genome) and found only one QTL detected in two populations (Figure <xref rid="pbi13975-fig-0003" ref-type="fig">3c</xref>; Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S7</xref>). In addition, we identified a total of 13 QTLs controlling TRE from individual RIL populations. Nevertheless, no overlapping QTL was found among different populations (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S8</xref>). These results indicated that recombination activities might be subjected to specific genotype background in soybean RIL populations and crosses between proper soybean accessions could be used to elevate the recombination rate in specific genomic regions which would facilitate the breeding process by breaking linkage drag.</p><fig position="float" fig-type="Figure" id="pbi13975-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Genome‐wide and local recombination rate variation in the soybean genome. (a) The distribution of recombination hotspots identified from eight soybean RIL populations in the soybean genome. The gradient colours from white to red indicate an increasing number of RIL populations shared by a given hotspot. (b) Upset plot demonstrating the intersection of recombination hotspots between different RIL populations. Horizontal bars represent total number of recombination hotspots detected in each RIL population; numbers above vertical bars represent the count of hotspots shared by a given intersection of various RIL populations. (c) QTLs for recombination hotspot usage shared by eight RIL populations. Red number indicates the number of QTLs detected in two RIL populations (PI 548382 × Williams 82 and 1508‐101 × 1508‐102). (d) Overlaps between recombination events and SVs in the Hui Bu Zhi × Jin Dou No.23 population. The red dashed line indicates average number of overlaps between observed recombination events and SVs. The green dashed line represents the average number of overlaps between SVs and random recombination events that matched the distributions of observed recombination events.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="PBI-21-606-g006.jpg"><?image-name PBI-21-606-g006.jpg?><?image-size 129631?><?image-md5 e15850ae6ecf3de8cbc978d1b74d8560?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 995?><?image-original-width 1064?><?image-scaled-height 663?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/f136/11376863/e15850ae6ecf/PBI-21-606-g006.jpg?><?thumb-name PBI-21-606-g006.gif?><?thumb-size 4901?><?thumb-md5 17c776b25f18d6766b52cb4b576a1c00?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 94?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/f136/11376863/17c776b25f18/PBI-21-606-g006.gif?></graphic></fig><p>It has been reported that structural variants (SVs) could influence the distribution of recombination events (Choi <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0008" ref-type="bibr">2013</xref>; Rowan <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0050" ref-type="bibr">2019</xref>). Our previous study detected extensive SVs among soybean natural population (Liu <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0032" ref-type="bibr">2020</xref>; Liu and Tian, <xref rid="pbi13975-bib-0033" ref-type="bibr">2020</xref>). To determine the effect of SVs on recombination events, we investigated the SVs between the parents of the eight RIL populations and identified an average of 5867 SVs for each parent pair (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S9</xref>). Interestingly, we found that the regions with SVs in each parent pair had fewer internal recombination events than expected (Figures <xref rid="pbi13975-fig-0003" ref-type="fig">3d</xref> and <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S10</xref>), indicating that recombination events tended not to occur in the regions of SVs.</p></sec><sec id="pbi13975-sec-0006"><title>Meiotic recombination preferentially occurs in the promoter regions of transcriptionally active genes</title><p>Benefiting from the high density of SNP markers in this assay and the large population size, we obtained a comprehensive high‐resolution recombination map that contained 5636 recombination sites (defined as the midpoint of the recombination interval) with a recombination interval length ≤2 kb (average: 1.37 kb). The high‐resolution events greatly mirrored the distribution of all events (Figures <xref rid="pbi13975-fig-0002" ref-type="fig">2c</xref> and <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S11</xref>). The number of high‐resolution recombination events identified in the study is much larger than that in <italic toggle="yes">Arabidopsis thaliana</italic> (Shilo <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0054" ref-type="bibr">2015</xref>), maize (Kianian <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0019" ref-type="bibr">2018</xref>) and potato (Marand <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0037" ref-type="bibr">2017</xref>), thus laying a solid foundation for further investigations of the fine‐scale genomic features associated with recombination events in soybean.</p><p>Interestingly, we found that 75.5% of high‐resolution recombination events overlapped with genic regions (including 6 kb flanking regions of a gene and the gene body) (Figure <xref rid="pbi13975-fig-0004" ref-type="fig">4a</xref>). To test whether this overlap was by chance, we performed a simulation of the random sites that matched the distribution of high‐resolution recombination events across the whole genome via a Monte Carlo (MC) procedure (10 000×; the random simulation sites are referred to as MC random sites) approach and then calculated the overlap rate between genic/intergenic regions and recombination events and MC random sites. In contrast to that in intergenic regions, the occurrence frequency of recombination events was higher in genic regions than expected by chance, suggesting that recombination events in soybean preferentially occur in genic regions (Figure <xref rid="pbi13975-fig-0004" ref-type="fig">4a</xref>). To investigate the relationship between recombination and genes in more detail, genic regions was subdivided into the six categories: 3 kb upstream of the gene start, 5′ untranslated region (UTR), coding sequence (CDS), intron, 3′ UTR and 3 kb downstream of the gene end. The simulation results showed the highest frequency of events in 5′ UTRs (1.66 times that in the random dataset; empirical, <italic toggle="yes">P</italic> &lt; 1.0 e<sup>−4</sup>), followed by 3 kb upstream of the gene start, 3 kb downstream of the gene end, 3′ UTRs, CDSs and introns (Figure <xref rid="pbi13975-fig-0004" ref-type="fig">4a</xref>). Furthermore, an obvious peak was observed near transcription start sites (TSSs) (Figure <xref rid="pbi13975-fig-0004" ref-type="fig">4b</xref>). Therefore, these results indicated recombination tended to occur in gene promoter in soybean.</p><fig position="float" fig-type="Figure" id="pbi13975-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Relationship of fine‐scale genomic features with high‐resolution recombination events in soybean. (a) Association of high‐resolution recombination events with different genomic features against random sets (permutation tests). Error bars indicate the standard deviation of 10 000 permutation tests. Genic region includes 3 kb upstream of a gene start, 5′ UTR, CDS, intron, 3′ UTR and 3 kb downstream of a gene end. The number above vertical bars represents the ratio of high‐resolution recombination events to random sites. The midpoint of a high‐resolution recombination interval was used to calculate the number of overlap with genomic features. (b) The distribution of recombination frequency relative to all protein‐coding genes in soybean. TSS, transcription start site. TTS, transcription termination site. (c) Comparisons of the proportion of expressed genes between recombination‐related gene set and randomly selected gene set. Genes with FPKM values &gt;0.5 were considered as expressed genes. Error bars indicate the standard deviation of 10 000 permutations for random genes. (d) The distribution of SNP density across high‐resolution recombination sites and in flanking 5 kb regions. (e) Nucleotide diversity distribution across high‐resolution recombination sites and in flanking 5 kb regions.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="PBI-21-606-g002.jpg"><?image-name PBI-21-606-g002.jpg?><?image-size 159787?><?image-md5 9dec23ff6ae64957f422367200740f43?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1350?><?image-original-width 1064?><?image-scaled-height 900?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/f136/11376863/9dec23ff6ae6/PBI-21-606-g002.jpg?><?thumb-name PBI-21-606-g002.gif?><?thumb-size 5166?><?thumb-md5 75bf78cdec8383dcdd3d19506f466ae7?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 127?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/f136/11376863/75bf78cdec83/PBI-21-606-g002.gif?></graphic></fig><p>We defined these genes or their flanking 3 kb regions that overlapped with recombination sites as recombination‐related genes in this study. To determine the potential functions of these genes, we first performed Gene Ontology (GO) analysis, and we did not find significant terms that were overrepresented among these genes. Subsequently, we investigated the transcriptional activities of these recombination‐related genes using our previously reported transcriptome dataset of 28 samples from different tissues (Shen <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0053" ref-type="bibr">2014</xref>) and surprisingly found that the proportion of expressed genes was higher than expected by chance (Figure <xref rid="pbi13975-fig-0004" ref-type="fig">4c</xref>), indicating that recombination was more likely to target transcriptionally active genes in soybean.</p><p>Genic regions usually are highly evolutionarily conserved (Monroe <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0040" ref-type="bibr">2022</xref>), and we inferred that genomic regions spanning recombination sites were under purifying selection. We then investigated the distribution of SNPs across the recombination sites using previous resequencing data of 302 representative soybean accessions (Zhou <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0071" ref-type="bibr">2015</xref>). We determined that the SNP density at recombination sites was much lower than that in flanking regions (Figure <xref rid="pbi13975-fig-0004" ref-type="fig">4d</xref>). Furthermore, genomic regions near recombination sites possessed lower genetic diversity than their vicinity (Figure <xref rid="pbi13975-fig-0004" ref-type="fig">4e</xref>). These results indicated that recombination sites were relatively conserved and under purifying selection in soybean.</p></sec><sec id="pbi13975-sec-0007"><title>
+<styled-content style="fixed-case" toggle="no">Poly‐A</styled-content> and <styled-content style="fixed-case" toggle="no">AT</styled-content>‐rich motifs are associated with recombination frequency at gene promoters</title><p>Recombination sites may be associated with specific DNA motifs in different species (Choi <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0008" ref-type="bibr">2013</xref>; Kianian <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0019" ref-type="bibr">2018</xref>; Lawrence <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0024" ref-type="bibr">2017</xref>; Shilo <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0054" ref-type="bibr">2015</xref>; Wijnker <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0066" ref-type="bibr">2013</xref>; Zelkowski <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0070" ref-type="bibr">2019</xref>). To investigate whether specific DNA motifs were enriched at recombination sites in soybean, <italic toggle="yes">de novo</italic> motif discovery was performed for high‐resolution recombination events using MEME software (Bailey <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0001" ref-type="bibr">2009</xref>). The analysis showed that two distinct motifs were overrepresented among recombination sites: poly‐A and AT‐rich motifs (Figure <xref rid="pbi13975-fig-0005" ref-type="fig">5a</xref>). Investigation of the global distribution of these two motifs showed that both exhibited preferential distribution in euchromatic regions at the chromosome level, similar to that of recombination events (Figures <xref rid="pbi13975-fig-0005" ref-type="fig">5b</xref> and S11). In addition, interestingly, we found that all these motifs were significantly overrepresented at gene promoters (Figure <xref rid="pbi13975-fig-0005" ref-type="fig">5c,d</xref>), consistent with the enrichment of recombination frequency at gene promoters. These results indicated that to some extent poly‐A and AT‐rich motifs might promote the formation of recombination at gene promoters.</p><fig position="float" fig-type="Figure" id="pbi13975-fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>DNA motifs identified in the vicinity of high‐resolution recombination sites. (a) Enrichment of poly‐A and AT‐rich motifs was found in high‐resolution recombination intervals using MEME. (b) The distribution of the two motifs and high‐resolution recombination events on chromosome 1. (c, d) The distribution of Poly‐A (c) and AT‐rich (d) motifs over transcription units and their flanking regions. TSS, transcription start site. TTS, transcription termination site. Red lines indicate the distribution of recombination‐related motifs over gene bodies and their flanking regions. Green lines represent the distribution of random motifs via simulation.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="PBI-21-606-g005.jpg"><?image-name PBI-21-606-g005.jpg?><?image-size 78886?><?image-md5 06129f51cf3f6ab03d9528e503e25bb8?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 727?><?image-original-width 1064?><?image-scaled-height 484?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/f136/11376863/06129f51cf3f/PBI-21-606-g005.jpg?><?thumb-name PBI-21-606-g005.gif?><?thumb-size 3845?><?thumb-md5 798c8fadfd7c56feb4a73cd763fbb2b9?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 117?><?thumb-cloudpmc-urn urn:cdn:blobs/f136/11376863/798c8fadfd7c/PBI-21-606-g005.gif?></graphic></fig></sec><sec id="pbi13975-sec-0008"><title>Chromatin accessibility promotes recombination formation in soybean</title><p>It is well known that chromatin accessibility is significantly associated with gene expression in plants (Lu <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0034" ref-type="bibr">2017</xref>, <xref rid="pbi13975-bib-0035" ref-type="bibr">2019</xref>). The phenomenon in which recombination events tended to occur in genic regions with active gene transcriptional states indicated that recombination may be associated with chromatin signatures. To test this hypothesis, we carried out a state‐of‐the‐art assay for transposase‐accessible chromatin using sequencing (ATAC‐seq) to infer DNA accessibility near recombination sites (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S9</xref>) and investigated the relationship between recombination and DNA accessibility at the genome‐wide level. The result showed a strong correlation between the recombination events and DNA accessibility (Figure <xref rid="pbi13975-fig-0006" ref-type="fig">6a,b</xref>).</p><fig position="float" fig-type="Figure" id="pbi13975-fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Relationship between recombination events and epigenetic modifications at the chromosome level. (a) Circos plot of high‐resolution recombination events and epigenetic modifications. Tracks from outer to inner circles represent the distribution of high‐resolution recombination events (1), ATAC‐seq (2), H3K4me3 (3), CpG (4), CHG (5), CHH (6), H2A.Z (7), H3K14ac (8), H3K27ac (9), H3K27me3 (10), H3K36me3 (11), H3K4me1 (12), H3K56ac (13), H3K9me3 (14) and H4K12ac (15). Reads counts and DNA methylation levels were counted based on the non‐overlapping 200 kb genomic regions. The black blocks indicate pericentromeric regions. (b) Correlation coefficient heatmap for recombination events with chromatin accessibility and epigenetic modifications.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="PBI-21-606-g003.jpg"><?image-name PBI-21-606-g003.jpg?><?image-size 119314?><?image-md5 7cf71543f75d2eaee8a99f8dc52a9883?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 710?><?image-original-width 1064?><?image-scaled-height 473?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/f136/11376863/7cf71543f75d/PBI-21-606-g003.jpg?><?thumb-name PBI-21-606-g003.gif?><?thumb-size 5792?><?thumb-md5 f79081f25f123bc7c45ddde3f2bcdf6c?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 119?><?thumb-cloudpmc-urn urn:cdn:blobs/f136/11376863/f79081f25f12/PBI-21-606-g003.gif?></graphic></fig><p>Accessible chromatin regions (ACRs) are regions that show significantly reduced nucleosome occupancy compared with that in the whole genome. In this study, we identified 35 865 ACRs and, interestingly, found significant overlaps (empirical, <italic toggle="yes">P</italic> &lt; 1.0 e<sup>−4</sup>) between high‐resolution recombination sites and ACRs relative to randomly sampled sites (Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7a</xref>). Furthermore, the shortest distance between recombination sites and ACRs was much shorter than random expectation (empirical, <italic toggle="yes">P</italic> &lt; 1.0 e<sup>−4</sup>; Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7b,c</xref>), indicating that recombination events occurred much closer to nucleosome‐depleted regions.</p><fig position="float" fig-type="Figure" id="pbi13975-fig-0007" orientation="portrait"><label>Figure 7</label><caption><p>Fine‐scale epigenomic features are associated with high‐resolution recombination events in soybean. (a) Overlap analyses for accessible chromatin regions (ACRs) and H3K4me3 peaks with recombination sites. Red dashed lines indicate the average number of overlaps between observed high‐resolution recombination events and ACRs or H3K4me3 peaks. Green dashed lines indicate the average number of overlaps between randomly sampled sites and ACRs or H3K4me3 peaks. (b) The shortest distance from recombination sites to ACRs and H3K4me3 peaks. Red dashed lines indicate the average value of the shortest distance from recombination sites to ACRs or H3K4me3 peaks. Green dashed lines indicate the average value of the shortest distance from randomly sampled sites to ACRs or H3K4me3 peaks. (c) An ACR and an H3K4me3 peak co‐localized with recombination events in regions near the transcription start site (TSS) of <italic toggle="yes">Glyma.16G074200.1</italic>. (d) Epigenetic status across high‐resolution recombination sites and randomly selected sites. Total read counts or methylation level for 2 kb genomic regions centred on recombination sites were compared to random sites. CPM, counts per million. (e) The distribution of normalized read counts for ATAC‐seq, different histone modifications and histone variant H2A.Z across recombination sites and in flanking regions compared to random sites. (f) Average profiles of normalized DNA methylation levels across recombination sites and in their flanking regions compared to random sites.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="PBI-21-606-g004.jpg"><?image-name PBI-21-606-g004.jpg?><?image-size 143584?><?image-md5 753bd843ad58a8b1614bc6d42a59d22f?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 984?><?image-original-width 1064?><?image-scaled-height 656?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/f136/11376863/753bd843ad58/PBI-21-606-g004.jpg?><?thumb-name PBI-21-606-g004.gif?><?thumb-size 4578?><?thumb-md5 863709b46c3ff1997564fedc5ae841cd?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 92?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/f136/11376863/863709b46c3f/PBI-21-606-g004.gif?></graphic></fig><p>To determine whether the accessible chromatin state was significantly associated with recombination, we calculated normalized counts per million (CPM) for mapped reads in 10 kb flanking regions of recombination sites and MC random sites. The result indicated that recombination sites have higher CPM than random sites (empirical, <italic toggle="yes">P</italic> &lt; 1.0 e<sup>−4</sup>; Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7d</xref>). In addition, ATAC‐seq signals were significantly elevated at recombination sites compared with their flanking regions (Wilcoxon signed‐rank test, <italic toggle="yes">P</italic> &lt; 2.2 e<sup>−16</sup>; Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7e</xref>), indicating that decreasing nucleosome occupancy was strongly associated with the occurrence of recombination. Therefore, chromatin accessibility appears to have significant effects on meiotic recombination in soybean.</p></sec><sec id="pbi13975-sec-0009"><title>Epigenetic context of meiotic recombination</title><p>As the number of ACRs was far greater than that of recombination events in each RIL (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S6</xref>), chromatin accessibility may be necessary but not sufficient for recombination formation. We speculated that other epigenetic factors are likely involved in recombination pathways in soybean. H3K4me3 is known to be an active epigenetic mark and shows a close relationship with recombination activities in both animals (Baudat <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0002" ref-type="bibr">2013</xref>) and plants (Yelina <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0069" ref-type="bibr">2015</xref>). To precisely determine the relationship of H3K4me3 modifications with recombination in soybean, Cleavage Under Targets and Tagmentation (CUT&amp;Tag) technology was applied to investigate the enrichment of H3K4me3 (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S9</xref>). A positive correlation between recombination and H3K4me3 level was observed at the chromosome level (Figure <xref rid="pbi13975-fig-0006" ref-type="fig">6</xref>). Further investigation identified a total of 69 040 H3K4me3 peaks that significantly overlapped with recombination sites, which exhibited a shorter distance to recombination sites than MC random sites (empirical, <italic toggle="yes">P</italic> &lt; 1.0 e<sup>−4</sup>; Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7a–c</xref>). We further compared H3K4me3 levels between high‐resolution recombination sites and random sites. A higher H3K4me3 level was found at recombination sites (empirical, <italic toggle="yes">P</italic> &lt; 1.0 e<sup>−4</sup>; Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7d</xref>). Next, we profiled the distribution of H3K4me3 centred on recombination sites and found significant enrichment of H3K4me3 at recombination sites compared to flanking regions (Wilcoxon signed‐rank test, <italic toggle="yes">P</italic> &lt; 2.2 e<sup>−16</sup>; Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7e</xref>). Collectively, these results demonstrated that the H3K4me3 level was strongly positively correlated with recombination rate at the fine scale.</p><p>In contrast to H3K4me3, DNA methylation acts as a classical repressing epigenetic mark when located in gene promoters and has been reported to play a crucial role in controlling meiotic recombination. To uncover the DNA methylation level at recombination sites, whole‐genome bisulphite sequencing (WGBS) was performed with an average depth of &gt;64× (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S9</xref>). At the genome‐wide level, DNA methylation was negatively correlated with recombination frequency (Figure <xref rid="pbi13975-fig-0006" ref-type="fig">6</xref>). As expected, we found that the DNA methylation level of all three contexts (CpG, CHG and CHH, H = A, T or C) in the recombination sites was lower than that expected by chance (empirical, <italic toggle="yes">P</italic> &lt; 1.0 e<sup>−4</sup>; Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7d</xref>) and was lower than that of flanking regions (Wilcoxon signed‐rank test, <italic toggle="yes">P</italic> &lt; 2.2 e<sup>−16</sup>; Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7f</xref>), indicating that DNA methylation may inhibit homologous recombination in soybean. Observations for these three sequence contexts in this study were in agreement with those in maize (Kianian <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0019" ref-type="bibr">2018</xref>) but different from those in rice except CpG context (Marand <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0038" ref-type="bibr">2019</xref>), suggesting dissimilarities among soybean, maize and rice recombination maps.</p><p>To obtain the most comprehensive views of the relationships between more histone modifications and the recombination rate, we conducted a CUT&amp;Tag experiment for H3K9me3 (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S9</xref>) and collected additional publicly available next‐generation sequencing (NGS) data of histone variant and different histone modifications (Lu <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0035" ref-type="bibr">2019</xref>; Wang <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0063" ref-type="bibr">2021</xref>), including H2A.Z, H3K14ac, H3K27ac, H3K27me3, H3K56ac, H4K12ac, H3K36me3 and H3K4me1. At the chromosome scale, we found positive correlations between all these modifications and recombination frequency (Figure <xref rid="pbi13975-fig-0006" ref-type="fig">6</xref>). Of these modifications, H3K36me3 and H3K4me1 may confer a negative effect on the formation of meiotic recombination at the fine scale (Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7d,e</xref>), which was different from the observations at the chromosome scale, indicating that a high‐resolution recombination map may provide a more precise picture of the relationship between epigenetic context and recombination rate.</p><p>To further reveal the correlation between recombination in genic regions and epigenetic state, we profiled the chromatin accessibility, DNA methylation, histone variant and histone modification level across genic regions. As expected, elevated chromatin accessibility, the histone variant H2A.Z and histone modification level, including that for H3K4me3, H3K9me3, H3K14ac, H3K27ac, H3K27me3, H3K56ac and H4K12ac, were found in recombination‐related genes compared to randomly selected genes (Wilcoxon signed‐rank test, <italic toggle="yes">P</italic> &lt; 3.0 e<sup>−9</sup>; Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S12a</xref>). However, DNA methylation, H3K36me3 and H3K4me1 showed lower levels (Wilcoxon signed‐rank test, <italic toggle="yes">P</italic> &lt; 1.8 e<sup>−19</sup>; Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S12</xref>), indicating that these modifications may prevent recombination occurrence in genic regions.</p><p>The recombination events and epigenetic marks tended to occur in genic regions, which suggest that the correlations between recombination and epigenetic modifications may be artefacts. To eliminate this possibility, we extracted only the high‐resolution recombination sites (1382 sites) that located in intergenic regions (genomic regions &gt;3 kb from protein‐coding genes) and investigated the chromatin state of intergenic recombination sites. We found, except H3K4me1, that the distributions of the epigenetic marks in intergenic recombination sites were similar to that from all high‐resolution recombination sites (Figure <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S13</xref>), indicating that the active chromatin state and epigenetic modifications are natural characteristics of recombination sites in soybean. In addition, given that the majority of recombination sites located in genic regions, we thus asked whether these intergenic recombination events also happened in loci that expressed non‐coding RNA (ncRNA) transcripts. We collected soybean long non‐coding RNA (lncRNA) transcripts from two previous studies (Golicz <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0015" ref-type="bibr">2018</xref>; Lin <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0031" ref-type="bibr">2020</xref>) and found that a total of 70 lncRNA transcripts overlapped with intergenic recombination sites (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S10</xref>), indicating a potential relationship between meiotic recombination and lncRNA transcription.</p></sec></sec><sec sec-type="discussion" id="pbi13975-sec-0010"><title>Discussion</title><p>In general, meiotic recombination is non‐randomly distributed along the chromosome and tends to cluster in certain DNA regions, forming recombination hotspots. In multiple mammalian species, the location of recombination hotspots is determined by <italic toggle="yes">PRMD9</italic> action (Paigen and Petkov, <xref rid="pbi13975-bib-0042" ref-type="bibr">2018</xref>). Although plants have no clear <italic toggle="yes">PRMD9</italic> homologues, recombination hotspots are also frequently detected in their genomes (Choi <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0008" ref-type="bibr">2013</xref>; Marand <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0038" ref-type="bibr">2019</xref>; Pan <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0043" ref-type="bibr">2016</xref>). Similarly, we identified 132 hotspots in the soybean genome (Figure <xref rid="pbi13975-fig-0003" ref-type="fig">3a</xref>), suggesting that the mechanism underlying the formation of these recombination hotspots is independent of <italic toggle="yes">PRMD9</italic> and not clear. In addition, these hotspots showed obvious local recombination variations among various soybean populations (Figure <xref rid="pbi13975-fig-0003" ref-type="fig">3b</xref>). Our results further revealed that extensive SVs between soybean accessions could impact local recombination patterns via suppression of adjacent recombination events (Figures <xref rid="pbi13975-fig-0003" ref-type="fig">3d</xref> and <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S10</xref>). In addition to SVs, the diversity of nucleolus organizer regions (NORs) across maize lines results in a locally reduced recombination rate (Bauer <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0003" ref-type="bibr">2013</xref>). Thus, the extent to which other genomic structural elements, such as NORs, shape the recombination landscape needs to be comprehensively investigated in soybean.</p><p>Recombination events tend to occur in open chromatin regions in soybean (Figure <xref rid="pbi13975-fig-0007" ref-type="fig">7a–c</xref>) as well as <italic toggle="yes">Arabidopsis</italic> (Choi <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0008" ref-type="bibr">2013</xref>; Wijnker <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0066" ref-type="bibr">2013</xref>), maize (Kianian <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0019" ref-type="bibr">2018</xref>), potato (Marand <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0037" ref-type="bibr">2017</xref>) and rice (Marand <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0038" ref-type="bibr">2019</xref>). In this study, we further revealed the comprehensive and detailed relationships of the recombination rate with DNA methylation and chromatin structure at both the chromosome scale and fine scale (Figures <xref rid="pbi13975-fig-0006" ref-type="fig">6</xref>, <xref rid="pbi13975-fig-0007" ref-type="fig">7</xref>, <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S12</xref> and <xref rid="pbi13975-supitem-0001" ref-type="supplementary-material">S13</xref>), showing that the combinatorial interaction of these factors shaped the recombination landscape in genic regions, especially at promoters, in soybean. Recently, chromosome organization was reported to be linked to meiotic recombination (Patel <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0044" ref-type="bibr">2019</xref>; Zuo <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0072" ref-type="bibr">2021</xref>), suggesting the complexity of the regulatory mechanism for recombination in eukaryotes. In <italic toggle="yes">Arabidopsis</italic>, the recombination rate was manipulated in large‐scale and non‐specific regions by genetic disruption of the DNA methylation and histone modification pathway (Underwood <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0058" ref-type="bibr">2018</xref>). Here, our presentation of the comprehensive epigenetic profile at recombination sites in soybean will enhance our knowledge of the relationship between epigenetic modifications and recombination events, which will facilitate the utilization and modification of recombination in soybean breeding.</p><p>In the crop breeding process, the phenomenon in which desirable traits are tightly linked to one or more undesirable traits is frequently observed, which might be caused by linkage between adjacent alleles. For instance, our previous study revealed widespread genetic interactions among various alleles in soybean (Fang <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0009" ref-type="bibr">2017</xref>). In the process of crop breeding and improvement, breeders desire to break linkage drags between two or more specific genetic loci. Increasing knowledge of how genomic and epigenetic contexts influence recombination frequency would enhance our ability to control recombination activities and thus help overcome this difficult problem.</p><p>In this study, two motifs, namely, poly‐A and AT‐rich motifs, were overrepresented at recombination sites and gene promoters (Figure <xref rid="pbi13975-fig-0005" ref-type="fig">5</xref>). These motifs facilitated the occurrence of recombination at gene promoters possibly by serving as binding sites of transcription factors involved in the recombination pathway. In addition, it has been reported that poly‐A and AT‐rich sequences facilitate the formation of local accessible regions by decreasing nucleosome occupancy (Field <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0012" ref-type="bibr">2008</xref>; Segal and Widom, <xref rid="pbi13975-bib-0052" ref-type="bibr">2009</xref>). In <italic toggle="yes">Arabidopsis</italic>, A‐rich and CTT repeat motifs were repeatedly identified in two independent studies (Choi <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0008" ref-type="bibr">2013</xref>; Shilo <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0054" ref-type="bibr">2015</xref>) and respectively overrepresented at promoters and gene bodies (Shilo <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0054" ref-type="bibr">2015</xref>), indicating the potential consistency and inconsistency of the recombination mechanism between these two species.</p></sec><sec sec-type="methods" id="pbi13975-sec-0011"><title>Methods</title><sec id="pbi13975-sec-0012"><title>Plant materials and growing conditions</title><p>A total of eight soybean RIL populations were derived from crosses between eight soybean cultivars (Sui Nong No.14, Enrei, Jin Dou No.23, 1508‐101, 1508‐102, PI 518664, Dong Nong No.50 and Williams 82), four soybean landraces (Hui Bu Zhi, PI 548382, PI 437654 and PI 603336) and one wild soybean (PI 483463) followed by nine generations of self‐fertilization (Figure <xref rid="pbi13975-fig-0002" ref-type="fig">2a</xref>; Tables <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S1</xref> and <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S2</xref>). These RILs and their parental lines were planted in the experimental fields in Beijing (39° N, 116° E).</p></sec><sec id="pbi13975-sec-0013"><title>Development of the <styled-content style="fixed-case" toggle="no">600K SoySNP</styled-content> array and genotyping of the populations</title><p>We selected high‐quality SNPs from a previous study (Fang <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0009" ref-type="bibr">2017</xref>; Zhou <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0071" ref-type="bibr">2015</xref>) according to several criteria described in Figure <xref rid="pbi13975-fig-0001" ref-type="fig">1a</xref>, and a total of 600 009 SNPs were used to develop the 600K SoySNP array by CapitalBio Technology. The variant effects of these high‐quality SNPs were determined on the basis of gene annotations of the Williams 82 reference genome (Wm82.a2.v1) (Schmutz <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0051" ref-type="bibr">2010</xref>) via ANNOVAR with default parameters (Wang <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0062" ref-type="bibr">2010</xref>).</p><p>Young leaves were sampled to extract high‐quality genomic DNA through the modified cetyl‐trimethyl ammonium bromide (CTAB) method. DNA samples from the parents and their derived populations were diluted to 20 ng/μL and genotyped with the 600K SoySNP array. The signal intensity data of each probe in the array were reported in CEL files, which were analysed with Axiom Analysis Suite (v.1.1.0.616) for quality control and genotype calling. Samples with a Dish value &gt;0.85 and SNP call rates &gt;95% were retained for subsequent analysis.</p></sec><sec id="pbi13975-sec-0014"><title>Genome resequencing and identification of nucleotide variations between parental accessions</title><p>Resequencing data from 13 parents were mapped to the soybean reference genome (Wm82.a2.v1) (Schmutz <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0051" ref-type="bibr">2010</xref>) by BWA‐MEM (parameter: ‐M) (Li and Durbin, <xref rid="pbi13975-bib-0027" ref-type="bibr">2009</xref>). We further filtered low quality (mapping quality score &lt; 20) using SAMtools v.1.3.1 (Li <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0028" ref-type="bibr">2009</xref>) and duplicated read through Sambamba (Tarasov <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0056" ref-type="bibr">2015</xref>). SNPs were called using the HaplotypeCaller module in the GATK software (McKenna <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0039" ref-type="bibr">2010</xref>) according to a previously developed pipeline (Liu <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0032" ref-type="bibr">2020</xref>).</p><p>Based on the high‐quality alignment results, we further identified candidate SVs, including deletions, insertions and inversions, between the two parents for each RIL population by delly v.0.8.7 (Rausch <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0048" ref-type="bibr">2012</xref>), lumpy v.0.3.1 (Layer <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0025" ref-type="bibr">2014</xref>) and manta v.1.6.0 (Chen <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0006" ref-type="bibr">2016</xref>) with at least three supported reads and lengths &gt;50 bp. For each parent pair, SV calls from these three software programs were merged using SURVIVOR v.1.0.7 (parameters: minimum distance of 1 kb and same SV type) (Jeffares <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0016" ref-type="bibr">2017</xref>). Finally, SVs identified by two or three tools were retained.</p></sec><sec id="pbi13975-sec-0015"><title>Generation of recombination maps and linkage maps</title><p>In order to generate recombination maps, SNPs that belonged to homozygous genotype but were different between parental lines were selected as candidate markers. Among these markers, SNPs with the ratio of missing genotypes &gt;0.2 and the ratio of heterozygous genotypes &gt;0.2 in each population were further filtered. In addition, we also performed chi‐square tests for each SNP with the expected segregation ratios of 1:1 in the RIL population and discarded SNPs that significantly deviated from this expected ratio (<italic toggle="yes">P</italic> &lt; 0.01). In final, an average of 139 490 high confidence polymorphic SNPs between the two parents were kept for identification of recombination events (Table <xref rid="pbi13975-supitem-0002" ref-type="supplementary-material">S4</xref>).</p><p>For each RIL, continuous SNPs originating either from the one of two parents or both parents were merged into a single genotype block. Missing or error genotypes were further imputed on the basis of flanking genotype blocks. According to genotype information, recombination events for each line were calculated for two scenarios according to a previous study (Pan <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0043" ref-type="bibr">2016</xref>): (i) the two genotypes of adjacent blocks were homozygous but different, and one recombination event was considered to occur; and (ii) either genotype was heterozygous, and a 0.5 recombination event was assumed to happen.</p><p>According to the recombination breakpoint assumed at the transition between adjacent and different genotype blocks, we constructed a recombination map and bin map for each RIL population. Considering bins as genetic markers, the linkage maps were created using the est.map function in R/qtl package (Broman <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0005" ref-type="bibr">2003</xref>) with the Kosambi mapping method.</p></sec><sec id="pbi13975-sec-0016"><title>Identification of centromeric regions and telomeres</title><p>We identified centromere and telomere regions for each chromosome by mapping the two centromere‐specific satellite repeats (CentGm‐1 and CentGm‐2) (Gill <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0014" ref-type="bibr">2009</xref>; Tek <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0057" ref-type="bibr">2010</xref>) and the telomeric repeat (AAACCCT and AGGGTTT) (Valliyodan <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0060" ref-type="bibr">2019</xref>) by BLASTN respectively.</p></sec><sec id="pbi13975-sec-0017"><title>
+<styled-content style="fixed-case" toggle="no">QTL</styled-content> mapping for recombination hotspot usage and <styled-content style="fixed-case" toggle="no">TRE</styled-content>
+</title><p>To identify genetic factors influencing recombination variation in soybean, the recombination hotspot usage and TRE for each RIL were considered as traits and QTL analyses were performed with the scanning step of 1.0 cM and IM‐ADD method implemented in QTL IciMapping v.4.2.53 (Li <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0029" ref-type="bibr">2007</xref>). The threshold for LOD was set at 2.5. The confidence interval (CI) of each QTL was determined by a 1.0 LOD‐drop support region.</p></sec><sec id="pbi13975-sec-0018"><title>Nucleotide diversity analysis</title><p>SNP density across recombination sites was calculated with a window size of 500 bp and a step length of 50 bp using SNP datasets from our previous study (Zhou <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0071" ref-type="bibr">2015</xref>). In addition, nucleotide diversity analysis with a sliding window of 1 kb and a step size of 50 bp was performed with PopGenome (Pfeifer <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0045" ref-type="bibr">2014</xref>).</p></sec><sec id="pbi13975-sec-0019"><title>Motif <italic toggle="no">de novo</italic> analysis</title><p>To identify motifs in recombination sites, high‐resolution recombination intervals with the lengths &lt;= 2 kb were kept. All these intervals were extracted from the Williams 82 reference genome (Wm82.a2.v1) and then provided to MEME software (Bailey <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0001" ref-type="bibr">2009</xref>) with the random recombination events as a background. Motifs with an <italic toggle="yes">E</italic>‐value cut‐off &lt;1 e<sup>−5</sup> and at least 50 sites detected were retained. In order to determine the distribution of these motifs along chromosomes, we mapped the positional weight matrix for each motif onto soybean genome by the MOODS tool (Korhonen <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0020" ref-type="bibr">2009</xref>) with <italic toggle="yes">P</italic> value &lt;0.001.</p></sec><sec id="pbi13975-sec-0020"><title>Estimation of recombination rates and identification of recombination hotspots</title><p>The recombination rate (cM/Mb) was defined as the genetic distance (cM) per 1 Mb of physical distance. When calculating the local recombination rate, a window size of 2 Mb with a walking distance of 1 Mb was adopted. Under the null hypothesis that the occurrence of recombination events across the whole soybean genome was random, 1000 permutation tests were conducted to determine the threshold for recombination hotspots at a significance level of 0.05.</p></sec><sec id="pbi13975-sec-0021"><title>
+<styled-content style="fixed-case" toggle="no">MethylC</styled-content>‐seq library construction and <styled-content style="fixed-case" toggle="no">DNA</styled-content> methylation analysis</title><p>The MethylC‐seq libraries were constructed according to a previous report (Urich <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0059" ref-type="bibr">2015</xref>) with two biological replicates and sequenced on the Illumina NovaSeq 6000 platform. The raw sequencing reads were filtered and trimmed by Trimmomatic (Bolger <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0004" ref-type="bibr">2014</xref>). Through Bismark (Krueger and Andrews, <xref rid="pbi13975-bib-0021" ref-type="bibr">2011</xref>), trimmed reads were aligned to the reference genome (Wm82.a2.v1). After removing duplicate reads using Sambamba (Tarasov <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0056" ref-type="bibr">2015</xref>), the methylation level was calculated based on the methylation information for each cytosine site.</p></sec><sec id="pbi13975-sec-0022"><title>
+<styled-content style="fixed-case" toggle="no">ATAC</styled-content>‐seq experiments, <styled-content style="fixed-case" toggle="no">CUT</styled-content>&amp;Tag assays and data processing</title><p>ATAC‐seq experiments were performed as described previously (Lu <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0034" ref-type="bibr">2017</xref>) with two biological replicates. For each replicate, approximately 100 mg of flower buds with a length of 2–4 mm from the soybean accession Williams 82 were harvested and immediately chopped with a razor blade and placed in 0.2 mL pre‐chilled lysis buffer (25 mM Tris–HCl pH 7.6, 0.44 M sucrose, 10 mM MgCl<sub>2</sub>, 0.1% Triton‐X, 10 mM beta‐mercaptoethanol). We further filtered the chopped slurry using a 40‐μm cell strainer and washed the nuclei with lysis buffer. The sorted nuclei (50 000 nuclei per reaction) were incubated with purified Tn5 at 37 °C for 30 min. The integration products were purified using a Qiagen MinElute PCR Purification Kit and then amplified using Q5® High‐Fidelity DNA Polymerase (NEB, M0491L).</p><p>The CUT&amp;Tag assay was performed as described previously (Tao <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0055" ref-type="bibr">2020</xref>). For each replicate, approximately 100 mg of flower buds with a length of 2–4 mm from the soybean accession Williams 82 were prepared, and the nuclei were immediately extracted, similar to the step in the ATAC‐seq experiments. The sorted nuclei (10 000 nuclei per reaction) were bound to the primary antibody, and the reaction was conducted for each antibody (anti‐H3K4me3, Abcam, ab8580 and anti‐H3K9me3, Abcam, ab8898) at 4 °C overnight. Then, nuclei were centrifuged, incubated with secondary antibody, guinea pig anti‐rabbit IgG (heavy and light chain) (Antibodies‐Online ABIN101961), at 4 °C for approximately 1–2 h, and washed twice with wash buffer. Subsequently, we resuspended nuclei in 100 μL of CT‐300 buffer and performed transposase incubation using 0.75 μL of pA‐Tn5/pG‐Tn5 for 2–3 h at 4 °C. We conducted tagmentation at 37 °C for 1 h and added 10 μL of 0.5 M EDTA, 3 μL of 10% SDS and 2.5 μL of 20 mg/mL protease K to stop the tagmentation reaction. DNA was purified by standard phenol‐chloroform extraction followed by ethanol precipitation and then amplified using Q5® High‐Fidelity DNA Polymerase (NEB, M0491L).</p><p>Libraries were constructed using the standard Illumina protocols. In the process of library construction, amplified libraries were purified with AMPure beads. Sequencing of these libraries was performed on the Illumina NovaSeq 6000 platform. The raw sequencing reads were filtered and trimmed using Trimmomatic (Bolger <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0004" ref-type="bibr">2014</xref>) and were subjected to Bowtie2 analysis (Langmead and Salzberg, <xref rid="pbi13975-bib-0023" ref-type="bibr">2012</xref>) with default parameters for alignment to the reference genome. We discarded reads mapped to the chloroplast and mitochondrial genomes from downstream analysis. Peaks were detected by MACS3 algorithms (Feng <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0011" ref-type="bibr">2012</xref>) with parameters (ATAC‐seq: ‐g 1.1e+9 ‐q 0.05 ‐‐nomodel ‐‐SPMR ‐‐shift ‐100 ‐‐extsize 200 ‐‐keep‐dup all; H3K4me3: ‐g 1.1e+9 ‐q 0.05 ‐‐nomodel ‐‐SPMR ‐‐extsize 147 ‐‐keep‐dup all) using uniquely mapped reads with high mapping quality (mapping quality score &gt; 20). Overlapped peaks between replicates were kept for subsequent analyses. The signal densities for ATAC‐seq, DNA methylation and histone modifications across high‐resolution recombination sites were calculated using deepTools v.3.5.1 (Ramirez <italic toggle="yes">et al</italic>., <xref rid="pbi13975-bib-0047" ref-type="bibr">2016</xref>).</p></sec></sec><sec sec-type="COI-statement" id="pbi13975-sec-0024"><title>Conflict of interest</title><p>The authors declare that they have no competing interests.</p></sec><sec id="pbi13975-sec-0124"><title>Author contributions</title><p>Z.T. designed and supervised this project. X.M., S.L., Y.L., G.Z., Y.P. and M.Z. performed the data analyses. X.M., S.L., L.F., Z.Z. and X.Y. performed the experiments. Y.M., H.N., F.K. and J.M. constructed RIL populations. Z.T. and X.M. wrote the manuscript.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="pbi13975-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S1</bold> Evaluation of the repeatability and accuracy of SNPs in the 600K SoySNP array.</p><p>
+<bold>Figure S2</bold> Classification of SNPs in the 600K SoySNP array.</p><p>
+<bold>Figure S3</bold> Recombination maps for soybean RIL populations.</p><p>
+<bold>Figure S4</bold> Features of bins in the recombination bin map.</p><p>
+<bold>Figure S5</bold> Linkage maps for eight soybean RIL populations using bins as genetic markers.</p><p>
+<bold>Figure S6</bold> Distribution of recombination events identified in eight soybean RIL populations.</p><p>
+<bold>Figure S7</bold> Genomic features of recombination events in soybean.</p><p>
+<bold>Figure S8</bold> Non‐crossover (NCO) events and their genomic features in soybean RIL populations.</p><p>
+<bold>Figure S9</bold> SVs detected between the parental lines of each RIL population.</p><p>
+<bold>Figure S10</bold> Overlaps between SVs and recombination events for each population.</p><p>
+<bold>Figure S11</bold> Poly‐A and AT‐rich motifs associated with the distribution of high‐resolution recombination events along Chr02 to Chr20.</p><p>
+<bold>Figure S12</bold> Epigenetic modifications across recombination‐related genes and random genes obtained from permutations and in their flanking regions.</p><p>
+<bold>Figure S13</bold> The distribution of read counts for chromatin states, histone modifications, histone variant H2A.Z and DNA methylation levels along intergenic recombination sites and their flanking regions compared to random sites.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PBI-21-606-s003.pdf" position="float" orientation="portrait"><?suppdata-name PBI-21-606-s003.pdf?><?suppdata-size 18077519?><?suppdata-md5 40ce7b5429992a6faa53d3269814b79e?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:f136/11376863/40ce7b542999/PBI-21-606-s003.pdf?></media></supplementary-material><supplementary-material id="pbi13975-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1</bold> Summary of 13 representative soybean accessions for deep resequencing</p><p>
+<bold>Table S2</bold> Eight soybean RIL populations constructed in our study</p><p>
+<bold>Table S4</bold> Summary of genetic maps for eight soybean RIL populations</p><p>
+<bold>Table S5</bold> Summary for non‐crossover (NCO) events detected in soybean RIL populations</p><p>
+<bold>Table S6</bold> Recombination hotspots identified in eight soybean RIL populations</p><p>
+<bold>Table S7</bold> QTL mapping for recombination hotspot usage</p><p>
+<bold>Table S8</bold> QTL mapping for the total number of recombination events for each RIL in soybean RIL populations</p><p>
+<bold>Table S9</bold> Sequencing information in this study</p><p>
+<bold>Table S10</bold> Summary of long non‐coding RNAs (lncRNAs) overlapping intergenic recombination sites.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PBI-21-606-s002.pdf" position="float" orientation="portrait"><?suppdata-name PBI-21-606-s002.pdf?><?suppdata-size 2510681?><?suppdata-md5 6943879700b1343aa792a9ee92f2eb88?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:f136/11376863/6943879700b1/PBI-21-606-s002.pdf?></media></supplementary-material><supplementary-material id="pbi13975-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S3</bold> The high‐resolution genotypic map for eight soybean RIL populations.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PBI-21-606-s001.xlsx" position="float" orientation="portrait"><?suppdata-name PBI-21-606-s001.xlsx?><?suppdata-size 4634876?><?suppdata-md5 8e97001756b9f20e94c49455b9f940e9?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.spreadsheetml.sheet?><?suppdata-cloudpmc-urn urn:app:f136/11376863/8e97001756b9/PBI-21-606-s001.xlsx?></media></supplementary-material></sec></body><back><ack id="pbi13975-sec-0023"><title>Acknowledgements</title><p>This work was supported by the National Natural Science Foundation of China (grant nos. 31788103 and 32201832), the Strategic Priority Research Program of the Chinese Academy of Sciences (grant no. XDA24030501), Support Plan for Innovation and Development of Key Industries in South Xinjiang (2022DB015) and Xplorer Prize Award.</p></ack><sec sec-type="data-availability" id="pbi13975-sec-0134"><title>Data availability</title><p>The sequencing data generated in this study have been uploaded to the Genome Sequence Archive (GSA) database in the BIG Data Center (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://ngdc.cncb.ac.cn/" ext-link-type="uri" specific-use="software is-supplemented-by">https://ngdc.cncb.ac.cn/</ext-link>) under accession number PRJCA008111. The resequencing data for 13 parental soybean accessions were deposited into Sequence Read Archive (SRA) database in NCBI under accession number PRJNA394629 or the GSA database in BIG Data Center under accession number PRJCA000205. The previously reported NGS data for H2A.Z, H3K36me3, H3K4me1 and H3K56ac were from the Gene Expression Omnibus (GEO) database through accession number <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-geo" xlink:href="GSE128434">GSE128434</ext-link> and for H3K14ac, H3K27ac, H3K27me3 and H4K12ac were from SRA database via accession number PRJNA657728.</p></sec><ref-list content-type="cited-references" id="pbi13975-bibl-0001"><title>References</title><ref id="pbi13975-bib-0001"><mixed-citation publication-type="journal" id="pbi13975-cit-0001">
+<string-name name-style="western">
+<surname>Bailey</surname>, <given-names>T.L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boden</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buske</surname>, <given-names>F.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frith</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grant</surname>, <given-names>C.E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clementi</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ren</surname>, <given-names>J.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2009</year>) <article-title>MEME SUITE: tools for motif discovery and searching</article-title>. <source>Nucleic Acids Res.</source>
+<volume>37</volume>, <fpage>W202</fpage>–<lpage>W208</lpage>.<pub-id pub-id-type="pmid">19458158</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkp335</pub-id><pub-id pub-id-type="pmcid">PMC2703892</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0002"><mixed-citation publication-type="journal" id="pbi13975-cit-0002">
+<string-name name-style="western">
+<surname>Baudat</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Imai</surname>, <given-names>Y.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>de Massy</surname>, <given-names>B.</given-names>
+</string-name> (<year>2013</year>) <article-title>Meiotic recombination in mammals: localization and regulation</article-title>. <source>Nat. Rev. Genet.</source>
+<volume>14</volume>, <fpage>794</fpage>–<lpage>806</lpage>.<pub-id pub-id-type="pmid">24136506</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrg3573</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0003"><mixed-citation publication-type="journal" id="pbi13975-cit-0003">
+<string-name name-style="western">
+<surname>Bauer</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Falque</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walter</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bauland</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Camisan</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campo</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meyer</surname>, <given-names>N.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2013</year>) <article-title>Intraspecific variation of recombination rate in maize</article-title>. <source>Genome Biol.</source>
+<volume>14</volume>, <fpage>R103</fpage>.<pub-id pub-id-type="pmid">24050704</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/gb-2013-14-9-r103</pub-id><pub-id pub-id-type="pmcid">PMC4053771</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0004"><mixed-citation publication-type="journal" id="pbi13975-cit-0004">
+<string-name name-style="western">
+<surname>Bolger</surname>, <given-names>A.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lohse</surname>, <given-names>M.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Usadel</surname>, <given-names>B.</given-names>
+</string-name> (<year>2014</year>) <article-title>Trimmomatic: a flexible trimmer for Illumina sequence data</article-title>. <source>Bioinformatics</source>, <volume>30</volume>, <fpage>2114</fpage>–<lpage>2120</lpage>.<pub-id pub-id-type="pmid">24695404</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btu170</pub-id><pub-id pub-id-type="pmcid">PMC4103590</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0005"><mixed-citation publication-type="journal" id="pbi13975-cit-0005">
+<string-name name-style="western">
+<surname>Broman</surname>, <given-names>K.W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sen</surname>, <given-names>S.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Churchill</surname>, <given-names>G.A.</given-names>
+</string-name> (<year>2003</year>) <article-title>R/qtl: QTL mapping in experimental crosses</article-title>. <source>Bioinformatics</source>, <volume>19</volume>, <fpage>889</fpage>–<lpage>890</lpage>.<pub-id pub-id-type="pmid">12724300</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btg112</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0006"><mixed-citation publication-type="journal" id="pbi13975-cit-0006">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schulz‐Trieglaff</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaw</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barnes</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schlesinger</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kallberg</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cox</surname>, <given-names>A.J.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2016</year>) <article-title>Manta: rapid detection of structural variants and indels for germline and cancer sequencing applications</article-title>. <source>Bioinformatics</source>, <volume>32</volume>, <fpage>1220</fpage>–<lpage>1222</lpage>.<pub-id pub-id-type="pmid">26647377</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btv710</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0007"><mixed-citation publication-type="journal" id="pbi13975-cit-0007">
+<string-name name-style="western">
+<surname>Choi</surname>, <given-names>K.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Henderson</surname>, <given-names>I.R.</given-names>
+</string-name> (<year>2015</year>) <article-title>Meiotic recombination hotspots ‐ a comparative view</article-title>. <source>Plant J.</source>
+<volume>83</volume>, <fpage>52</fpage>–<lpage>61</lpage>.<pub-id pub-id-type="pmid">25925869</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/tpj.12870</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0008"><mixed-citation publication-type="journal" id="pbi13975-cit-0008">
+<string-name name-style="western">
+<surname>Choi</surname>, <given-names>K.H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>X.H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelly</surname>, <given-names>K.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Venn</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Higgins</surname>, <given-names>J.D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yelina</surname>, <given-names>N.E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hardcastle</surname>, <given-names>T.J.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2013</year>) <article-title>
+<italic toggle="yes">Arabidopsis</italic> meiotic crossover hot spots overlap with H2A. Z nucleosomes at gene promoters</article-title>. <source>Nat. Genet.</source>
+<volume>45</volume>, <fpage>1327</fpage>–<lpage>1336</lpage>.<pub-id pub-id-type="pmid">24056716</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng.2766</pub-id><pub-id pub-id-type="pmcid">PMC3812125</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0009"><mixed-citation publication-type="journal" id="pbi13975-cit-0009">
+<string-name name-style="western">
+<surname>Fang</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>, <given-names>Y.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>S.W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>, <given-names>G.H.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2017</year>) <article-title>Genome‐wide association studies dissect the genetic networks underlying agronomical traits in soybean</article-title>. <source>Genome Biol.</source>
+<volume>18</volume>, <fpage>161</fpage>.<pub-id pub-id-type="pmid">28838319</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-017-1289-9</pub-id><pub-id pub-id-type="pmcid">PMC5571659</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0010"><mixed-citation publication-type="journal" id="pbi13975-cit-0010">
+<string-name name-style="western">
+<surname>Fang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gong</surname>, <given-names>W.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2021</year>) <article-title>
+<italic toggle="yes">MS1</italic> is essential for male fertility by regulating the microsporocyte cell plate expansion in soybean</article-title>. <source>Sci. China Life Sci.</source>
+<volume>64</volume>, <fpage>1533</fpage>–<lpage>1545</lpage>.<pub-id pub-id-type="pmid">34236584</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11427-021-1973-0</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0011"><mixed-citation publication-type="journal" id="pbi13975-cit-0011">
+<string-name name-style="western">
+<surname>Feng</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qin</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Y.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Liu</surname>, <given-names>X.S.</given-names>
+</string-name> (<year>2012</year>) <article-title>Identifying ChIP‐seq enrichment using MACS</article-title>. <source>Nat. Protoc.</source>
+<volume>7</volume>, <fpage>1728</fpage>–<lpage>1740</lpage>.<pub-id pub-id-type="pmid">22936215</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nprot.2012.101</pub-id><pub-id pub-id-type="pmcid">PMC3868217</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0012"><mixed-citation publication-type="journal" id="pbi13975-cit-0012">
+<string-name name-style="western">
+<surname>Field</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaplan</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fondufe‐Mittendorf</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>, <given-names>I.K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharon</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lubling</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Widom</surname>, <given-names>J.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2008</year>) <article-title>Distinct modes of regulation by chromatin encoded through nucleosome positioning signals</article-title>. <source>PLoS Comp. Biol.</source>
+<volume>4</volume>, <elocation-id>e1000216</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pcbi.1000216</pub-id><pub-id pub-id-type="pmcid">PMC2570626</pub-id><pub-id pub-id-type="pmid">18989395</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0013"><mixed-citation publication-type="journal" id="pbi13975-cit-0013">
+<string-name name-style="western">
+<surname>Gardiner</surname>, <given-names>L.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wingen</surname>, <given-names>L.U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bailey</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joynson</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brabbs</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wright</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Higgins</surname>, <given-names>J.D.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2019</year>) <article-title>Analysis of the recombination landscape of hexaploid bread wheat reveals genes controlling recombination and gene conversion frequency</article-title>. <source>Genome Biol.</source>
+<volume>20</volume>, <fpage>69</fpage>.<pub-id pub-id-type="pmid">30982471</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-019-1675-6</pub-id><pub-id pub-id-type="pmcid">PMC6463664</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0014"><mixed-citation publication-type="journal" id="pbi13975-cit-0014">
+<string-name name-style="western">
+<surname>Gill</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Findley</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walling</surname>, <given-names>J.G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hans</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doyle</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stacey</surname>, <given-names>G.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2009</year>) <article-title>Molecular and chromosomal evidence for allopolyploidy in soybean</article-title>. <source>Plant Physiol.</source>
+<volume>151</volume>, <fpage>1167</fpage>–<lpage>1174</lpage>.<pub-id pub-id-type="pmid">19605552</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1104/pp.109.137935</pub-id><pub-id pub-id-type="pmcid">PMC2773056</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0015"><mixed-citation publication-type="journal" id="pbi13975-cit-0015">
+<string-name name-style="western">
+<surname>Golicz</surname>, <given-names>A.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>, <given-names>M.B.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Bhalla</surname>, <given-names>P.L.</given-names>
+</string-name> (<year>2018</year>) <article-title>The long intergenic noncoding RNA (lincRNA) landscape of the soybean genome</article-title>. <source>Plant Physiol.</source>
+<volume>176</volume>, <fpage>2133</fpage>–<lpage>2147</lpage>.<pub-id pub-id-type="pmid">29284742</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1104/pp.17.01657</pub-id><pub-id pub-id-type="pmcid">PMC5841726</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0016"><mixed-citation publication-type="journal" id="pbi13975-cit-0016">
+<string-name name-style="western">
+<surname>Jeffares</surname>, <given-names>D.C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jolly</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoti</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Speed</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaw</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rallis</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Balloux</surname>, <given-names>F.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2017</year>) <article-title>Transient structural variations have strong effects on quantitative traits and reproductive isolation in fission yeast</article-title>. <source>Nat. Commun.</source>
+<volume>8</volume>, <fpage>14061</fpage>.<pub-id pub-id-type="pmid">28117401</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms14061</pub-id><pub-id pub-id-type="pmcid">PMC5286201</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0017"><mixed-citation publication-type="journal" id="pbi13975-cit-0017">
+<string-name name-style="western">
+<surname>Jordan</surname>, <given-names>K.W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chao</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lun</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paux</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sourdille</surname>, <given-names>P.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2018</year>) <article-title>The genetic architecture of genome‐wide recombination rate variation in allopolyploid wheat revealed by nested association mapping</article-title>. <source>Plant J.</source>
+<volume>95</volume>, <fpage>1039</fpage>–<lpage>1054</lpage>.<pub-id pub-id-type="pmid">29952048</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/tpj.14009</pub-id><pub-id pub-id-type="pmcid">PMC6174997</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0018"><mixed-citation publication-type="journal" id="pbi13975-cit-0018">
+<string-name name-style="western">
+<surname>Keeney</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giroux</surname>, <given-names>C.N.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Kleckner</surname>, <given-names>N.</given-names>
+</string-name> (<year>1997</year>) <article-title>Meiosis‐specific DNA double‐strand breaks are catalyzed by Spo11, a member of a widely conserved protein family</article-title>. <source>Cell</source>
+<volume>88</volume>, <fpage>375</fpage>–<lpage>384</lpage>.<pub-id pub-id-type="pmid">9039264</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0092-8674(00)81876-0</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0019"><mixed-citation publication-type="journal" id="pbi13975-cit-0019">
+<string-name name-style="western">
+<surname>Kianian</surname>, <given-names>P.M.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simons</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ghavami</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dukowic‐Schulze</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sundararajan</surname>, <given-names>A.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2018</year>) <article-title>High‐resolution crossover mapping reveals similarities and differences of male and female recombination in maize</article-title>. <source>Nat. Commun.</source>
+<volume>9</volume>, <fpage>2370</fpage>.<pub-id pub-id-type="pmid">29915302</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-018-04562-5</pub-id><pub-id pub-id-type="pmcid">PMC6006299</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0020"><mixed-citation publication-type="journal" id="pbi13975-cit-0020">
+<string-name name-style="western">
+<surname>Korhonen</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martinmäki</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pizzi</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rastas</surname>, <given-names>P.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Ukkonen</surname>, <given-names>E.</given-names>
+</string-name> (<year>2009</year>) <article-title>MOODS: fast search for position weight matrix matches in DNA sequences</article-title>. <source>Bioinformatics</source>, <volume>25</volume>, <fpage>3181</fpage>–<lpage>3182</lpage>.<pub-id pub-id-type="pmid">19773334</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btp554</pub-id><pub-id pub-id-type="pmcid">PMC2778336</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0021"><mixed-citation publication-type="journal" id="pbi13975-cit-0021">
+<string-name name-style="western">
+<surname>Krueger</surname>, <given-names>F.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Andrews</surname>, <given-names>S.R.</given-names>
+</string-name> (<year>2011</year>) <article-title>Bismark: a flexible aligner and methylation caller for Bisulfite‐Seq applications</article-title>. <source>Bioinformatics</source>, <volume>27</volume>, <fpage>1571</fpage>–<lpage>1572</lpage>.<pub-id pub-id-type="pmid">21493656</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btr167</pub-id><pub-id pub-id-type="pmcid">PMC3102221</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0022"><mixed-citation publication-type="journal" id="pbi13975-cit-0022">
+<string-name name-style="western">
+<surname>Lambing</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Franklin</surname>, <given-names>F.C.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Wang</surname>, <given-names>C.R.</given-names>
+</string-name> (<year>2017</year>) <article-title>Understanding and manipulating meiotic recombination in plants</article-title>. <source>Plant Physiol.</source>
+<volume>173</volume>, <fpage>1530</fpage>–<lpage>1542</lpage>.<pub-id pub-id-type="pmid">28108697</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1104/pp.16.01530</pub-id><pub-id pub-id-type="pmcid">PMC5338670</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0023"><mixed-citation publication-type="journal" id="pbi13975-cit-0023">
+<string-name name-style="western">
+<surname>Langmead</surname>, <given-names>B.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Salzberg</surname>, <given-names>S.L.</given-names>
+</string-name> (<year>2012</year>) <article-title>Fast gapped‐read alignment with Bowtie 2</article-title>. <source>Nat. Methods</source>, <volume>9</volume>, <fpage>357</fpage>–<lpage>359</lpage>.<pub-id pub-id-type="pmid">22388286</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmeth.1923</pub-id><pub-id pub-id-type="pmcid">PMC3322381</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0024"><mixed-citation publication-type="journal" id="pbi13975-cit-0024">
+<string-name name-style="western">
+<surname>Lawrence</surname>, <given-names>E.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffin</surname>, <given-names>C.H.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Henderson</surname>, <given-names>I.R.</given-names>
+</string-name> (<year>2017</year>) <article-title>Modification of meiotic recombination by natural variation in plants</article-title>. <source>J. Exp. Bot.</source>
+<volume>68</volume>, <fpage>5471</fpage>–<lpage>5483</lpage>.<pub-id pub-id-type="pmid">28992351</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jxb/erx306</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0025"><mixed-citation publication-type="journal" id="pbi13975-cit-0025">
+<string-name name-style="western">
+<surname>Layer</surname>, <given-names>R.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiang</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quinlan</surname>, <given-names>A.R.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Hall</surname>, <given-names>I.M.</given-names>
+</string-name> (<year>2014</year>) <article-title>LUMPY: a probabilistic framework for structural variant discovery</article-title>. <source>Genome Biol.</source>
+<volume>15</volume>, <fpage>R84</fpage>.<pub-id pub-id-type="pmid">24970577</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/gb-2014-15-6-r84</pub-id><pub-id pub-id-type="pmcid">PMC4197822</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0026"><mixed-citation publication-type="journal" id="pbi13975-cit-0026">
+<string-name name-style="western">
+<surname>Lee</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>M.S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>J.S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bae</surname>, <given-names>D.N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeong</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>J.D.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2020</year>) <article-title>Chromosomal features revealed by comparison of genetic maps of <italic toggle="yes">Glycine max</italic> and <italic toggle="yes">Glycine soja</italic>
+</article-title>. <source>Genomics</source>, <volume>112</volume>, <fpage>1481</fpage>–<lpage>1489</lpage>.<pub-id pub-id-type="pmid">31461668</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ygeno.2019.08.019</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0027"><mixed-citation publication-type="journal" id="pbi13975-cit-0027">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>H.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Durbin</surname>, <given-names>R.</given-names>
+</string-name> (<year>2009</year>) <article-title>Fast and accurate short read alignment with Burrows‐Wheeler transform</article-title>. <source>Bioinformatics</source>, <volume>25</volume>, <fpage>1754</fpage>–<lpage>1760</lpage>.<pub-id pub-id-type="pmid">19451168</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btp324</pub-id><pub-id pub-id-type="pmcid">PMC2705234</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0028"><mixed-citation publication-type="journal" id="pbi13975-cit-0028">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Handsaker</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wysoker</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fennell</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruan</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Homer</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marth</surname>, <given-names>G.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2009</year>) <article-title>The Sequence Alignment/Map format and SAMtools</article-title>. <source>Bioinformatics</source>, <volume>25</volume>, <fpage>2078</fpage>–<lpage>2079</lpage>.<pub-id pub-id-type="pmid">19505943</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btp352</pub-id><pub-id pub-id-type="pmcid">PMC2723002</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0029"><mixed-citation publication-type="journal" id="pbi13975-cit-0029">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ye</surname>, <given-names>G.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Wang</surname>, <given-names>J.</given-names>
+</string-name> (<year>2007</year>) <article-title>A modified algorithm for the improvement of composite interval mapping</article-title>. <source>Genetics</source>, <volume>175</volume>, <fpage>361</fpage>–<lpage>374</lpage>.<pub-id pub-id-type="pmid">17110476</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1534/genetics.106.066811</pub-id><pub-id pub-id-type="pmcid">PMC1775001</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0030"><mixed-citation publication-type="journal" id="pbi13975-cit-0030">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bitoun</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Altemose</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>, <given-names>R.W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>, <given-names>B.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Myers</surname>, <given-names>S.R.</given-names>
+</string-name> (<year>2019</year>) <article-title>A high‐resolution map of non‐crossover events reveals impacts of genetic diversity on mammalian meiotic recombination</article-title>. <source>Nat. Commun.</source>
+<volume>10</volume>, <fpage>3900</fpage>.<pub-id pub-id-type="pmid">31467277</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-019-11675-y</pub-id><pub-id pub-id-type="pmcid">PMC6715734</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0031"><mixed-citation publication-type="journal" id="pbi13975-cit-0031">
+<string-name name-style="western">
+<surname>Lin</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ku</surname>, <given-names>Y.S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>, <given-names>F.L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>M.W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lam</surname>, <given-names>H.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ngai</surname>, <given-names>S.M.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2020</year>) <article-title>Analysis of soybean long non‐coding RNAs reveals a subset of small peptide‐coding transcripts</article-title>. <source>Plant Physiol.</source>
+<volume>182</volume>, <fpage>1359</fpage>–<lpage>1374</lpage>.<pub-id pub-id-type="pmid">31882456</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1104/pp.19.01324</pub-id><pub-id pub-id-type="pmcid">PMC7054870</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0032"><mixed-citation publication-type="journal" id="pbi13975-cit-0032">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Du</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shen</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peng</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>, <given-names>G.A.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2020</year>) <article-title>Pan‐Genome of wild and cultivated soybeans</article-title>. <source>Cell</source>
+<volume>182</volume>, <fpage>162</fpage>–<lpage>176</lpage>.<pub-id pub-id-type="pmid">32553274</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2020.05.023</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0033"><mixed-citation publication-type="journal" id="pbi13975-cit-0033">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Y.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Tian</surname>, <given-names>Z.</given-names>
+</string-name> (<year>2020</year>) <article-title>From one linear genome to a graph‐based pan‐genome: a new era for genomics</article-title>. <source>Sci. China Life Sci.</source>
+<volume>63</volume>, <fpage>1938</fpage>–<lpage>1941</lpage>.<pub-id pub-id-type="pmid">32902773</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11427-020-1808-0</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0034"><mixed-citation publication-type="journal" id="pbi13975-cit-0034">
+<string-name name-style="western">
+<surname>Lu</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hofmeister</surname>, <given-names>B.T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vollmers</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DuBois</surname>, <given-names>R.M.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Schmitz</surname>, <given-names>R.J.</given-names>
+</string-name> (<year>2017</year>) <article-title>Combining ATAC‐seq with nuclei sorting for discovery of cis‐regulatory regions in plant genomes</article-title>. <source>Nucleic Acids Res.</source>
+<volume>45</volume>, <elocation-id>e41</elocation-id>.<pub-id pub-id-type="pmid">27903897</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkw1179</pub-id><pub-id pub-id-type="pmcid">PMC5389718</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0035"><mixed-citation publication-type="journal" id="pbi13975-cit-0035">
+<string-name name-style="western">
+<surname>Lu</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marand</surname>, <given-names>A.P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ricci</surname>, <given-names>W.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ethridge</surname>, <given-names>C.L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>X.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Schmitz</surname>, <given-names>R.J.</given-names>
+</string-name> (<year>2019</year>) <article-title>The prevalence, evolution and chromatin signatures of plant regulatory elements</article-title>. <source>Nat. Plants</source>, <volume>5</volume>, <fpage>1250</fpage>–<lpage>1259</lpage>.<pub-id pub-id-type="pmid">31740772</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41477-019-0548-z</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0036"><mixed-citation publication-type="journal" id="pbi13975-cit-0036">
+<string-name name-style="western">
+<surname>Ma</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fu</surname>, <given-names>Y.C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>X.H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>, <given-names>L.Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>, <given-names>Z.F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gu</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>, <given-names>W.Y.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2016</year>) <article-title>Genomic structure analysis of a set of <italic toggle="yes">Oryza nivara</italic> introgression lines and identification of yield‐associated QTLs using whole‐genome resequencing</article-title>. <source>Sci. Rep.</source>
+<volume>6</volume>, <fpage>27425</fpage>.<pub-id pub-id-type="pmid">27251022</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/srep27425</pub-id><pub-id pub-id-type="pmcid">PMC4890301</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0037"><mixed-citation publication-type="journal" id="pbi13975-cit-0037">
+<string-name name-style="western">
+<surname>Marand</surname>, <given-names>A.P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jansky</surname>, <given-names>S.H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>H.N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leisner</surname>, <given-names>C.P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>, <given-names>X.B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeng</surname>, <given-names>Z.X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crisovan</surname>, <given-names>E.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2017</year>) <article-title>Meiotic crossovers are associated with open chromatin and enriched with <italic toggle="yes">Stowaway</italic> transposons in potato</article-title>. <source>Genome Biol.</source>
+<volume>18</volume>, <fpage>203</fpage>.<pub-id pub-id-type="pmid">29084572</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-017-1326-8</pub-id><pub-id pub-id-type="pmcid">PMC5663088</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0038"><mixed-citation publication-type="journal" id="pbi13975-cit-0038">
+<string-name name-style="western">
+<surname>Marand</surname>, <given-names>A.P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeng</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fang</surname>, <given-names>C.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Jiang</surname>, <given-names>J.</given-names>
+</string-name> (<year>2019</year>) <article-title>Historical meiotic crossover hotspots fueled patterns of evolutionary divergence in rice</article-title>. <source>Plant Cell</source>
+<volume>31</volume>, <fpage>645</fpage>–<lpage>662</lpage>.<pub-id pub-id-type="pmid">30705136</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1105/tpc.18.00750</pub-id><pub-id pub-id-type="pmcid">PMC6482639</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0039"><mixed-citation publication-type="journal" id="pbi13975-cit-0039">
+<string-name name-style="western">
+<surname>McKenna</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hanna</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Banks</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sivachenko</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cibulskis</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kernytsky</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garimella</surname>, <given-names>K.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2010</year>) <article-title>The Genome Analysis Toolkit: a MapReduce framework for analyzing next‐generation DNA sequencing data</article-title>. <source>Genome Res.</source>
+<volume>20</volume>, <fpage>1297</fpage>–<lpage>1303</lpage>.<pub-id pub-id-type="pmid">20644199</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gr.107524.110</pub-id><pub-id pub-id-type="pmcid">PMC2928508</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0040"><mixed-citation publication-type="journal" id="pbi13975-cit-0040">
+<string-name name-style="western">
+<surname>Monroe</surname>, <given-names>J.G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Srikant</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carbonell‐Bejerano</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Becker</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lensink</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Exposito‐Alonso</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klein</surname>, <given-names>M.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2022</year>) <article-title>Mutation bias reflects natural selection in <italic toggle="yes">Arabidopsis thaliana</italic>
+</article-title>. <source>Nature</source>
+<volume>602</volume>, <fpage>101</fpage>–<lpage>105</lpage>.<pub-id pub-id-type="pmid">35022609</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-021-04269-6</pub-id><pub-id pub-id-type="pmcid">PMC8810380</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0041"><mixed-citation publication-type="journal" id="pbi13975-cit-0041">
+<string-name name-style="western">
+<surname>Osman</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Higgins</surname>, <given-names>J.D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanchez‐Moran</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Armstrong</surname>, <given-names>S.J.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Franklin</surname>, <given-names>F.C.</given-names>
+</string-name> (<year>2011</year>) <article-title>Pathways to meiotic recombination in <italic toggle="yes">Arabidopsis thaliana</italic>
+</article-title>. <source>New Phytol.</source>
+<volume>190</volume>, <fpage>523</fpage>–<lpage>544</lpage>.<pub-id pub-id-type="pmid">21366595</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1469-8137.2011.03665.x</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0042"><mixed-citation publication-type="journal" id="pbi13975-cit-0042">
+<string-name name-style="western">
+<surname>Paigen</surname>, <given-names>K.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Petkov</surname>, <given-names>P.M.</given-names>
+</string-name> (<year>2018</year>) <article-title>
+<italic toggle="yes">PRDM9</italic> and its role in genetic recombination</article-title>. <source>Trends Genet.</source>
+<volume>34</volume>, <fpage>291</fpage>–<lpage>300</lpage>.<pub-id pub-id-type="pmid">29366606</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tig.2017.12.017</pub-id><pub-id pub-id-type="pmcid">PMC5878713</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0043"><mixed-citation publication-type="journal" id="pbi13975-cit-0043">
+<string-name name-style="western">
+<surname>Pan</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tong</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>W.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2016</year>) <article-title>Genome‐wide recombination dynamics are associated with phenotypic variation in maize</article-title>. <source>New Phytol.</source>
+<volume>210</volume>, <fpage>1083</fpage>–<lpage>1094</lpage>.<pub-id pub-id-type="pmid">26720856</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nph.13810</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0044"><mixed-citation publication-type="journal" id="pbi13975-cit-0044">
+<string-name name-style="western">
+<surname>Patel</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kang</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenberg</surname>, <given-names>S.C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qiu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raviram</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chee</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>, <given-names>R.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2019</year>) <article-title>Dynamic reorganization of the genome shapes the recombination landscape in meiotic prophase</article-title>. <source>Nat. Struct. Mol. Biol.</source>
+<volume>26</volume>, <fpage>164</fpage>–<lpage>174</lpage>.<pub-id pub-id-type="pmid">30778236</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41594-019-0187-0</pub-id><pub-id pub-id-type="pmcid">PMC6403010</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0045"><mixed-citation publication-type="journal" id="pbi13975-cit-0045">
+<string-name name-style="western">
+<surname>Pfeifer</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wittelsburger</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramos‐Onsins</surname>, <given-names>S.E.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Lercher</surname>, <given-names>M.J.</given-names>
+</string-name> (<year>2014</year>) <article-title>PopGenome: an efficient Swiss army knife for population genomic analyses in R</article-title>. <source>Mol. Biol. Evol.</source>
+<volume>31</volume>, <fpage>1929</fpage>–<lpage>1936</lpage>.<pub-id pub-id-type="pmid">24739305</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/molbev/msu136</pub-id><pub-id pub-id-type="pmcid">PMC4069620</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0046"><mixed-citation publication-type="journal" id="pbi13975-cit-0046">
+<string-name name-style="western">
+<surname>Qi</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>M.W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xie</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ni</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shao</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Song</surname>, <given-names>C.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2014</year>) <article-title>Identification of a novel salt tolerance gene in wild soybean by whole‐genome sequencing</article-title>. <source>Nat. Commun.</source>
+<volume>5</volume>, <fpage>4340</fpage>.<pub-id pub-id-type="pmid">25004933</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms5340</pub-id><pub-id pub-id-type="pmcid">PMC4104456</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0047"><mixed-citation publication-type="journal" id="pbi13975-cit-0047">
+<string-name name-style="western">
+<surname>Ramirez</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ryan</surname>, <given-names>D.P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gruning</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhardwaj</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kilpert</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richter</surname>, <given-names>A.S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heyne</surname>, <given-names>S.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2016</year>) <article-title>deepTools2: a next generation web server for deep‐sequencing data analysis</article-title>. <source>Nucleic Acids Res.</source>
+<volume>44</volume>, <fpage>W160</fpage>–<lpage>W165</lpage>.<pub-id pub-id-type="pmid">27079975</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkw257</pub-id><pub-id pub-id-type="pmcid">PMC4987876</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0048"><mixed-citation publication-type="journal" id="pbi13975-cit-0048">
+<string-name name-style="western">
+<surname>Rausch</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zichner</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schlattl</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stutz</surname>, <given-names>A.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benes</surname>, <given-names>V.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Korbel</surname>, <given-names>J.O.</given-names>
+</string-name> (<year>2012</year>) <article-title>DELLY: structural variant discovery by integrated paired‐end and split‐read analysis</article-title>. <source>Bioinformatics</source>, <volume>28</volume>, <fpage>i333</fpage>–<lpage>i339</lpage>.<pub-id pub-id-type="pmid">22962449</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/bts378</pub-id><pub-id pub-id-type="pmcid">PMC3436805</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0049"><mixed-citation publication-type="journal" id="pbi13975-cit-0049">
+<string-name name-style="western">
+<surname>Rodgers‐Melnick</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bradbury</surname>, <given-names>P.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elshire</surname>, <given-names>R.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glaubitz</surname>, <given-names>J.C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Acharya</surname>, <given-names>C.B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitchell</surname>, <given-names>S.E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>C.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2015</year>) <article-title>Recombination in diverse maize is stable, predictable, and associated with genetic load</article-title>. <source>Proc. Natl. Acad. Sci. U. S. A.</source>
+<volume>112</volume>, <fpage>3823</fpage>–<lpage>3828</lpage>.<pub-id pub-id-type="pmid">25775595</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1413864112</pub-id><pub-id pub-id-type="pmcid">PMC4378432</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0050"><mixed-citation publication-type="journal" id="pbi13975-cit-0050">
+<string-name name-style="western">
+<surname>Rowan</surname>, <given-names>B.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heavens</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feuerborn</surname>, <given-names>T.R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tock</surname>, <given-names>A.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henderson</surname>, <given-names>I.R.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Weigel</surname>, <given-names>D.</given-names>
+</string-name> (<year>2019</year>) <article-title>An ultra high‐density <italic toggle="yes">Arabidopsis thaliana</italic> crossover map that refines the influences of structural variation and epigenetic features</article-title>. <source>Genetics</source>, <volume>213</volume>, <fpage>771</fpage>–<lpage>787</lpage>.<pub-id pub-id-type="pmid">31527048</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1534/genetics.119.302406</pub-id><pub-id pub-id-type="pmcid">PMC6827372</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0051"><mixed-citation publication-type="journal" id="pbi13975-cit-0051">
+<string-name name-style="western">
+<surname>Schmutz</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cannon</surname>, <given-names>S.B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schlueter</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitros</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nelson</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hyten</surname>, <given-names>D.L.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2010</year>) <article-title>Genome sequence of the palaeopolyploid soybean</article-title>. <source>Nature</source>
+<volume>463</volume>, <fpage>178</fpage>–<lpage>183</lpage>.<pub-id pub-id-type="pmid">20075913</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature08670</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0052"><mixed-citation publication-type="journal" id="pbi13975-cit-0052">
+<string-name name-style="western">
+<surname>Segal</surname>, <given-names>E.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Widom</surname>, <given-names>J.</given-names>
+</string-name> (<year>2009</year>) <article-title>Poly(dA:dT) tracts: major determinants of nucleosome organization</article-title>. <source>Curr. Opin. Struct. Biol.</source>
+<volume>19</volume>, <fpage>65</fpage>–<lpage>71</lpage>.<pub-id pub-id-type="pmid">19208466</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.sbi.2009.01.004</pub-id><pub-id pub-id-type="pmcid">PMC2673466</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0053"><mixed-citation publication-type="journal" id="pbi13975-cit-0053">
+<string-name name-style="western">
+<surname>Shen</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fang</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>, <given-names>Y.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2014</year>) <article-title>Global dissection of alternative splicing in paleopolyploid soybean</article-title>. <source>Plant Cell</source>
+<volume>26</volume>, <fpage>996</fpage>–<lpage>1008</lpage>.<pub-id pub-id-type="pmid">24681622</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1105/tpc.114.122739</pub-id><pub-id pub-id-type="pmcid">PMC4001406</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0054"><mixed-citation publication-type="journal" id="pbi13975-cit-0054">
+<string-name name-style="western">
+<surname>Shilo</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Melamed‐Bessudo</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dorone</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barkai</surname>, <given-names>N.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Levy</surname>, <given-names>A.A.</given-names>
+</string-name> (<year>2015</year>) <article-title>DNA crossover motifs associated with epigenetic modifications delineate open chromatin regions in <italic toggle="yes">Arabidopsis</italic>
+</article-title>. <source>Plant Cell</source>
+<volume>27</volume>, <fpage>2427</fpage>–<lpage>2436</lpage>.<pub-id pub-id-type="pmid">26381163</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1105/tpc.15.00391</pub-id><pub-id pub-id-type="pmcid">PMC4815091</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0055"><mixed-citation publication-type="journal" id="pbi13975-cit-0055">
+<string-name name-style="western">
+<surname>Tao</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feng</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>T.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Guan</surname>, <given-names>X.</given-names>
+</string-name> (<year>2020</year>) <article-title>Efficient chromatin profiling of H3K4me3 modification in cotton using CUT&amp;Tag</article-title>. <source>Plant Methods</source>, <volume>16</volume>, <fpage>120</fpage>.<pub-id pub-id-type="pmid">32884577</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13007-020-00664-8</pub-id><pub-id pub-id-type="pmcid">PMC7460760</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0056"><mixed-citation publication-type="journal" id="pbi13975-cit-0056">
+<string-name name-style="western">
+<surname>Tarasov</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vilella</surname>, <given-names>A.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cuppen</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nijman</surname>, <given-names>I.J.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Prins</surname>, <given-names>P.</given-names>
+</string-name> (<year>2015</year>) <article-title>Sambamba: fast processing of NGS alignment formats</article-title>. <source>Bioinformatics</source>, <volume>31</volume>, <fpage>2032</fpage>–<lpage>2034</lpage>.<pub-id pub-id-type="pmid">25697820</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btv098</pub-id><pub-id pub-id-type="pmcid">PMC4765878</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0057"><mixed-citation publication-type="journal" id="pbi13975-cit-0057">
+<string-name name-style="western">
+<surname>Tek</surname>, <given-names>A.L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kashihara</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murata</surname>, <given-names>M.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Nagaki</surname>, <given-names>K.</given-names>
+</string-name> (<year>2010</year>) <article-title>Functional centromeres in soybean include two distinct tandem repeats and a retrotransposon</article-title>. <source>Chromosome Res.</source>
+<volume>18</volume>, <fpage>337</fpage>–<lpage>347</lpage>.<pub-id pub-id-type="pmid">20204495</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10577-010-9119-x</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0058"><mixed-citation publication-type="journal" id="pbi13975-cit-0058">
+<string-name name-style="western">
+<surname>Underwood</surname>, <given-names>C.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lambing</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Serra</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Borges</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simorowski</surname>, <given-names>J.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2018</year>) <article-title>Epigenetic activation of meiotic recombination near <italic toggle="yes">Arabidopsis thaliana</italic> centromeres via loss of H3K9me2 and non‐CG DNA methylation</article-title>. <source>Genome Res.</source>
+<volume>28</volume>, <fpage>519</fpage>–<lpage>531</lpage>.<pub-id pub-id-type="pmid">29530927</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gr.227116.117</pub-id><pub-id pub-id-type="pmcid">PMC5880242</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0059"><mixed-citation publication-type="journal" id="pbi13975-cit-0059">
+<string-name name-style="western">
+<surname>Urich</surname>, <given-names>M.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nery</surname>, <given-names>J.R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lister</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmitz</surname>, <given-names>R.J.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Ecker</surname>, <given-names>J.R.</given-names>
+</string-name> (<year>2015</year>) <article-title>MethylC‐seq library preparation for base‐resolution whole‐genome bisulfite sequencing</article-title>. <source>Nat. Protoc.</source>
+<volume>10</volume>, <fpage>475</fpage>–<lpage>483</lpage>.<pub-id pub-id-type="pmid">25692984</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nprot.2014.114</pub-id><pub-id pub-id-type="pmcid">PMC4465251</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0060"><mixed-citation publication-type="journal" id="pbi13975-cit-0060">
+<string-name name-style="western">
+<surname>Valliyodan</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cannon</surname>, <given-names>S.B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bayer</surname>, <given-names>P.E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shu</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>, <given-names>A.V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ren</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jenkins</surname>, <given-names>J.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2019</year>) <article-title>Construction and comparison of three reference‐quality genome assemblies for soybean</article-title>. <source>Plant J.</source>
+<volume>100</volume>, <fpage>1066</fpage>–<lpage>1082</lpage>.<pub-id pub-id-type="pmid">31433882</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/tpj.14500</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0061"><mixed-citation publication-type="journal" id="pbi13975-cit-0061">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chu</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheng</surname>, <given-names>H.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Yu</surname>, <given-names>D.</given-names>
+</string-name> (<year>2016</year>) <article-title>Development and application of a novel genome‐wide SNP array reveals domestication history in soybean</article-title>. <source>Sci. Rep.</source>
+<volume>6</volume>, <fpage>20728</fpage>.<pub-id pub-id-type="pmid">26856884</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/srep20728</pub-id><pub-id pub-id-type="pmcid">PMC4746597</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0062"><mixed-citation publication-type="journal" id="pbi13975-cit-0062">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>M.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Hakonarson</surname>, <given-names>H.</given-names>
+</string-name> (<year>2010</year>) <article-title>ANNOVAR: functional annotation of genetic variants from high‐throughput sequencing data</article-title>. <source>Nucleic Acids Res.</source>
+<volume>38</volume>, <elocation-id>e164</elocation-id>.<pub-id pub-id-type="pmid">20601685</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkq603</pub-id><pub-id pub-id-type="pmcid">PMC2938201</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0063"><mixed-citation publication-type="journal" id="pbi13975-cit-0063">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jia</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cao</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>Z.J.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Song</surname>, <given-names>Q.</given-names>
+</string-name> (<year>2021</year>) <article-title>Altered chromatin architecture and gene expression during polyploidization and domestication of soybean</article-title>. <source>Plant Cell</source>
+<volume>33</volume>, <fpage>1430</fpage>–<lpage>1446</lpage>.<pub-id pub-id-type="pmid">33730165</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/plcell/koab081</pub-id><pub-id pub-id-type="pmcid">PMC8254482</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0064"><mixed-citation publication-type="journal" id="pbi13975-cit-0064">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Y.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Copenhaver</surname>, <given-names>G.P.</given-names>
+</string-name> (<year>2018</year>) <article-title>Meiotic recombination: mixing it up in plants</article-title>. <source>Annu. Rev. Plant Biol.</source>
+<volume>69</volume>, <fpage>577</fpage>–<lpage>609</lpage>.<pub-id pub-id-type="pmid">29489392</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-arplant-042817-040431</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0065"><mixed-citation publication-type="journal" id="pbi13975-cit-0065">
+<string-name name-style="western">
+<surname>Wijnker</surname>, <given-names>E.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>de Jong</surname>, <given-names>H.</given-names>
+</string-name> (<year>2008</year>) <article-title>Managing meiotic recombination in plant breeding</article-title>. <source>Trends Plant Sci.</source>
+<volume>13</volume>, <fpage>640</fpage>–<lpage>646</lpage>.<pub-id pub-id-type="pmid">18948054</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tplants.2008.09.004</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0066"><mixed-citation publication-type="journal" id="pbi13975-cit-0066">
+<string-name name-style="western">
+<surname>Wijnker</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Velikkakam James</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ding</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Becker</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klasen</surname>, <given-names>J.R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rawat</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rowan</surname>, <given-names>B.A.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2013</year>) <article-title>The genomic landscape of meiotic crossovers and gene conversions in <italic toggle="yes">Arabidopsis thaliana</italic>
+</article-title>. <source>Elife</source>
+<volume>2</volume>, <elocation-id>e01426</elocation-id>.<pub-id pub-id-type="pmid">24347547</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.7554/eLife.01426</pub-id><pub-id pub-id-type="pmcid">PMC3865688</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0067"><mixed-citation publication-type="journal" id="pbi13975-cit-0067">
+<string-name name-style="western">
+<surname>Wu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mizuno</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hayashi‐Tsugane</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ito</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiden</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fujisawa</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katagiri</surname>, <given-names>S.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2003</year>) <article-title>Physical maps and recombination frequency of six rice chromosomes</article-title>. <source>Plant J.</source>
+<volume>36</volume>, <fpage>720</fpage>–<lpage>730</lpage>.<pub-id pub-id-type="pmid">14617072</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1046/j.1365-313x.2003.01903.x</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0068"><mixed-citation publication-type="journal" id="pbi13975-cit-0068">
+<string-name name-style="western">
+<surname>Yang</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuan</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>J.Q.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2012</year>) <article-title>Great majority of recombination events in <italic toggle="yes">Arabidopsis</italic> are gene conversion events</article-title>. <source>Proc. Natl. Acad. Sci. U. S. A.</source>
+<volume>109</volume>, <fpage>20992</fpage>–<lpage>20997</lpage>.<pub-id pub-id-type="pmid">23213238</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1211827110</pub-id><pub-id pub-id-type="pmcid">PMC3529023</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0069"><mixed-citation publication-type="journal" id="pbi13975-cit-0069">
+<string-name name-style="western">
+<surname>Yelina</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Diaz</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lambing</surname>, <given-names>C.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Henderson</surname>, <given-names>I.R.</given-names>
+</string-name> (<year>2015</year>) <article-title>Epigenetic control of meiotic recombination in plants</article-title>. <source>Sci. China Life Sci.</source>
+<volume>58</volume>, <fpage>223</fpage>–<lpage>231</lpage>.<pub-id pub-id-type="pmid">25651968</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11427-015-4811-x</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0070"><mixed-citation publication-type="journal" id="pbi13975-cit-0070">
+<string-name name-style="western">
+<surname>Zelkowski</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olson</surname>, <given-names>M.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>M.</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Pawlowski</surname>, <given-names>W.</given-names>
+</string-name> (<year>2019</year>) <article-title>Diversity and determinants of meiotic recombination landscapes</article-title>. <source>Trends Genet.</source>
+<volume>35</volume>, <fpage>359</fpage>–<lpage>370</lpage>.<pub-id pub-id-type="pmid">30948240</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tig.2019.02.002</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0071"><mixed-citation publication-type="journal" id="pbi13975-cit-0071">
+<string-name name-style="western">
+<surname>Zhou</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gou</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lyu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>, <given-names>Y.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2015</year>) <article-title>Resequencing 302 wild and cultivated accessions identifies genes related to domestication and improvement in soybean</article-title>. <source>Nat. Biotechnol.</source>
+<volume>33</volume>, <fpage>408</fpage>–<lpage>414</lpage>.<pub-id pub-id-type="pmid">25643055</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nbt.3096</pub-id></mixed-citation></ref><ref id="pbi13975-bib-0072"><mixed-citation publication-type="journal" id="pbi13975-cit-0072">
+<string-name name-style="western">
+<surname>Zuo</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>J.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2021</year>) <article-title>Stage‐resolved Hi‐C analyses reveal meiotic chromosome organizational features influencing homolog alignment</article-title>. <source>Nat. Commun.</source>
+<volume>12</volume>, <fpage>5827</fpage>.<pub-id pub-id-type="pmid">34625553</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-021-26033-0</pub-id><pub-id pub-id-type="pmcid">PMC8501046</pub-id></mixed-citation></ref></ref-list></back></article>
