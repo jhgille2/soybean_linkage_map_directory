@@ -96,7 +96,10 @@ sources:
     window_bp: 100000
     genomes:
       Wm82.gnm1: genomes/Wm82.gnm1.FCtY/glyma.Wm82.gnm1.FCtY.genome_softmasked.fna.gz
-      Wm82.gnm2: genomes/Wm82.gnm2.DTC4/glyma.Wm82.gnm2.DTC4.genome_softmasked.fna.gz
+      # the gnm2 soft-masked FASTA on the data store is truncated (ends in Gm09), so use main + hard-masked
+      Wm82.gnm2:
+        main: genomes/Wm82.gnm2.DTC4/glyma.Wm82.gnm2.DTC4.genome_main.fna.gz
+        hardmasked: genomes/Wm82.gnm2.DTC4/glyma.Wm82.gnm2.DTC4.genome_hardmasked.fna.gz
       Wm82.gnm4: genomes/Wm82.gnm4.4PTR/glyma.Wm82.gnm4.4PTR.genome_softmasked.fna.gz
       Wm82.gnm5: genomes/Wm82.gnm5.NRKG/glyma.Wm82.gnm5.NRKG.genome_softmasked.fna.gz
       Wm82.gnm6: genomes/Wm82.gnm6.S97D/glyma.Wm82.gnm6.S97D.genome_softmasked.fna.gz

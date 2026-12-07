@@ -196,7 +196,7 @@ def fetch_genome_profile(src: dict, cfg: dict, log: Logger, force: bool = False)
     w = int(src["window_bp"])
     chrom = re.compile(r"(Gm|Chr|chr)(0[1-9]|1[0-9]|20)$")
     for asm, rel in src["genomes"].items():
-        url = f"{cfg['lis_base']}/{rel}"
+        url = f"{cfg['lis_base']}/{rel}" if isinstance(rel, str) else ""
         lens_name, win_name = f"{asm}.chromosome_lengths.tsv", f"{asm}.windows_{w // 1000}kb.tsv.gz"
         if not force and (log.dir / lens_name).exists() and (log.dir / win_name).exists():
             print(f"  {asm}: already profiled")
@@ -204,7 +204,23 @@ def fetch_genome_profile(src: dict, cfg: dict, log: Logger, force: bool = False)
         for attempt in range(4):
             print(f"  streaming {url} (attempt {attempt + 1})")
             try:
-                lens, wins = profile_genome(url, asm, w)
+                if isinstance(rel, dict):
+                    # main + hard-masked FASTA (used when the soft-masked file is unusable):
+                    # repeat bp = N in hard-masked minus N in main
+                    lens, wins = profile_genome(f"{cfg['lis_base']}/{rel['main']}", asm, w)
+                    hl, hw = profile_genome(f"{cfg['lis_base']}/{rel['hardmasked']}", asm, w)
+                    hn = {tuple(x.split("\t")[1:3]): int(x.split("\t")[4]) for x in hw}
+                    hl = {x.split("\t")[1]: int(x.split("\t")[3]) for x in hl}
+
+                    def fix(row: str, key, nmap) -> str:
+                        f = row.split("\t")
+                        f[5] = str(max(nmap.get(key(f), int(f[4])) - int(f[4]), 0))
+                        return "\t".join(f)
+                    wins = [fix(x, lambda f: (f[1], f[2]), hn) for x in wins]
+                    lens = [fix(x, lambda f: f[1], hl) for x in lens]
+                    url = f"{cfg['lis_base']}/{rel['main']} + {rel['hardmasked']}"
+                else:
+                    lens, wins = profile_genome(url, asm, w)
             except Exception as e:
                 print(f"  WARN {asm}: {e}")
                 time.sleep(30)
