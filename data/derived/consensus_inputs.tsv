@@ -1,0 +1,12 @@
+map_id	population	species_cross	n_individuals	weight	gmax_only
+GmConsensus40	integrated from several RIL populations (including Minsoy x Noir 1, Minsoy x Archer and Archer x Noir 1; see the paper) with SNP and SSR markers; SoyBase map 'BARC_consensus_2008a'	G. max and G. max x G. soja		141	no
+Song2016_EW	Essex x Williams 82	G. max x G. max	922	922	yes
+Song2016_WP	Williams 82 x PI 479752 (G. soja)	G. max x G. soja	1083	1083	no
+Ma2023_1508-101x1508-102	1508-101 x 1508-102	G. max x G. max	88	88	yes
+Ma2023_DN50xWm82	Dong NongNo.50 x Williams 82	G. max x G. max	296	296	yes
+Ma2023_HBZxJD23	Hui Bu Zhi x Jin Dou No.23	G. max (landrace) x G. max	268	268	yes
+Ma2023_PI437654xWm82	PI 437654 x Williams 82	G. max (landrace) x G. max	89	89	yes
+Ma2023_PI518664xPI483463	PI 518664 x PI 483463	G. max x G. soja	144	144	no
+Ma2023_PI548382xWm82	PI 548382 x Williams 82	G. max (landrace) x G. max	106	106	yes
+Ma2023_PI603336xWm82	PI 603336 x Williams 82	G. max (landrace) x G. max	114	114	yes
+Ma2023_SN14xEnrei	Sui Nong No.14 x Enrei	G. max x G. max	138	138	yes

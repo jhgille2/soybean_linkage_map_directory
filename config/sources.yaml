@@ -75,11 +75,12 @@ sources:
   - id: song2016
     kind: europepmc_supp
     pmcid: PMC4704267
+    skip: ["MOESM2", "MOESM3"]          # figure-only .docx files
 
   # ---------------------------------------------------------------- recombination hotspots, WE and WP RILs (G3 2023)
   - id: hotspots_g3_2023
     kind: europepmc_supp
-    pmcid: PMC10234384
+    pmcid: PMC10234384                  # article XML (licence, methods); data are on figshare below
   - id: hotspots_g3_2023_figshare
     kind: figshare
     article: 22179970
@@ -89,6 +90,7 @@ sources:
   - id: ma2023_600k
     kind: europepmc_supp
     pmcid: PMC9946146
+    skip: ["\\.pdf$"]                    # supplementary figure / table PDFs
 
   # ---------------------------------------------------------------- reference genome profiles
   - id: genome_profiles

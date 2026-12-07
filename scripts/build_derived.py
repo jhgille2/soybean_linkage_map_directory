@@ -13,7 +13,7 @@ Outputs (data/derived/)
   chromosome_recombination_summary.tsv   per chromosome: cM, cM/Mb, crossovers per meiosis, suppressed region
   ma2023_crossover_summary.tsv    breakpoints per RIL and crossovers per meiosis, per population x chromosome
   simulation/genetic_map_<asm>.tsv     HapMap-style map (chrom, pos, rate, cM) at 100 kb, for simulators
-  simulation/soysnp50k_consensus_cM.tsv  SoySNP50K / SoySNP6K markers with consensus cM
+  simulation/soysnp50k_consensus_cM.tsv.gz  SoySNP50K / SoySNP6K markers with consensus cM
 
     python scripts/build_derived.py
 """
@@ -117,32 +117,66 @@ def fit_all(mk: pd.DataFrame, cmaps: pd.DataFrame, clen: dict) -> tuple[pd.DataF
             tol = 2.0 if g.marker_type.iat[0] == "grid" else 5.0
             kb, kc, keep, flipped = fit_marey(g.pos_gnm2.to_numpy(float), g.cM.to_numpy(float), outlier_cm=tol)
             kc = kc - kc.min()
-            fits[(mid, ch)] = (kb, kc)
+            raw = g.cM.max() - g.cM.min()
+            # a fit that loses > 15% of the map's cM range means the map's marker order disagrees
+            # with the assembly over a large block (e.g. GmConsensus40 on Gm13 0-21 Mb, the region
+            # Song et al. 2016 re-oriented); such a chromosome is left out of the consensus
+            used = kc[-1] >= 0.85 * raw
+            if used:
+                fits[(mid, ch)] = (kb, kc)
             qc.append({"map_id": mid, "chromosome": ch, "n_markers": len(g), "n_outliers_removed": int((~keep).sum()),
                        "flipped": flipped, "first_bp": int(kb[0]), "last_bp": int(kb[-1]),
-                       "cM_span": round(float(kc[-1]), 3)})
+                       "map_cM_range": round(float(raw), 3), "fit_cM_span": round(float(kc[-1]), 3),
+                       "used_in_consensus": "yes" if used else "no"})
             for b, c in zip(kb, kc):
                 knots_rows.append((mid, ch, int(b), round(float(c), 4)))
     knots = pd.DataFrame(knots_rows, columns=["map_id", "chromosome", "pos_gnm2", "cM"])
     return knots, fits, pd.DataFrame(qc)
 
 
-def consensus_function(fits: dict, cmaps: pd.DataFrame, ch: str, x: np.ndarray, subset: str = "all"):
-    """Weighted mean of the maps' Marey functions at gnm2 positions x."""
+CLEN: dict = {}
+GRID = 50_000   # consensus is built on a 50-kb grid of gnm2 positions
+_CACHE: dict = {}
+
+
+def consensus_grid(fits: dict, cmaps: pd.DataFrame, ch: str, subset: str):
+    """Consensus Marey function of one chromosome on a 50-kb grid.
+
+    In every grid interval the consensus rate is the weighted mean (weight = number of lines)
+    of the rates of the maps whose marker span covers that interval; where no map covers it
+    (chromosome ends) every map's linearly extrapolated terminal rate is used. The consensus
+    cM is the cumulative sum. Averaging rates rather than cumulative cM keeps a map that
+    covers only part of a chromosome from distorting the rest.
+    """
+    key = (ch, subset)
+    if key in _CACHE:
+        return _CACHE[key]
     sel = cmaps if subset == "all" else cmaps[cmaps.gmax_only]
-    num, den, cover = np.zeros(len(x)), 0.0, np.zeros(len(x))
-    vals = []
+    L = CLEN[ch]
+    x = np.append(np.arange(0, L, GRID), L).astype(float)
+    rates, ins, ws = [], [], []
     for mid, w in zip(sel.map_id, sel.weight):
         if (mid, ch) not in fits:
             continue
         kb, kc = fits[(mid, ch)]
         y, inside = marey_eval(kb, kc, x)
-        num += w * y; den += w; cover += inside
-        vals.append(y)
-    if den == 0:
-        return np.full(len(x), np.nan), cover, np.empty((0, len(x)))
-    y = num / den
-    return y - y[0] if len(y) else y, cover, np.array(vals)
+        rates.append(np.diff(y)); ins.append(inside[:-1] & inside[1:]); ws.append(w)
+    rates, ins, ws = np.array(rates), np.array(ins), np.array(ws)[:, None]
+    cov = (ws * ins).sum(axis=0)
+    r_cov = (ws * ins * rates).sum(axis=0) / np.where(cov > 0, cov, 1)
+    r_all = (ws * rates).sum(axis=0) / ws.sum()
+    r = np.clip(np.where(cov > 0, r_cov, r_all), 0, None)
+    out = (x, np.concatenate([[0.0], np.cumsum(r)]), ins.sum(axis=0), rates, ins)
+    _CACHE[key] = out
+    return out
+
+
+def consensus_function(fits: dict, cmaps: pd.DataFrame, ch: str, x: np.ndarray, subset: str = "all"):
+    """Consensus cM at gnm2 positions x; also the number of maps covering each position."""
+    gx, gy, ncov, _, _ = consensus_grid(fits, cmaps, ch, "all" if subset == "all" else "gmax")
+    y = np.interp(x, gx, gy)
+    c = ncov[np.clip(np.searchsorted(gx, x, side="right") - 1, 0, len(ncov) - 1)]
+    return y, c
 
 
 # ----------------------------------------------------------------------------- windows
@@ -170,18 +204,29 @@ def windows(asm: str, step: int, fits, cmaps, clen_asm: dict, anchors, gwin, het
         edges = np.append(np.arange(0, L, step), L).astype(float)
         e2 = np.clip(to_gnm2(asm, ch, edges, anchors), 0, None)
         e2 = np.maximum.accumulate(e2)
-        y_all, cover, vals = consensus_function(fits, cmaps, ch, e2, "all")
-        y_max, _, _ = consensus_function(fits, cmaps, ch, e2, "gmax")
-        n_maps = vals.shape[0]
+        y_all, cover = consensus_function(fits, cmaps, ch, e2, "all")
+        y_max, _ = consensus_function(fits, cmaps, ch, e2, "gmax")
+        # per-map rates for the min/max range (covered intervals only)
+        gx, _, _, grates, gins = consensus_grid(fits, cmaps, ch, "all")
+        n_maps = grates.shape[0]
         mb = np.diff(edges) / 1e6
-        rate = np.diff(y_all) / mb
-        pm = np.diff(vals, axis=1) / mb if n_maps else np.full((1, len(mb)), np.nan)
+        cm_maps = np.concatenate([np.zeros((n_maps, 1)), np.cumsum(np.where(gins, grates, np.nan), axis=1)], axis=1)
+        pm = []
+        for i in range(n_maps):
+            f = np.interp(e2, gx, np.nan_to_num(cm_maps[i], nan=-1))
+            ok = np.interp(e2, gx, np.concatenate([[1], gins[i].astype(float)])) > 0.999
+            r_i = np.diff(np.interp(e2, gx, np.concatenate([[0], np.cumsum(grates[i])])))
+            r_i = np.where(ok[:-1] & ok[1:], r_i, np.nan) / mb
+            pm.append(r_i)
+        pm = np.array(pm)
         d = pd.DataFrame({
             "assembly": asm, "chromosome": ch, "start": edges[:-1].astype(int), "end": edges[1:].astype(int),
+            "start_gnm2": np.round(e2[:-1]).astype(int), "end_gnm2": np.round(e2[1:]).astype(int),
             "cM_start": np.round(y_all[:-1], 4), "cM_end": np.round(y_all[1:], 4),
-            "rate_cM_per_Mb": np.round(rate, 4),
+            "rate_cM_per_Mb": np.round(np.diff(y_all) / mb, 4),
             "rate_gmax_only_cM_per_Mb": np.round(np.diff(y_max) / mb, 4),
-            "rate_min_map": np.round(pm.min(axis=0), 4), "rate_max_map": np.round(pm.max(axis=0), 4),
+            "rate_min_map": np.round(np.nanmin(pm, axis=0), 4) if n_maps else np.nan,
+            "rate_max_map": np.round(np.nanmax(pm, axis=0), 4) if n_maps else np.nan,
             "n_maps": n_maps,
             "n_maps_covering": np.minimum(cover[:-1], cover[1:]).astype(int),
         })
@@ -203,9 +248,9 @@ def windows(asm: str, step: int, fits, cmaps, clen_asm: dict, anchors, gwin, het
                         left_on=["chromosome", "start"], right_on=["chromosome", "bin"], how="left").drop(columns="bin")
     else:
         out["repeat_frac"] = out["gc_frac"] = out["n_frac"] = np.nan
-    if asm == PRIMARY_ASSEMBLY:
+    if True:  # Song et al. 2016 regions are on gnm2; use each window's gnm2-equivalent midpoint
         h = het.set_index("chromosome")
-        mid = (out.start + out.end) / 2
+        mid = (out.start_gnm2 + out.end_gnm2) / 2
         lo = out.chromosome.map(h.heterochromatin_start_bp); hi = out.chromosome.map(h.heterochromatin_end_bp)
         out["song2016_region"] = np.where((mid >= lo) & (mid <= hi), "heterochromatin", "euchromatin")
     # recombination-suppressed region: largest run of windows with rate < 25% of chromosome mean
@@ -254,6 +299,7 @@ def main() -> None:
     clen = {a: dict(zip(chroms.chromosome, chroms[f"length_{SHORT[a]}"])) for a in ASSEMBLIES
             if f"length_{SHORT[a]}" in chroms}
     cmaps = consensus_maps(maps)
+    CLEN.update(clen[PRIMARY_ASSEMBLY])
     knots, fits, qc = fit_all(mk, cmaps, clen[PRIMARY_ASSEMBLY])
     write_tsv(knots, OUT / "marey_knots_gnm2.tsv.gz")
     write_tsv(qc, OUT / "marey_fit_qc.tsv")
@@ -330,9 +376,9 @@ def consensus_marker_table(mk: pd.DataFrame, fits, cmaps) -> None:
         if ch not in CHROMS:
             continue
         x = g.pos_used.to_numpy(float)
-        y_all, cover, _ = consensus_function(fits, cmaps, ch, np.concatenate([[0.0], x]), "all")
-        y_max, _, _ = consensus_function(fits, cmaps, ch, np.concatenate([[0.0], x]), "gmax")
-        out.append(g.assign(consensus_cM=np.round(y_all[1:], 3), consensus_gmax_cM=np.round(y_max[1:], 3)))
+        y_all, _ = consensus_function(fits, cmaps, ch, x, "all")
+        y_max, _ = consensus_function(fits, cmaps, ch, x, "gmax")
+        out.append(g.assign(consensus_cM=np.round(y_all, 3), consensus_gmax_cM=np.round(y_max, 3)))
     o = pd.concat(out)
     agg = o.groupby(["marker", "chromosome"]).agg(
         pos_gnm2=("pos_used", "median"), placement=("placement", lambda s: "sequence" if (s == "sequence").any() else "interpolated"),
@@ -352,13 +398,13 @@ def consensus_marker_table(mk: pd.DataFrame, fits, cmaps) -> None:
     rows = []
     for ch, g in s.groupby("chrom_gnm2"):
         x = g.pos_gnm2.to_numpy(float)
-        y, _, _ = consensus_function(fits, cmaps, ch, np.concatenate([[0.0], x]), "all")
-        rows.append(g.assign(consensus_cM=np.round(y[1:], 4)))
+        y, _ = consensus_function(fits, cmaps, ch, x, "all")
+        rows.append(g.assign(consensus_cM=np.round(y, 4)))
     s = pd.concat(rows)
     cols = ["marker", "aliases", "marker_sets", "chrom_gnm2", "pos_gnm2", "consensus_cM"] + \
            [c for g in ("gnm1", "gnm4", "gnm5", "gnm6") for c in (f"chrom_{g}", f"pos_{g}")]
     s = s[cols].rename(columns={"chrom_gnm2": "chromosome"}).sort_values(["chromosome", "pos_gnm2"])
-    write_tsv(s, OUT / "simulation" / "soysnp50k_consensus_cM.tsv")
+    write_tsv(s, OUT / "simulation" / "soysnp50k_consensus_cM.tsv.gz")
 
 
 def chromosome_summary(w: pd.DataFrame, per_lg: pd.DataFrame, cmaps, chroms, het) -> None:

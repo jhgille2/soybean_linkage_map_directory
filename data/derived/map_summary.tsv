@@ -1,0 +1,38 @@
+map_id	map_type	marker_system	population	n_individuals	n_linkage_groups	n_chromosomes	n_markers	total_cM	max_gap_cM	n_gaps_ge10cM	n_anchored_gnm2	mean_spacing_cM
+GmConsensus40	composite	SNP (GoldenGate) + SSR	integrated from several RIL populations (including Minsoy x Noir 1, Minsoy x Archer and Archer x Noir 1; see the paper) with SNP and SSR markers; SoyBase map 'BARC_consensus_2008a'		20	20	4254	2201.3	14.3	3	4218	0.517
+Song2016_EW	population	SNP (SoySNP50K BeadChip)	Essex x Williams 82	922	20	20	11922	2647.6	34.773	50	11885	0.222
+Song2016_WP	population	SNP (SoySNP50K BeadChip)	Williams 82 x PI 479752 (G. soja)	1083	20	20	21478	2445.83	28.47	5	21343	0.114
+Ma2023_1508-101x1508-102	crossover_estimate	SNP (600K SoySNP array, genotype blocks)	1508-101 x 1508-102	88	20	20	0	2723.5		0	0	
+Ma2023_DN50xWm82	crossover_estimate	SNP (600K SoySNP array, genotype blocks)	Dong NongNo.50 x Williams 82	296	20	20	0	2345.88		0	0	
+Ma2023_HBZxJD23	crossover_estimate	SNP (600K SoySNP array, genotype blocks)	Hui Bu Zhi x Jin Dou No.23	268	20	20	0	2235.61		0	0	
+Ma2023_PI437654xWm82	crossover_estimate	SNP (600K SoySNP array, genotype blocks)	PI 437654 x Williams 82	89	20	20	0	2199.24		0	0	
+Ma2023_PI518664xPI483463	crossover_estimate	SNP (600K SoySNP array, genotype blocks)	PI 518664 x PI 483463	144	20	20	0	2370.95		0	0	
+Ma2023_PI548382xWm82	crossover_estimate	SNP (600K SoySNP array, genotype blocks)	PI 548382 x Williams 82	106	20	20	0	2533.96		0	0	
+Ma2023_PI603336xWm82	crossover_estimate	SNP (600K SoySNP array, genotype blocks)	PI 603336 x Williams 82	114	20	20	0	2530.6		0	0	
+Ma2023_SN14xEnrei	crossover_estimate	SNP (600K SoySNP array, genotype blocks)	Sui Nong No.14 x Enrei	138	20	20	0	2551.18		0	0	
+GmComposite1999	composite	RFLP/SSR/RAPD/AFLP (mixed)	USDA/Iowa State A81-356022 x PI 468916 (G. soja) F2, Utah Minsoy x Noir 1 RIL, Nebraska Clark x Harosoy F2 (integrated)		20	20	1639	3107.3	29.4	52	2	1.896
+GmComposite2003	composite	SSR/RFLP/RAPD/AFLP/SNP (mixed)	five populations: A81-356022 x PI 468916, Minsoy x Noir 1, Minsoy x Archer, Archer x Noir 1, Clark x Harosoy (integrated with JoinMap)		20	20	3740	2612.26	19.33	7	1982	0.698
+GmFeChlorosis	population	RFLP/SSR/RAPD (mixed)	see SoyBase map set		21	20	92	1004	60	45	0	10.913
+GmFeChlorosis2	population	RFLP/SSR/RAPD (mixed)	see SoyBase map set		20	19	90	1001	60	47	0	11.122
+GmRAPD-SIU	population	RAPD	see SoyBase map set		4	4	31	472.9	55.3	16	0	15.255
+GmRAPD-Sclero	population	RAPD	see SoyBase map set		3	3	24	205	40	5	0	8.542
+GmRFLP-CEW	population	RFLP	see SoyBase map set		3	2	25	316	34	14	0	12.64
+GmRFLP-CEW2	population	RFLP	see SoyBase map set		5	5	29	672	58	20	0	23.172
+GmRFLP-CEW3	population	RFLP	see SoyBase map set		5	5	32	723	53.4	23	0	22.594
+GmRFLP-Chiba	population	RFLP	see SoyBase map set		33	12	250	1595.5	38.2	62	0	6.382
+GmRFLP-Chiba2	population	RFLP	see SoyBase map set		21	20	449	2878.5	63.8	92	0	6.411
+GmRFLP-GA1996a	population	RFLP	see SoyBase map set		31	13	140	1653.1	51.1	61	0	11.808
+GmRFLP-GA1996b	population	RFLP	see SoyBase map set		33	13	142	972	29.7	40	0	6.845
+GmRFLP-GA1998	population	RFLP	see SoyBase map set		5	5	27	285.9	37.8	13	1	10.589
+GmRFLP-JPT	population	RFLP	see SoyBase map set		5	4	43	479.3	52.2	16	0	11.147
+GmRFLP-KGL	population	RFLP	see SoyBase map set		30	0	119	1287.1	47.9	52	0	10.816
+GmRFLP-USDAARS-RCS	population	RFLP	USDA-ARS / Iowa State A81-356022 x PI 468916 (G. max x G. soja)		23	0	369	3359.3	66.4	125	0	9.104
+GmSCN	population	RFLP/SSR/RAPD (mixed)	see SoyBase map set		6	4	49	383.2	65.7	14	0	7.82
+GmSSR-MO	population	SSR	see SoyBase map set		8	8	20	197	34.5	10	0	9.85
+GmSSR-SIU	population	SSR	see SoyBase map set		2	2	4	75.4	63.6	2	0	18.85
+GmSSR-Sclero	population	SSR	see SoyBase map set		8	8	10	122	90	2	0	12.2
+GmSSR-Utah	population	SSR	Minsoy x Noir 1 RIL (Utah)		20	20	298	2399.1	75.2	81	2	8.051
+GmSSR-Utah2	population	SSR	Utah RIL population		19	19	111	1719.7	117.9	46	0	15.493
+GmSSR-Utah3	population	SSR	Utah RIL population		20	20	124	1884.3	83.7	48	1	15.196
+GmUSDA1997	population	RFLP/SSR/RAPD (mixed)	USDA/Iowa State A81-356022 x PI 468916 (G. max x G. soja) F2		26	17	578	3553.1	180.4	114	0	6.147
+GmUtah1996	population	RFLP/RAPD (mixed)	Minsoy x Noir 1 RIL (Utah)		35	0	249	1879.9	58.6	76	0	7.55

@@ -29,9 +29,9 @@ CHROM_TO_LG = {v: k.replace("D1A", "D1a").replace("D1B", "D1b") for k, v in LG_T
 ASSEMBLIES = {
     "Wm82.gnm1": "Glyma1.01 / Wm82.a1 (JGI Glycine max v1.1; Schmutz et al. 2010)",
     "Wm82.gnm2": "Wm82.a2.v1 (JGI Glycine max v2.0; Song et al. 2016)",
-    "Wm82.gnm4": "Wm82.a4.v1 (JGI Glycine max v4.0; Valliyodan et al. 2019)",
-    "Wm82.gnm5": "Wm82 genome assembly 5 (Wm82-NJAU T2T, LIS renaming)",
-    "Wm82.gnm6": "Wm82.a6.v1 (Williams 82 ISU-01 v2.1; Garcia et al. 2025)",
+    "Wm82.gnm4": "Wm82.a4.v1 (JGI Glycine max v4.0)",
+    "Wm82.gnm5": "Williams 82 genome assembly 5 (LegumeInfo Wm82.gnm5.NRKG)",
+    "Wm82.gnm6": "Wm82.a6.v1 (Williams 82 ISU-01 v2.1; LegumeInfo Wm82.gnm6.S97D)",
 }
 PRIMARY_ASSEMBLY = "Wm82.gnm2"
 

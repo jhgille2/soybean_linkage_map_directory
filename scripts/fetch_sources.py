@@ -136,6 +136,8 @@ def fetch_epmc(src: dict, log: Logger) -> None:
         for info in zf.infolist():
             if info.is_dir() or info.file_size > MAX_BYTES or info.filename.lower().endswith(SKIP_IMG):
                 continue
+            if any(re.search(p, info.filename) for p in src.get("skip", [])):
+                continue
             log.save(url, Path(info.filename).name, zf.read(info))
     except Exception as e:
         print(f"  WARN Europe PMC supplementary zip failed: {e}")
@@ -212,12 +214,13 @@ def fetch_genome_profile(src: dict, cfg: dict, log: Logger, force: bool = False)
                     hn = {tuple(x.split("\t")[1:3]): int(x.split("\t")[4]) for x in hw}
                     hl = {x.split("\t")[1]: int(x.split("\t")[3]) for x in hl}
 
-                    def fix(row: str, key, nmap) -> str:
+                    def fix(row: str, key, nmap, ncol: int) -> str:
+                        # ncol = column of the N count; the soft-masked column follows it
                         f = row.split("\t")
-                        f[5] = str(max(nmap.get(key(f), int(f[4])) - int(f[4]), 0))
+                        f[ncol + 1] = str(max(nmap.get(key(f), int(f[ncol])) - int(f[ncol]), 0))
                         return "\t".join(f)
-                    wins = [fix(x, lambda f: (f[1], f[2]), hn) for x in wins]
-                    lens = [fix(x, lambda f: f[1], hl) for x in lens]
+                    wins = [fix(x, lambda f: (f[1], f[2]), hn, 4) for x in wins]
+                    lens = [fix(x, lambda f: f[1], hl, 3) for x in lens]
                     url = f"{cfg['lis_base']}/{rel['main']} + {rel['hardmasked']}"
                 else:
                     lens, wins = profile_genome(url, asm, w)

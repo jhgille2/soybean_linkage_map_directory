@@ -224,7 +224,9 @@ def lis_map(map_id: str, meta: dict, pos: pd.DataFrame, lk: dict) -> pd.DataFram
     gnm2 = mk.marker.astype(str).str.lower().map(lambda n: pos.chrom_gnm2.iat[lk[n]] if n in lk else None)
     chrom = {}
     for name, g in mk.assign(c=gnm2).groupby("linkage_group"):
-        c = norm_chrom(given.get(name)) or lg_name_to_chrom(name)
+        c = norm_chrom(given.get(name))
+        if c is None and meta.get("lg_naming") != "nonclassical":
+            c = lg_name_to_chrom(name)
         if c is None:
             v = g.c.dropna()
             v = v[v.isin(CHROMS)]
@@ -233,7 +235,17 @@ def lis_map(map_id: str, meta: dict, pos: pd.DataFrame, lk: dict) -> pd.DataFram
         chrom[name] = c
     mk["chromosome"] = mk.linkage_group.map(chrom)
     mk["marker_type"] = ""
-    return mk
+    # drop isolated positions > 100 cM beyond the rest of their linkage group (data-store
+    # errors, e.g. a 'Gm13:37520547' pseudo-marker at 1028 cM in GmComposite2003 F)
+    bad = pd.Series(False, index=mk.index)
+    for _, g in mk.groupby("linkage_group"):
+        v = g.cM.sort_values()
+        while len(v) > 1 and v.iloc[-1] - v.iloc[-2] > 100:
+            bad[v.index[-1]] = True
+            v = v.iloc[:-1]
+    for r in mk[bad].itertuples():
+        print(f"  {map_id}: dropped {r.marker} at {r.cM} cM (isolated outlier on {r.linkage_group})")
+    return mk[~bad].copy()
 
 
 def consensus40_map(gff: pd.DataFrame) -> pd.DataFrame:
@@ -273,9 +285,29 @@ def ma2023(cfg: dict, chroms: pd.DataFrame, pos: pd.DataFrame) -> tuple[dict, pd
     assert m.map_id.notna().all(), set(m.population[m.map_id.isna()])
     t = cfg["generations_selfed"]
     expansion = 2 * (1 - 0.5 ** t)
+    # Artefact segments: an interior block (< 2 Mb) flanked by the same genotype on both sides whose exact
+    # boundaries recur in >= 10% of a population's lines. Real double crossovers never share both
+    # flanking marker intervals across that many lines; these are allele-coding or assembly
+    # problems (e.g. Gm04 11.30-11.88 Mb is flipped in every line of several populations). Such
+    # blocks are treated as missing, so a real crossover there falls into the surrounding interval.
+    m = m[m.genotype != "U"].sort_values(["map_id", "line", "chromosome", "start"]).reset_index(drop=True)
+    prev = m.groupby(["map_id", "line", "chromosome"]).genotype.shift(1)
+    nxt = m.groupby(["map_id", "line", "chromosome"]).genotype.shift(-1)
+    interior = (prev == nxt) & prev.notna() & (m.genotype != prev)
+    nlines = m.groupby("map_id").line.nunique()
+    cnt = m[interior].groupby(["map_id", "chromosome", "start", "end"]).line.nunique().reset_index(name="n_lines")
+    cnt["frac_lines"] = cnt.n_lines / cnt.map_id.map(nlines)
+    art = cnt[(cnt.frac_lines >= 0.10) & (cnt.end - cnt.start < 2_000_000)].copy()
+    key = set(zip(art.map_id, art.chromosome, art.start, art.end))
+    drop = [k in key for k in zip(m.map_id, m.chromosome, m.start, m.end)]
+    m = m[~np.array(drop)]
+    art = art.rename(columns={"start": "start_bp_gnm2", "end": "end_bp_gnm2"})
+    art["start_bp_gnm2"] = art.start_bp_gnm2.astype(int); art["end_bp_gnm2"] = art.end_bp_gnm2.astype(int)
+    art["frac_lines"] = art.frac_lines.round(3)
+    write_tsv(art, DATA / "crossovers" / "ma2023_artefact_segments.tsv")
     bps, lines = [], []
     for (mid, line, ch), g in m.groupby(["map_id", "line", "chromosome"], sort=False):
-        g = g[g.genotype != "U"].sort_values("start")
+        g = g.sort_values("start")
         if g.empty:
             continue
         # merge runs of equal genotype

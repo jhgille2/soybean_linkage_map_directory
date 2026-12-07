@@ -1,5 +1,3 @@
 url	file	bytes	sha256	retrieved
 https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9946146/supplementaryFiles	PBI-21-606-s001.xlsx	4634876	d85a6087bd839eecd7c4d4d4138d7edff68034d4666ce7c6bae530da45e33d5b	2026-12-07
-https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9946146/supplementaryFiles	PBI-21-606-s002.pdf	2510681	3364dec3675781da9208a7caa6550ac3242722f7fde551b76e8280daaab24687	2026-12-07
-https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9946146/supplementaryFiles	PBI-21-606-s003.pdf	18077519	9ac89dbe266146dddb06e0a175219fd171627e6454042335433fa3a2fedfab5d	2026-12-07
 https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9946146/fullTextXML	PMC9946146.fulltext.xml	177168	d3301df168e590db67f222d008636b89565d81fa0d467dec54d39925c4d54f0d	2026-12-07

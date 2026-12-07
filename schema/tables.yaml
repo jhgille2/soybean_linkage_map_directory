@@ -1,0 +1,469 @@
+# Data dictionary for every table under data/ (raw sources in data/raw/ excepted).
+# scripts/validate.py checks that each table's columns match this file exactly, so update it
+# when adding a column. All tables are UTF-8, tab-separated, one header row; .tsv.gz files are
+# gzip-compressed TSV. Empty cell = unknown / not applicable. Multi-valued cells use ";".
+#
+# Coordinates: bp positions are 1-based marker positions as given by the source (GFF3 start);
+# window tables use 0-based half-open [start, end). Assembly short names:
+#   gnm1 = Glyma1.01 (Wm82.a1)   gnm2 = Wm82.a2.v1   gnm4 = Wm82.a4.v1
+#   gnm5 = Wm82 assembly 5 (LIS)  gnm6 = Wm82.a6.v1 (Wm82 ISU-01)
+# Chromosomes are always written Gm01..Gm20 (classical linkage-group names in classical_lg).
+
+common_columns:
+  map_id: &map_id "Map identifier; one row per map in data/maps/maps.tsv."
+  chromosome: &chromosome "Chromosome Gm01..Gm20."
+  pos: &pos "Physical position (bp) on the named assembly; empty when the marker has no position there or maps to another chromosome."
+
+tables:
+
+  # ------------------------------------------------------------------ maps
+  maps:
+    path: data/maps/maps.tsv
+    primary_key: map_id
+    description: >
+      One row per linkage map: population, marker system, size, licence and citation. Start here.
+      map_type composite = several populations merged by the original authors; population = one
+      biparental population; crossover_estimate = cM estimated in this repository from published
+      per-RIL crossover breakpoints (Ma et al. 2023).
+    min_rows: 30
+    columns:
+      map_id: *map_id
+      map_type: "composite, population or crossover_estimate."
+      population: "Cross / populations the map was built from."
+      species_cross: "G. max x G. max, G. max x G. soja, etc."
+      population_type: "RIL, F2, mixed ..."
+      n_individuals: "Lines or plants genotyped (empty if unknown)."
+      marker_system: "Marker technology (RFLP, SSR, SNP array ...)."
+      mapping_function: "Mapping function / software reported by the source."
+      n_markers: "Marker positions in data/maps/markers.tsv.gz (0 for crossover_estimate maps, which use a 250-kb grid)."
+      n_linkage_groups: "Linkage groups in the map (a chromosome can be split into several)."
+      n_chromosomes: "Chromosomes covered (linkage groups assigned to a chromosome)."
+      total_cM: "Sum over linkage groups of (max cM - min cM)."
+      n_anchored: "Markers with a physical position on their own chromosome on at least one assembly."
+      in_consensus: "yes = used to build the physical-anchored consensus (data/derived/consensus_inputs.tsv)."
+      publication: "Citation of the map."
+      doi: "DOI of the publication."
+      licence: "Licence of the source data as stated by the publisher / data store."
+      source_id: "Raw source directory under data/raw/ (see config/sources.yaml)."
+      lis_collection: "LegumeInfo/SoyBase Data Store collection the map came from, if any."
+      coordinate_source: "How physical positions were attached."
+      notes: "Free-text notes."
+
+  markers:
+    path: data/maps/markers.tsv.gz
+    description: >
+      Every marker position of every map in one harmonised table (one row per marker per map), with
+      physical positions on all five Williams 82 assemblies where the marker could be placed.
+      Crossover-estimate maps (Ma2023_*) are represented by grid points every 250 kb (marker_type grid).
+    min_rows: 50000
+    columns:
+      map_id: *map_id
+      linkage_group: "Linkage group as named in the source (map prefix removed)."
+      chromosome: "Chromosome Gm01..Gm20 the linkage group belongs to (from the source, its classical name, or the majority of its sequence-anchored markers); empty if unknown."
+      marker: "Marker name as given in the source (SoySNP50K SNPs as ss ids)."
+      marker_type: "SNP, SSR, grid, or empty when the source does not say."
+      cM: "Genetic position (cM) in this map."
+      anchored_marker: "Name of the record in data/markers/marker_positions.tsv.gz that matched this marker (by name or alias)."
+      anchor_status: "anchored (position on its map chromosome), other_chromosome (sequence position is on another chromosome), unanchored (no sequence position) or grid."
+      pos_gnm1: *pos
+      pos_gnm2: *pos
+      pos_gnm4: *pos
+      pos_gnm5: *pos
+      pos_gnm6: *pos
+
+  marker_positions:
+    path: data/markers/marker_positions.tsv.gz
+    primary_key: marker
+    description: >
+      Physical positions of soybean markers (SoySNP50K, SoySNP6K, GmConsensus 4.0 / USLP 1.0 SNPs,
+      SoySSR and BARCSOYSSR SSRs) on every Williams 82 assembly, from the SoyBase marker GFF3 files,
+      plus Song et al. 2016 Table S1 for Glyma1.01 / Wm82.a2 positions of all SoySNP50K SNPs. Use it to
+      convert between assembly versions or to place markers from your own maps.
+    min_rows: 50000
+    columns:
+      marker: "Marker name (ss id for SoySNP50K/6K SNPs; BARC-xxxxxx-xxxxx for GmConsensus 4.0 SNPs; Satt/Sat_/BARCSOYSSR for SSRs)."
+      aliases: "Other names (BARC_1.01_GmNN_pos_ref_alt SNP ids, BARCSOYSSR ids ...), ';'-separated."
+      marker_type: "SNP or SSR."
+      marker_sets: "Panels the marker belongs to: consensus40, 1536_USLP1, SoySNP50K, SoySNP6K, SoySSR, BARCSOYSSR."
+      chrom_gnm1: "Chromosome (or scaffold) on Glyma1.01."
+      pos_gnm1: "Position on Glyma1.01 (bp)."
+      chrom_gnm2: "Chromosome (or scaffold) on Wm82.a2.v1."
+      pos_gnm2: "Position on Wm82.a2.v1 (bp)."
+      chrom_gnm4: "Chromosome on Wm82.a4.v1."
+      pos_gnm4: "Position on Wm82.a4.v1 (bp)."
+      chrom_gnm5: "Chromosome on Wm82 assembly 5."
+      pos_gnm5: "Position on Wm82 assembly 5 (bp)."
+      chrom_gnm6: "Chromosome on Wm82.a6.v1."
+      pos_gnm6: "Position on Wm82.a6.v1 (bp)."
+
+  # ------------------------------------------------------------------ crossovers
+  ma2023_breakpoints:
+    path: data/crossovers/ma2023_breakpoints.tsv.gz
+    description: >
+      Crossover breakpoints in 1,243 RILs from eight populations (Ma et al. 2023, Table S3), derived
+      from the published per-line genotype blocks on Wm82.a2.v1 (600K SoySNP array). One row per
+      breakpoint. Artefact blocks (ma2023_artefact_segments) were removed first.
+    min_rows: 10000
+    columns:
+      map_id: *map_id
+      line: "RIL identifier from the paper."
+      chromosome: *chromosome
+      left_bp_gnm2: "End of the last block before the breakpoint (bp, Wm82.a2.v1)."
+      right_bp_gnm2: "Start of the first block after the breakpoint."
+      mid_bp_gnm2: "Midpoint of the breakpoint interval."
+      genotype_left: "Genotype before the breakpoint: A = female parent, B = male parent, X = heterozygous."
+      genotype_right: "Genotype after the breakpoint."
+      weight: "1 for A<->B, 0.5 when one side is heterozygous (one homologue switches)."
+
+  ma2023_lines:
+    path: data/crossovers/ma2023_lines.tsv
+    description: "Breakpoints per RIL per chromosome (Ma et al. 2023), the basis of the crossover-count summaries."
+    min_rows: 10000
+    columns:
+      map_id: *map_id
+      line: "RIL identifier."
+      chromosome: *chromosome
+      breakpoints: "Sum of breakpoint weights on this chromosome in this line."
+      first_bp: "First genotyped position (bp, Wm82.a2.v1)."
+      last_bp: "Last genotyped position."
+
+  ma2023_artefact_segments:
+    path: data/crossovers/ma2023_artefact_segments.tsv
+    description: >
+      Short (< 2 Mb) genotype blocks that are flanked by the opposite genotype on both sides with
+      identical boundaries in >= 10% of a population's lines. Real double crossovers cannot recur
+      like this, so these are allele-coding or assembly problems (they cluster at the same places in
+      several populations, e.g. Gm04 11.3-11.9 Mb, Gm09 19.8-20.3 Mb, Gm03 12.5-13.0 Mb). They were
+      dropped before counting breakpoints, and are worth knowing about when using Wm82.a2.v1.
+    min_rows: 1
+    columns:
+      map_id: *map_id
+      chromosome: *chromosome
+      start_bp_gnm2: "Block start (bp, Wm82.a2.v1)."
+      end_bp_gnm2: "Block end."
+      n_lines: "Lines in which this exact block is flanked by the opposite genotype."
+      frac_lines: "n_lines / lines in the population."
+
+  # ------------------------------------------------------------------ reference
+  chromosomes:
+    path: data/reference/chromosomes.tsv
+    primary_key: chromosome
+    description: "Chromosome lengths on every Williams 82 assembly, classical linkage-group names, and soft-masked (repeat) fraction."
+    min_rows: 20
+    columns:
+      chromosome: *chromosome
+      classical_lg: "Classical linkage group (A1, A2, B1 ... O; Cregan et al. 1999)."
+      length_gnm1: "Length (bp) on Glyma1.01."
+      length_gnm2: "Length (bp) on Wm82.a2.v1."
+      length_gnm4: "Length (bp) on Wm82.a4.v1."
+      length_gnm5: "Length (bp) on Wm82 assembly 5."
+      length_gnm6: "Length (bp) on Wm82.a6.v1."
+      repeat_frac_gnm1: "Fraction of non-N sequence that is repeat-masked, Glyma1.01."
+      repeat_frac_gnm2: "Same, Wm82.a2.v1 (hard-masked minus gap N)."
+      repeat_frac_gnm4: "Same, Wm82.a4.v1."
+      repeat_frac_gnm5: "Same, Wm82 assembly 5."
+      repeat_frac_gnm6: "Same, Wm82.a6.v1."
+
+  genome_windows:
+    path: data/reference/genome_windows_100kb.tsv.gz
+    description: "Sequence composition in 100-kb windows of every assembly (gap N, repeat-masked bases, GC), computed from the LIS genome FASTA files."
+    min_rows: 40000
+    columns:
+      assembly: "Assembly (Wm82.gnm1 ... Wm82.gnm6)."
+      chromosome: *chromosome
+      start: "Window start (0-based)."
+      end: "Window end (exclusive)."
+      n_bp: "N bases (assembly gaps)."
+      softmasked_bp: "Repeat-masked bases (lower case in the soft-masked FASTA; for gnm2, hard-masked N minus gap N)."
+      gc_bp: "G + C bases."
+      repeat_frac: "softmasked_bp / non-N bases."
+      gc_frac: "gc_bp / non-N bases."
+
+  heterochromatin_song2016:
+    path: data/reference/heterochromatin_song2016.tsv
+    primary_key: chromosome
+    description: "Approximate heterochromatic (recombination-poor pericentromeric) region of each chromosome on Wm82.a2.v1, Song et al. 2016 Table 4."
+    min_rows: 20
+    columns:
+      chromosome: *chromosome
+      assembly: "Wm82.gnm2."
+      heterochromatin_start_bp: "Start (bp)."
+      heterochromatin_end_bp: "End (bp)."
+      source: "Citation."
+
+  hotspots:
+    path: data/reference/hotspots_mcconaughy2023.tsv
+    description: "451 recombination hotspots in the Williams 82 x PI 479752 and Essex x Williams 82 RIL populations (McConaughy et al. 2023 G3, Table S1), Wm82.a2.v1 coordinates."
+    min_rows: 400
+    columns:
+      chromosome: *chromosome
+      hotspot_snp: "SNP at the hotspot peak (BARC_1.01 id)."
+      pos_gnm2: "Hotspot peak position (bp, Wm82.a2.v1)."
+      chromatin: "euchromatin or heterochromatin."
+      rate_cM_per_Mb: "MareyMap recombination rate at the hotspot."
+      left_pos_gnm2: "Left boundary SNP position."
+      right_pos_gnm2: "Right boundary SNP position."
+      size_bp: "Hotspot size (bp)."
+      population: "Song2016_EW or Song2016_WP."
+      common_hotspot: "yes if found in both populations."
+
+  # ------------------------------------------------------------------ derived
+  map_summary:
+    path: data/derived/map_summary.tsv
+    primary_key: map_id
+    description: "Per-map totals: linkage groups, markers, total length, gaps, mean spacing."
+    min_rows: 30
+    columns:
+      map_id: *map_id
+      map_type: "As in maps.tsv."
+      marker_system: "As in maps.tsv."
+      population: "As in maps.tsv."
+      n_individuals: "As in maps.tsv."
+      n_linkage_groups: "Linkage groups."
+      n_chromosomes: "Chromosomes covered."
+      n_markers: "Markers."
+      total_cM: "Sum of linkage-group lengths (cM)."
+      max_gap_cM: "Largest interval between adjacent distinct marker positions."
+      n_gaps_ge10cM: "Intervals >= 10 cM."
+      n_anchored_gnm2: "Markers with a Wm82.a2.v1 position on their own chromosome."
+      mean_spacing_cM: "total_cM / n_markers."
+
+  map_chromosome_summary:
+    path: data/derived/map_chromosome_summary.tsv
+    description: "Per map x linkage group: length, marker count and density, spacing, gaps, physical span and cM/Mb, and marker-order agreement with Wm82.a2.v1."
+    min_rows: 300
+    columns:
+      map_id: *map_id
+      linkage_group: "Linkage group."
+      chromosome: *chromosome
+      n_markers: "Markers."
+      n_unique_positions: "Distinct cM positions (co-segregating markers share one)."
+      start_cM: "Smallest cM."
+      end_cM: "Largest cM."
+      length_cM: "end_cM - start_cM."
+      mean_spacing_cM: "Mean interval between distinct positions."
+      median_spacing_cM: "Median interval between distinct positions."
+      max_gap_cM: "Largest interval."
+      n_gaps_ge5cM: "Intervals >= 5 cM."
+      n_gaps_ge10cM: "Intervals >= 10 cM."
+      markers_per_cM: "n_markers / length_cM."
+      n_anchored_gnm2: "Markers with a Wm82.a2.v1 position on this chromosome."
+      anchored_span_Mb_gnm2: "Physical span of the anchored markers (Mb)."
+      cM_per_Mb: "length_cM / anchored_span_Mb_gnm2 (only with >= 10 anchored markers spanning > 1 Mb)."
+      spearman_cM_vs_gnm2: "|Spearman correlation| of cM and Wm82.a2.v1 position (marker-order agreement)."
+
+  gaps:
+    path: data/derived/gaps.tsv
+    description: "Every interval of >= 5 cM between adjacent distinct marker positions, with flanking markers."
+    min_rows: 100
+    columns:
+      map_id: *map_id
+      linkage_group: "Linkage group."
+      chromosome: *chromosome
+      left_marker: "Marker at the left end."
+      left_cM: "cM of the left end."
+      right_marker: "Marker at the right end."
+      right_cM: "cM of the right end."
+      gap_cM: "Interval length (cM)."
+
+  chromosome_cM_by_map:
+    path: data/derived/chromosome_cM_by_map.tsv
+    primary_key: chromosome
+    description: "Length (cM) of every chromosome in each high-density map and the two SoyBase composite maps, side by side, with a Total row: population differences at a glance."
+    min_rows: 21
+    columns:
+      chromosome: "Chromosome, or Total."
+      GmConsensus40: "cM in GmConsensus 4.0."
+      Song2016_EW: "cM in Essex x Williams 82."
+      Song2016_WP: "cM in Williams 82 x PI 479752."
+      Ma2023_1508-101x1508-102: "cM estimated from crossovers, 1508-101 x 1508-102."
+      Ma2023_DN50xWm82: "cM estimated from crossovers, Dong Nong 50 x Williams 82."
+      Ma2023_HBZxJD23: "cM estimated from crossovers, Hui Bu Zhi x Jin Dou 23."
+      Ma2023_PI437654xWm82: "cM estimated from crossovers, PI 437654 x Williams 82."
+      Ma2023_PI518664xPI483463: "cM estimated from crossovers, PI 518664 x PI 483463 (G. soja)."
+      Ma2023_PI548382xWm82: "cM estimated from crossovers, PI 548382 x Williams 82."
+      Ma2023_PI603336xWm82: "cM estimated from crossovers, PI 603336 x Williams 82."
+      Ma2023_SN14xEnrei: "cM estimated from crossovers, Sui Nong 14 x Enrei."
+      GmComposite2003: "cM in the SoyBase Composite 2003 map (Song et al. 2004)."
+      GmComposite1999: "cM in the SoyBase Composite 1999 map (Cregan et al. 1999)."
+
+  consensus_inputs:
+    path: data/derived/consensus_inputs.tsv
+    primary_key: map_id
+    description: "Maps combined into the consensus and their weights."
+    min_rows: 5
+    columns:
+      map_id: *map_id
+      population: "Population."
+      species_cross: "Cross type."
+      n_individuals: "Lines in the population."
+      weight: "Weight in the consensus (n_individuals; maps without a count get the median)."
+      gmax_only: "yes if the map enters the G. max-only consensus (no G. soja parent)."
+
+  marey_knots:
+    path: data/derived/marey_knots_gnm2.tsv.gz
+    description: "Monotone genetic-vs-physical (Marey) function of every consensus input map on every chromosome, as knots (Wm82.a2.v1 bp, cM); interpolate linearly between knots."
+    min_rows: 10000
+    columns:
+      map_id: *map_id
+      chromosome: *chromosome
+      pos_gnm2: "Position (bp, Wm82.a2.v1)."
+      cM: "Fitted cM (isotonic regression of the map's cM on position, outliers removed, oriented to increase with bp)."
+
+  marey_fit_qc:
+    path: data/derived/marey_fit_qc.tsv
+    description: "Quality control of each Marey fit: markers used, outliers removed, orientation, span, and whether it entered the consensus."
+    min_rows: 100
+    columns:
+      map_id: *map_id
+      chromosome: *chromosome
+      n_markers: "Anchored markers on the chromosome's main linkage group."
+      n_outliers_removed: "Markers dropped as > 5 cM (2 cM for grid maps) off the monotone fit."
+      flipped: "True if the published orientation was reversed relative to the assembly."
+      first_bp: "First knot (bp)."
+      last_bp: "Last knot (bp)."
+      map_cM_range: "cM range of the map's markers."
+      fit_cM_span: "cM span of the fitted function."
+      used_in_consensus: "no when the fit lost > 15% of the map's cM range (marker order disagrees with the assembly over a large block)."
+
+  consensus_map:
+    path: data/derived/consensus_map.tsv.gz
+    description: >
+      Consolidated consensus map: every marker from every map placed on one genetic scale. Positions
+      are physical (Wm82.a2.v1) where the marker is sequence-anchored, otherwise interpolated from
+      anchored neighbours in its own map; consensus_cM is the physical-anchored consensus Marey
+      function evaluated there (see docs/METHODS.md).
+    min_rows: 20000
+    columns:
+      marker: "Marker name."
+      chromosome: *chromosome
+      pos_gnm2: "Position used (bp, Wm82.a2.v1)."
+      placement: "sequence (position from the assembly) or interpolated (from flanking anchored markers in its map)."
+      consensus_cM: "Consensus cM (all consensus maps)."
+      consensus_gmax_cM: "Consensus cM from G. max x G. max maps only."
+      marker_type: "SNP, SSR or empty."
+      n_maps: "Maps containing the marker."
+      maps: "Those maps, ';'-separated."
+      pos_gnm1: "Position on Glyma1.01, if known."
+      pos_gnm4: "Position on Wm82.a4.v1, if known."
+      pos_gnm5: "Position on Wm82 assembly 5, if known."
+      pos_gnm6: "Position on Wm82.a6.v1, if known."
+
+  recombination_windows: &windows
+    path: data/derived/recombination_windows_gnm2_1Mb.tsv
+    also: [data/derived/recombination_windows_gnm1_1Mb.tsv, data/derived/recombination_windows_gnm4_1Mb.tsv,
+           data/derived/recombination_windows_gnm5_1Mb.tsv, data/derived/recombination_windows_gnm6_1Mb.tsv,
+           data/derived/recombination_windows_gnm1_100kb.tsv.gz, data/derived/recombination_windows_gnm2_100kb.tsv.gz,
+           data/derived/recombination_windows_gnm4_100kb.tsv.gz, data/derived/recombination_windows_gnm5_100kb.tsv.gz,
+           data/derived/recombination_windows_gnm6_100kb.tsv.gz]
+    description: >
+      Consensus recombination rate in fixed physical windows of one assembly (1 Mb or 100 kb), with the
+      range across maps and genome context. The table for simulators and for recombination-landscape
+      questions. Windows on gnm1/4/5/6 are converted to Wm82.a2.v1 through collinear SoySNP50K anchors.
+    min_rows: 900
+    columns:
+      assembly: "Assembly of start/end."
+      chromosome: *chromosome
+      start: "Window start (bp, 0-based)."
+      end: "Window end (bp, exclusive)."
+      start_gnm2: "start converted to Wm82.a2.v1."
+      end_gnm2: "end converted to Wm82.a2.v1."
+      cM_start: "Consensus cM at start."
+      cM_end: "Consensus cM at end."
+      rate_cM_per_Mb: "Consensus recombination rate (cM/Mb) = (cM_end - cM_start) / window Mb."
+      rate_gmax_only_cM_per_Mb: "Same from G. max x G. max maps only."
+      rate_min_map: "Lowest rate among maps whose markers cover the window."
+      rate_max_map: "Highest rate among those maps."
+      n_maps: "Maps in the consensus for this chromosome."
+      n_maps_covering: "Maps whose marker span covers the window."
+      extrapolated: "yes when no map covers the window (chromosome ends): rate extrapolated from terminal rates."
+      repeat_frac: "Repeat-masked fraction of non-N bases in the window."
+      gc_frac: "GC fraction of non-N bases."
+      n_frac: "Gap (N) fraction."
+      song2016_region: "heterochromatin or euchromatin by Song et al. 2016 Table 4 (window midpoint on Wm82.a2.v1)."
+      suppressed: "yes for windows in the chromosome's largest recombination-suppressed block (rate < 25% of the chromosome mean, gaps <= 2 Mb bridged)."
+
+  recombination_windows_by_map:
+    path: data/derived/recombination_windows_by_map_gnm2_1Mb.tsv.gz
+    description: "Recombination rate of each consensus input map in 1-Mb windows of Wm82.a2.v1 (population-specific landscapes)."
+    min_rows: 5000
+    columns:
+      map_id: *map_id
+      chromosome: *chromosome
+      start: "Window start (bp)."
+      end: "Window end (bp)."
+      rate_cM_per_Mb: "Rate from this map's Marey function."
+      inside_marker_span: "no when the window lies outside the map's marker span (rate extrapolated)."
+
+  chromosome_recombination_summary:
+    path: data/derived/chromosome_recombination_summary.tsv
+    primary_key: chromosome
+    description: "Per chromosome: consensus length, mean cM/Mb, crossovers per meiosis, spread across maps, recombination-suppressed block, and euchromatin vs heterochromatin rates. Genome row = totals."
+    min_rows: 21
+    columns:
+      chromosome: "Chromosome, or Genome."
+      classical_lg: "Classical linkage group."
+      length_Mb_gnm2: "Length (Mb, Wm82.a2.v1)."
+      consensus_cM: "Consensus genetic length (cM)."
+      consensus_gmax_only_cM: "Consensus length from G. max x G. max maps."
+      mean_cM_per_Mb: "consensus_cM / length_Mb_gnm2."
+      crossovers_per_meiosis: "consensus_cM / 100 = expected crossovers per chromosome per meiosis (per gamete)."
+      map_cM_min: "Shortest length of this chromosome among consensus maps."
+      map_cM_median: "Median length among consensus maps."
+      map_cM_max: "Longest length among consensus maps."
+      n_maps: "Consensus maps covering the chromosome."
+      suppressed_start_bp: "Start of the largest recombination-suppressed block (Wm82.a2.v1)."
+      suppressed_end_bp: "End of that block."
+      suppressed_frac_physical: "Fraction of the chromosome's bp in the block."
+      suppressed_frac_cM: "Fraction of the chromosome's cM in the block."
+      song2016_heterochromatin_start_bp: "Heterochromatin start, Song et al. 2016."
+      song2016_heterochromatin_end_bp: "Heterochromatin end, Song et al. 2016."
+      euchromatin_cM_per_Mb: "Mean consensus rate in Song et al. 2016 euchromatin."
+      heterochromatin_cM_per_Mb: "Mean consensus rate in Song et al. 2016 heterochromatin."
+
+  ma2023_crossover_summary:
+    path: data/derived/ma2023_crossover_summary.tsv
+    description: "Breakpoints per RIL (mean, SD, max) and crossovers per meiosis, per population x chromosome and genome-wide (Ma et al. 2023 data)."
+    min_rows: 100
+    columns:
+      map_id: *map_id
+      chromosome: "Chromosome, or Genome."
+      n_lines: "RILs."
+      breakpoints_mean: "Mean breakpoints per RIL."
+      breakpoints_sd: "Standard deviation."
+      breakpoints_max: "Maximum."
+      crossovers_per_meiosis: "breakpoints_mean / (2(1 - 2^-9)) (expected breakpoints per RIL per meiotic crossover after nine selfing generations)."
+
+  simulation_genetic_map: &simmap
+    path: data/derived/simulation/genetic_map_gnm2.tsv
+    also: [data/derived/simulation/genetic_map_gnm1.tsv, data/derived/simulation/genetic_map_gnm4.tsv,
+           data/derived/simulation/genetic_map_gnm5.tsv, data/derived/simulation/genetic_map_gnm6.tsv]
+    description: "Simulator-ready consensus genetic map: 100-kb intervals with rate per bp per generation (see docs/SIMULATION.md)."
+    min_rows: 9000
+    columns:
+      chromosome: *chromosome
+      start_bp: "Interval start (0-based)."
+      end_bp: "Interval end (exclusive)."
+      rate_cM_per_Mb: "Consensus rate."
+      cM_at_start: "Consensus cM at start_bp."
+      rate_per_bp_per_generation: "rate_cM_per_Mb x 1e-8 (crossover probability per bp per meiosis, for msprime / SLiM)."
+
+  soysnp50k_consensus:
+    path: data/derived/simulation/soysnp50k_consensus_cM.tsv.gz
+    description: "Every SoySNP50K / SoySNP6K SNP with its consensus cM and positions on all assemblies: a ready genetic map for simulating or analysing chip genotypes."
+    min_rows: 50000
+    columns:
+      marker: "ss id."
+      aliases: "Other ids (BARC_1.01 SNP id)."
+      marker_sets: "SoySNP50K and/or SoySNP6K (and other panels)."
+      chromosome: "Chromosome on Wm82.a2.v1."
+      pos_gnm2: "Position on Wm82.a2.v1."
+      consensus_cM: "Consensus cM."
+      chrom_gnm1: "Chromosome on Glyma1.01."
+      pos_gnm1: "Position on Glyma1.01."
+      chrom_gnm4: "Chromosome on Wm82.a4.v1."
+      pos_gnm4: "Position on Wm82.a4.v1."
+      chrom_gnm5: "Chromosome on Wm82 assembly 5."
+      pos_gnm5: "Position on Wm82 assembly 5."
+      chrom_gnm6: "Chromosome on Wm82.a6.v1."
+      pos_gnm6: "Position on Wm82.a6.v1."
