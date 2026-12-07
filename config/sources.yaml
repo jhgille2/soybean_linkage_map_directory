@@ -89,11 +89,6 @@ sources:
     kind: europepmc_supp
     pmcid: PMC9946146
 
-  # ---------------------------------------------------------------- USDA Ag Data Commons "Glycine max Map"
-  - id: agdatacommons_gmax_map
-    kind: figshare
-    article: 25156361
-
   # ---------------------------------------------------------------- reference genome profiles
   - id: genome_profiles
     kind: genome_profile

@@ -29,6 +29,7 @@ RAW = ROOT / "data" / "raw"
 UA = {"User-Agent": "soybean-linkage-map-directory/1.0 (+https://github.com/jhgille2/soybean_linkage_map_directory)"}
 LINK_RE = re.compile(r'href="([^"?#][^"]*)"')
 SKIP_EXT = (".fna.gz", ".bnx.gz", ".cmap.gz", ".bw", ".bam")
+SKIP_IMG = (".gif", ".jpg", ".jpeg", ".png", ".tif", ".tiff")
 MAX_BYTES = 60_000_000
 
 
@@ -70,12 +71,15 @@ class Logger:
 
 
 def list_dir(url: str) -> list[str]:
+    """Files directly inside a directory-listing page (relative or absolute hrefs)."""
     out = []
     for href in LINK_RE.findall(http_get(url).text):
-        href = html.unescape(href)
-        if href.startswith(("..", "/", "http")) or href.endswith("/"):
+        full = urljoin(url, html.unescape(href))
+        if not full.startswith(url) or full.endswith("/") or full == url:
             continue
-        out.append(urljoin(url, href))
+        if "/" in full[len(url):]:
+            continue
+        out.append(full)
     return sorted(set(out))
 
 
@@ -120,7 +124,7 @@ def fetch_epmc(src: dict, log: Logger) -> None:
         content = http_get(url).content
         zf = zipfile.ZipFile(io.BytesIO(content))
         for info in zf.infolist():
-            if info.is_dir() or info.file_size > MAX_BYTES:
+            if info.is_dir() or info.file_size > MAX_BYTES or info.filename.lower().endswith(SKIP_IMG):
                 continue
             log.save(url, Path(info.filename).name, zf.read(info))
     except Exception as e:
@@ -133,52 +137,70 @@ def fetch_epmc(src: dict, log: Logger) -> None:
             print(f"  WARN {e}")
 
 
+def profile_genome(url: str, asm: str, w: int) -> tuple[list[str], list[str]]:
+    """Stream one gzipped FASTA; return (length rows, window rows)."""
+    lens, wins = [], []
+    r = http_get(url, stream=True)
+    fh = gzip.GzipFile(fileobj=r.raw)
+    state = {"seqid": None, "pos": 0, "tot": [0, 0, 0]}
+    buf = bytearray()
+
+    def flush(final: bool) -> None:
+        while len(buf) >= w or (final and buf):
+            chunk = bytes(buf[:w])
+            del buf[:w]
+            n = chunk.count(b"N") + chunk.count(b"n")
+            low = sum(chunk.count(c) for c in (b"a", b"c", b"g", b"t"))
+            gc = sum(chunk.count(c) for c in (b"G", b"C", b"g", b"c"))
+            p = state["pos"]
+            wins.append(f"{asm}\t{state['seqid']}\t{p}\t{p + len(chunk)}\t{n}\t{low}\t{gc}")
+            t = state["tot"]
+            t[0] += n; t[1] += low; t[2] += gc
+            state["pos"] = p + len(chunk)
+
+    def end_seq() -> None:
+        if state["seqid"] is not None:
+            flush(True)
+            t = state["tot"]
+            lens.append(f"{asm}\t{state['seqid']}\t{state['pos']}\t{t[0]}\t{t[1]}\t{t[2]}")
+        state["pos"], state["tot"] = 0, [0, 0, 0]
+
+    for line in fh:
+        if line.startswith(b">"):
+            end_seq()
+            state["seqid"] = line[1:].split()[0].decode()
+        else:
+            buf.extend(line.strip())
+            if len(buf) >= 4 * w:
+                flush(False)
+    end_seq()
+    return lens, wins
+
+
 def fetch_genome_profile(src: dict, cfg: dict, log: Logger) -> None:
+    """Chromosome lengths and window composition (N, soft-masked = repeat, GC) per assembly."""
     w = int(src["window_bp"])
+    chrom = re.compile(r"(Gm|Chr|chr)\d+$")
     lens_rows = ["assembly\tseqid\tlength_bp\tn_bp\tsoftmasked_bp\tgc_bp"]
     win_rows = ["assembly\tseqid\tstart\tend\tn_bp\tsoftmasked_bp\tgc_bp"]
     for asm, rel in src["genomes"].items():
         url = f"{cfg['lis_base']}/{rel}"
-        print(f"  streaming {url}")
-        try:
-            r = http_get(url, stream=True)
-            fh = gzip.GzipFile(fileobj=r.raw)
-            seqid, buf, pos, tot = None, bytearray(), 0, [0, 0, 0]
-
-            def flush_window(final: bool):
-                nonlocal buf, pos
-                while len(buf) >= w or (final and buf):
-                    chunk = bytes(buf[:w]); del buf[:w]
-                    n = chunk.count(b"N") + chunk.count(b"n")
-                    low = sum(chunk.count(c) for c in (b"a", b"c", b"g", b"t", b"n"))
-                    gc = sum(chunk.count(c) for c in (b"G", b"C", b"g", b"c"))
-                    win_rows.append(f"{asm}\t{seqid}\t{pos}\t{pos+len(chunk)}\t{n}\t{low}\t{gc}")
-                    tot[0] += n; tot[1] += low; tot[2] += gc
-                    pos += len(chunk)
-
-            def end_seq():
-                nonlocal pos, tot
-                if seqid is not None:
-                    flush_window(True)
-                    lens_rows.append(f"{asm}\t{seqid}\t{pos}\t{tot[0]}\t{tot[1]}\t{tot[2]}")
-                pos, tot = 0, [0, 0, 0]
-
-            for line in fh:
-                if line.startswith(b">"):
-                    end_seq()
-                    seqid = line[1:].split()[0].decode()
-                else:
-                    buf.extend(line.strip())
-                    if len(buf) >= 4 * w:
-                        flush_window(False)
-            end_seq()
-        except Exception as e:
-            print(f"  WARN {asm}: {e}")
-    # keep only chromosome windows (scaffolds are many and tiny)
-    chrom = re.compile(r"(Gm|Chr|chr)\d+")
-    win_rows = [win_rows[0]] + [r for r in win_rows[1:] if chrom.search(r.split("\t")[1])]
-    log.save(url, "chromosome_lengths.tsv", ("\n".join(lens_rows) + "\n").encode())
-    log.save(url, "windows_100kb.tsv.gz", gzip.compress(("\n".join(win_rows) + "\n").encode()))
+        for attempt in range(3):
+            print(f"  streaming {url} (attempt {attempt + 1})")
+            try:
+                lens, wins = profile_genome(url, asm, w)
+                n_chr = sum(1 for x in lens if chrom.search(x.split("\t")[1]))
+                if n_chr >= 20:
+                    lens_rows += [x for x in lens if chrom.search(x.split("\t")[1])]
+                    win_rows += [x for x in wins if chrom.search(x.split("\t")[1])]
+                    print(f"  {asm}: {n_chr} chromosomes, {len(lens)} sequences")
+                    break
+                print(f"  WARN {asm}: only {n_chr} chromosomes read, retrying")
+            except Exception as e:
+                print(f"  WARN {asm}: {e}")
+    log.save(f"{cfg['lis_base']}/genomes/", "chromosome_lengths.tsv", ("\n".join(lens_rows) + "\n").encode())
+    log.save(f"{cfg['lis_base']}/genomes/", f"windows_{w // 1000}kb.tsv.gz",
+             gzip.compress(("\n".join(win_rows) + "\n").encode(), mtime=0))
 
 
 def main() -> int:
