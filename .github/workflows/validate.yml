@@ -1,0 +1,23 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Rebuild every table from data/raw and validate against the schema
+        run: python scripts/build.py --no-plots
+      - name: Committed tables must match what the scripts produce
+        run: |
+          # catalog.json and SUMMARY.md carry the build date, so they are not compared
+          git diff --stat -- data ':!data/catalog.json' ':!data/SUMMARY.md'
+          git diff --quiet -- data ':!data/catalog.json' ':!data/SUMMARY.md'

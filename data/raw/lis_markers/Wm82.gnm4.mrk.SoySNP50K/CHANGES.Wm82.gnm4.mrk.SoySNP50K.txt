@@ -1,0 +1,11 @@
+---
+
+file_transformation: 
+  - 2023-03 Projected markers from Wm82.gnm1 to Wm82.gnm4 using homology, using a precursor of https://github.com/soybase/map-markers-to-assembly
+
+changes: 
+  - 2025-02-05 Re-projected markers from Wm82.gnm1 to Wm82.gnm4 using homology to correct an off-by-one error previously.
+    The marker coordinates were one greater than they should have been.
+    The new projection was done with the workflow in https://github.com/soybase/map-markers-to-assembly.
+
+

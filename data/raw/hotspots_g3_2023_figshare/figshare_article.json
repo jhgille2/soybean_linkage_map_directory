@@ -1,0 +1,171 @@
+files:
+- id: 39728413
+  name: File S1.zip
+  size: 102628928
+  is_link_only: false
+  download_url: https://ndownloader.figshare.com/files/39728413
+  supplied_md5: 5d554641676e5e07c6b9c79c381b6e3d
+  computed_md5: 5d554641676e5e07c6b9c79c381b6e3d
+  mimetype: application/zip
+- id: 39728434
+  name: Table S1.xlsx
+  size: 92558
+  is_link_only: false
+  download_url: https://ndownloader.figshare.com/files/39728434
+  supplied_md5: 536361f8285447d0e1e159028aadd865
+  computed_md5: 536361f8285447d0e1e159028aadd865
+  mimetype: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+- id: 39728437
+  name: Supplemental Figures.docx
+  size: 9232591
+  is_link_only: false
+  download_url: https://ndownloader.figshare.com/files/39728437
+  supplied_md5: 4a47c43c40241c33bd553db711567c20
+  computed_md5: 4a47c43c40241c33bd553db711567c20
+  mimetype: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+- id: 39728449
+  name: Supplemental Material Legends.docx
+  size: 14160
+  is_link_only: false
+  download_url: https://ndownloader.figshare.com/files/39728449
+  supplied_md5: e46d84ab2ded2e306e692c5772bbcfb7
+  computed_md5: e46d84ab2ded2e306e692c5772bbcfb7
+  mimetype: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+folder_structure: {}
+authors:
+- id: 14679230
+  full_name: Samantha McConaughy
+  first_name: Samantha
+  last_name: McConaughy
+  is_active: false
+  url_name: _
+  orcid_id: ''
+- id: 3481628
+  full_name: Keenan Amundsen
+  first_name: Keenan
+  last_name: Amundsen
+  is_active: false
+  url_name: _
+  orcid_id: ''
+- id: 277210
+  full_name: Qijian Song
+  first_name: Qijian
+  last_name: Song
+  is_active: false
+  url_name: _
+  orcid_id: ''
+- id: 3406655
+  full_name: Vince Pantalone
+  first_name: Vince
+  last_name: Pantalone
+  is_active: false
+  url_name: _
+  orcid_id: ''
+- id: 3406658
+  full_name: David Hyten
+  first_name: David
+  last_name: Hyten
+  is_active: false
+  url_name: _
+  orcid_id: ''
+custom_fields:
+- name: Article title
+  value: Recombination Hotspots in Soybean [Glycine Max (L.) Merr.]
+  settings:
+    validations:
+      min_length: 1
+      max_length: 250
+    placeholder: Please add your article title
+  field_type: text
+  order: null
+  is_mandatory: false
+- name: 'Manuscript #'
+  value: ''
+  settings:
+    validations:
+      min_length: 10
+      max_length: 1000
+    placeholder: 'Please add your manuscript #'
+  field_type: textarea
+  order: null
+  is_mandatory: false
+- name: Article DOI
+  value: ''
+  settings:
+    validations:
+      min_length: 10
+      max_length: 1000
+    placeholder: Please add your article DOI
+  field_type: textarea
+  order: null
+  is_mandatory: false
+figshare_url: https://gsajournals.figshare.com/articles/dataset/Supplemental_Material_for_McConaughy_et_al_2023/22179970
+download_disabled: false
+description: <p>Genotype data for the two recombinant inbred line populations from
+  Song Q, Jenkins J, Jia G, Hyten DL, Pantalone V, Jackson SA, Schmutz J, Cregan PB.
+  2016. Construction of high resolution genetic linkage maps to improve the soybean
+  genome sequence assembly Glyma1.01. <em>Bmc Genomics</em> <strong>17</strong>, 33.</p>
+funding: null
+funding_list: []
+version: 1
+status: public
+size: 111968237
+created_date: '2023-03-24T12:35:24Z'
+modified_date: '2023-03-24T12:35:25Z'
+is_public: true
+is_confidential: false
+is_metadata_record: false
+confidential_reason: ''
+metadata_reason: ''
+license:
+  value: 1
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+tags:
+- Meiotic recombination
+- Recombination Hotspots
+- Soybean
+- Glycine max
+keywords:
+- Meiotic recombination
+- Recombination Hotspots
+- Soybean
+- Glycine max
+categories:
+- id: 24310
+  title: Genomics
+  parent_id: 24283
+  path: /24130/24283/24310
+  source_id: '310509'
+  taxonomy_id: 100
+references: []
+has_linked_file: false
+citation: McConaughy, Samantha; Amundsen, Keenan; Song, Qijian; Pantalone, Vince;
+  Hyten, David (2023). Supplemental Material for McConaughy et al., 2023. GSA Journals.
+  Dataset. https://doi.org/10.25387/g3.22179970.v1
+related_materials: []
+is_embargoed: false
+embargo_date: null
+embargo_type: file
+embargo_title: ''
+embargo_reason: ''
+embargo_options: []
+id: 22179970
+title: Supplemental Material for McConaughy et al., 2023
+doi: 10.25387/g3.22179970.v1
+handle: ''
+url: https://api.figshare.com/v2/articles/22179970
+published_date: '2023-03-24T12:35:24Z'
+thumb: https://s3-eu-west-1.amazonaws.com/ppreviews-gsa-2154777912/39728449/thumb.png
+defined_type: 3
+defined_type_name: dataset
+group_id: 17116
+url_private_api: https://api.figshare.com/v2/account/articles/22179970
+url_public_api: https://api.figshare.com/v2/articles/22179970
+url_private_html: https://figshare.com/account/articles/22179970
+url_public_html: https://gsajournals.figshare.com/articles/dataset/Supplemental_Material_for_McConaughy_et_al_2023/22179970
+timeline:
+  posted: '2023-03-24T12:35:24'
+  firstOnline: '2023-03-24'
+resource_title: null
+resource_doi: null
